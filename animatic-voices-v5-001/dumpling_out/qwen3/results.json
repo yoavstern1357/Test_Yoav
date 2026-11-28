@@ -1,0 +1,614 @@
+{
+ "backend": "qwen3",
+ "license": "Apache-2.0",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "model_revision": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+ "results": [
+  {
+   "id": "ep01__C01",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 15.4,
+   "audio_seconds": 5.92,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C02",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 7.1,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Warm, friendly and curious, with a smile in the voice. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C03",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 4.7,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C04",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 7.8,
+   "audio_seconds": 2.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C05",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 3.9,
+   "audio_seconds": 1.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C06",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.3,
+   "audio_seconds": 3.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C07",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.5,
+   "audio_seconds": 4.08,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C08",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 4.8,
+   "audio_seconds": 1.84,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C09",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 6.2,
+   "audio_seconds": 2.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C10",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 5.1,
+   "audio_seconds": 2.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C11",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.8,
+   "audio_seconds": 2.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C12",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 5.9,
+   "audio_seconds": 2.32,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C13",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 1.8,
+   "audio_seconds": 0.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C14",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 8.2,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C15",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 6.4,
+   "audio_seconds": 2.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C16",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.1,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__K03",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 4.1,
+   "audio_seconds": 1.52,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__K04",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 19.1,
+   "audio_seconds": 7.52,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C17",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 8.9,
+   "audio_seconds": 3.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C19",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 4.5,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep01__C20",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 2.6,
+   "audio_seconds": 0.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C01",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.5,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C02",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 8.3,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C03",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 4.5,
+   "audio_seconds": 1.68,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C04",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 9.1,
+   "audio_seconds": 3.6,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C05",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 5.8,
+   "audio_seconds": 2.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C06",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.8,
+   "audio_seconds": 3.44,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C07",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 8.5,
+   "audio_seconds": 3.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C08",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 4.7,
+   "audio_seconds": 1.84,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C09",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 4.5,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C10",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 3.0,
+   "audio_seconds": 1.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C11",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 13.0,
+   "audio_seconds": 5.04,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C12",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.2,
+   "audio_seconds": 2.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C13",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 4.6,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C14",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.4,
+   "audio_seconds": 3.68,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C15",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 3.8,
+   "audio_seconds": 1.44,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C16",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.0,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C17",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 10.9,
+   "audio_seconds": 4.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C18",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 5.0,
+   "audio_seconds": 1.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C19",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.4,
+   "audio_seconds": 3.68,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C20",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 5.1,
+   "audio_seconds": 2.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C21",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.0,
+   "audio_seconds": 2.32,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C22",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 2.6,
+   "audio_seconds": 0.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  }
+ ]
+}
