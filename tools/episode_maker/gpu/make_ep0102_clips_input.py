@@ -31,7 +31,7 @@ def mouth(c):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("name"); ap.add_argument("frames"); ap.add_argument("--only", default=""); ap.add_argument("--steps", type=int)
-    ap.add_argument("--orient", default="portrait")
+    ap.add_argument("--orient", default="portrait"); ap.add_argument("--seedadd", type=int, default=0)
     a = ap.parse_args(); only = [x for x in a.only.split(",") if x]
     out = os.path.join(HERE, "inputs", a.name); os.makedirs(os.path.join(out, "images"), exist_ok=True)
     clips, seed, problems = [], 9000, []
@@ -55,7 +55,7 @@ def main():
             for rx in BAD:
                 if rx.search(prompt):
                     problems.append((cid, rx.pattern, prompt[:80]))
-            item = {"id": cid, "prompt": prompt, "seconds": seconds, "seed": seed, "variants": 1, "motion": c["motion"], "negative": NEG, "start": {}, "end": {}}
+            item = {"id": cid, "prompt": prompt, "seconds": seconds, "seed": seed + a.seedadd, "variants": 1, "motion": c["motion"], "negative": NEG, "start": {}, "end": {}}
             if talk:
                 item["width"], item["height"] = 576, 1024; item["upscale"] = [720, 1280]
             for key, base in (("start", cid.split("_")[1]), ("end", cid.split("_")[1] + "_end")):

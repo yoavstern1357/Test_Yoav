@@ -232,6 +232,109 @@ def groups_of(words, t_off):
     return [dict(words=[re.sub(r"[,;:]$", "", x["w"]) for x in g], ts=[t_off + x["s"] for x in g], te=[t_off + x["e"] for x in g]) for g in gs]
 
 
+
+# ---------------------------------------------------------------- FINAL mode (real AI clips + code scenes); FINAL=1 python3 animatic/render.py ep01 [--land]
+FINAL = os.environ.get("FINAL") == "1"
+CLIPDIR = os.path.join(EM, "out", "clips-v5", "inst")          # installed clips: e1_C01.mp4 (24 fps, 720x1280)
+MOUTHDIR = os.path.join(EM, "out", "clips-v5", "mouth")        # optional mouth-overlaid versions: e1_C01.mp4 (same format)
+_cf = {}
+
+
+def clip_frames(ep, cid):
+    key = (ep, cid)
+    if key in _cf:
+        return _cf[key]
+    _cf.clear()
+    base = f"e{int(ep[2:])}_{cid}.mp4"
+    f = os.path.join(MOUTHDIR, base)
+    if not os.path.exists(f) or os.environ.get("NOMOUTH"):
+        f = os.path.join(CLIPDIR, base)
+    if not os.path.exists(f):
+        _cf[key] = None
+        return None
+    r = subprocess.run(["ffmpeg", "-v", "error", "-i", f, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True)
+    w, h = 720, 1280
+    n = len(r.stdout) // (w * h * 3)
+    arr = np.frombuffer(r.stdout, np.uint8)[: n * w * h * 3].reshape(n, h, w, 3)
+    _cf[key] = arr
+    return arr
+
+
+def code_frame(ep, o, lt, W, H, land):
+    """Code-made shots (title hit, impact, scroll, paper-cut legend) as a PIL image of the final size (portrait art is cropped for 16:9)."""
+    PW, PH = 1080, 1920
+    from PIL import ImageChops
+    cid = o["id"]
+    if cid == "K01":
+        img = art.title_card(720 if not land else 1280, 1280 if not land else 720, 1.0, land, "#2" if ep == "ep02" else None)[0]
+        return img.resize((W, H), Image.LANCZOS)
+    if cid == "K02":
+        return impact_frame(lt, W, H, land)
+    if cid == "K03":
+        return scroll_frame(lt, o["dur"], W, H, land)
+    if cid == "K04":
+        sys.path.insert(0, EM)
+        from paper.clips2 import C19
+        if "legend" not in _cf:
+            _cf["legend"] = C19()
+        ts = min(5.99, lt * 6.0 / max(o["dur"], 0.5))
+        im = _cf["legend"].frame(ts, ts).convert("RGB")
+        if land:
+            y0 = int(0.62 * PH - PW * 9 / 16 / 2 * 1.0); band = im.crop((0, y0, PW, y0 + int(PW * 9 / 16)))
+            return band.resize((W, H), Image.LANCZOS)
+        return im.resize((W, H), Image.LANCZOS)
+    return Image.new("RGB", (W, H), CREAM)
+
+
+def impact_frame(lt, W, H, land):
+    import math
+    src = os.path.join(EM, "out", "clips-v5", "frames", "e1_C12_end.png")
+    base = Image.open(src).convert("L").resize((W, H), Image.LANCZOS) if os.path.exists(src) else Image.new("L", (W, H), 120)
+    a = np.asarray(base, np.float32) / 255
+    duo = np.stack([255 * (0.55 + 0.45 * a), 255 * (0.18 + 0.30 * a), 255 * (0.05 + 0.10 * a)], -1)     # flat orange-red duotone
+    img = Image.fromarray(duo.astype(np.uint8))
+    d = ImageDraw.Draw(img, "RGBA")
+    cx, cy = W / 2, H * (0.40 if not land else 0.5)
+    nr = 28; r0 = min(W, H) * (0.18 + 0.35 * min(1, lt / 0.4))
+    for k in range(nr):                                    # radial speed lines
+        ang = 2 * math.pi * k / nr + 0.05
+        d.polygon([(cx + math.cos(ang - .035) * r0, cy + math.sin(ang - .035) * r0), (cx + math.cos(ang + .035) * r0, cy + math.sin(ang + .035) * r0),
+                   (cx + math.cos(ang) * max(W, H), cy + math.sin(ang) * max(W, H))], fill=(255, 244, 225, 150))
+    return img
+
+
+def scroll_frame(lt, dur, W, H, land):
+    sys.path.insert(0, EM)
+    from paper.clips2 import aged_page
+    from paper.shapes import seal_sprite
+    page = aged_page(1080, 1920, 3).convert("RGB").resize((W, H), Image.LANCZOS)
+    img = page.copy()
+    q = min(1.0, lt / 0.6)                                 # the scroll bursts open from the centre
+    w_open = int(W * (0.15 + 0.85 * (1 - (1 - q) ** 3)))
+    bg = Image.new("RGB", (W, H), (120, 70, 44))
+    bg.paste(img.crop(((W - w_open) // 2, 0, (W + w_open) // 2, H)), ((W - w_open) // 2, 0))
+    if lt > 0.5:
+        sz = int(min(W, H) * 0.62 * min(1.0, 0.7 + 0.3 * (lt - 0.5) / 0.4))
+        sp = seal_sprite(("LEGEND", "SAYS"), 520).resize((sz, sz), Image.LANCZOS)
+        bg.paste(sp, ((W - sz) // 2, (H - sz) // 2), sp)
+    return bg
+
+
+def final_big(ep, o, typ, lt, land, ncache=None):
+    if o["method"] == "CODE":
+        return None
+    arr = clip_frames(ep, o["id"])
+    if arr is None:
+        return None
+    a0 = (o.get("trim") or (0.0, 0.0))[0] if o.get("trim") else 0.0
+    i = min(len(arr) - 1, max(0, int((a0 + lt) * FPS)))
+    fr = Image.fromarray(arr[i])
+    if land:
+        bw, bh = fr.size; ch = int(bw * 9 / 16); focus = 0.40 if o.get("shot", "") in ("CU", "MCU", "ECU") else 0.5
+        y0 = int(min(max(focus * bh - ch * 0.45, 0), bh - ch)); fr = fr.crop((0, y0, bw, y0 + ch))
+    return fr
+
+
 def render(ep, land=False, preview=False):
     sh = S.parse_script(S.SCRIPTS[ep])
     lay, total = S.layout(ep, sh)
@@ -251,6 +354,8 @@ def render(ep, land=False, preview=False):
         info = loudnorm(wav, wav14)
         json.dump(info, open(os.path.join(OUT, f"{ep}.loudness.json"), "w"))
     W, H = (1280, 720) if land else (720, 1280)
+    if FINAL:
+        W, H = (1920, 1080) if land else (1080, 1920)
     if preview:
         W, H = (W // 2, H // 2)
     K = 1.25
@@ -259,6 +364,9 @@ def render(ep, land=False, preview=False):
     # pre-render cards
     cards = {}
     for o in lay:
+        if FINAL:
+            cards[o["id"]] = ([None] * len(o["segs"]), {})
+            continue
         base, meta = art.base_card(o, LW, LH, kk, land)
         segimgs = []
         parts = None
@@ -292,10 +400,10 @@ def render(ep, land=False, preview=False):
         if v and o["line_at"] is not None:
             capg[o["id"]] = groups_of(v["words"], o["t0"] + o["line_at"])
     N = int(round(total * FPS))
-    out = os.path.join(EM, "out", f"animatic-{ep}-v5{'-land' if land else ''}{'-preview' if preview else ''}.mp4")
+    out = os.path.join(EM, "out", (f"episode-{ep[2:]}-v5" if FINAL else f"animatic-{ep}-v5") + f"{'-land' if land else ''}{'-preview' if preview else ''}.mp4")
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-i", wav14, "-c:v", "libx264", "-preset", "medium", "-crf", "27", "-maxrate", "1400k", "-bufsize", "2800k", "-pix_fmt", "yuv420p", "-r", str(FPS),
-           "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-t", f"{N / FPS:.4f}", out]
+           "-i", wav14, "-c:v", "libx264", "-preset", "medium", "-crf", "27" if not FINAL else "19", "-pix_fmt", "yuv420p", "-r", str(FPS),
+           "-c:a", "aac", "-b:a", "128k" if not FINAL else "192k", "-movflags", "+faststart", "-t", f"{N / FPS:.4f}", out]
     pr = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     fnt_t = font(FONT, int(H * 0.022) + 4)
     starts = [o["t0"] for o in lay]
@@ -316,12 +424,19 @@ def render(ep, land=False, preview=False):
         segimgs, meta = cards[o["id"]]
         big = segimgs[sgi]
         pace = o["pace"]
+        if FINAL:
+            big = final_big(ep, o, typ, lt, land)
+            if big is None:
+                big = code_frame(ep, o, lt, W, H, land)
+                typ = "card"
         push = {"fast": 0.08, "medium": 0.05, "calm": 0.05}[pace]
-        z0 = {"A": 1.0, "punch": 1.15, "rx": 1.30, "ins": 1.0, "card": 1.0}[typ]
+        z0 = {"A": 1.0, "punch": 1.15, "rx": 1.30, "ins": 1.0 if not FINAL else 1.6, "card": 1.0}[typ]
         z = z0 + (push if typ in ("A", "punch", "rx") else 0.03) * min(1.0, sl / max(0.5, b - a))
         if typ != "A" and sl < 4 / FPS and (typ in ("punch", "rx") or sgi > 0):
             z *= 1 + 0.05 * (1 - sl / (4 / FPS))
         fx, fy = 0.5, (0.34 if not land else 0.36)
+        if FINAL and typ == "ins":
+            fy = 0.5
         bw, bh = big.size
         z = max(1.0, z)
         cw, ch = bw / z, bh / z
@@ -373,25 +488,26 @@ def render(ep, land=False, preview=False):
                     break
         # timer + shot id (animatic only) and pace badge
         d = ImageDraw.Draw(fr, "RGBA")
-        m, s_ = divmod(t, 60)
-        lab = f"{int(m)}:{s_:04.1f}  {ep[2:].lstrip('0') and 'EP' + ep[2:].lstrip('0')}  {o['id']}"
-        d.rounded_rectangle((8, 8, 8 + d.textlength(lab, font=fnt_t) + 16, 8 + fnt_t.size + 10), radius=8, fill=BROWN + (215,))
-        d.text((16, 13), lab, font=fnt_t, fill=CREAM)
-        pl = pace.upper() + ("  " + typ if typ != "A" else "")
-        pw = d.textlength(pl, font=fnt_t)
-        d.rounded_rectangle((W - pw - 24, 8, W - 8, 8 + fnt_t.size + 10), radius=8, fill=art.PACEC[pace] + (235,))
-        d.text((W - pw - 16, 13), pl, font=fnt_t, fill=BROWN if pace != "fast" else CREAM)
-        v = o["voicej"]
-        if v and o["line_at"] is not None and o["t0"] + o["line_at"] <= t < o["t0"] + o["line_at"] + v["dur"]:
-            tag = f"{v['who'].upper()} ({v['kind']})"
-            tw = d.textlength(tag, font=fnt_t)
-            ph = int(t * 24) % 4
-            y_ = 8 + (fnt_t.size + 10) * 1.3
-            d.rounded_rectangle((W - tw - 60, y_, W - 8, y_ + fnt_t.size + 10), radius=8, fill=CREAM + (225,), outline=ORANGE, width=2)
-            for q in range(3):
-                hh = (6, 14, 9, 16)[(ph + q) % 4] * (H / 1280 + 0.4)
-                d.rectangle((W - tw - 52 + q * 7, y_ + 8 + (14 - hh) / 2 + 4, W - tw - 47 + q * 7, y_ + 8 + (14 + hh) / 2 + 4), fill=ORANGE)
-            d.text((W - 16 - tw + 4, y_ + 5), tag, font=fnt_t, fill=BROWN)
+        if not FINAL:
+            m, s_ = divmod(t, 60)
+            lab = f"{int(m)}:{s_:04.1f}  {ep[2:].lstrip('0') and 'EP' + ep[2:].lstrip('0')}  {o['id']}"
+            d.rounded_rectangle((8, 8, 8 + d.textlength(lab, font=fnt_t) + 16, 8 + fnt_t.size + 10), radius=8, fill=BROWN + (215,))
+            d.text((16, 13), lab, font=fnt_t, fill=CREAM)
+            pl = pace.upper() + ("  " + typ if typ != "A" else "")
+            pw = d.textlength(pl, font=fnt_t)
+            d.rounded_rectangle((W - pw - 24, 8, W - 8, 8 + fnt_t.size + 10), radius=8, fill=art.PACEC[pace] + (235,))
+            d.text((W - pw - 16, 13), pl, font=fnt_t, fill=BROWN if pace != "fast" else CREAM)
+            v = o["voicej"]
+            if v and o["line_at"] is not None and o["t0"] + o["line_at"] <= t < o["t0"] + o["line_at"] + v["dur"]:
+                tag = f"{v['who'].upper()} ({v['kind']})"
+                tw = d.textlength(tag, font=fnt_t)
+                ph = int(t * 24) % 4
+                y_ = 8 + (fnt_t.size + 10) * 1.3
+                d.rounded_rectangle((W - tw - 60, y_, W - 8, y_ + fnt_t.size + 10), radius=8, fill=CREAM + (225,), outline=ORANGE, width=2)
+                for q in range(3):
+                    hh = (6, 14, 9, 16)[(ph + q) % 4] * (H / 1280 + 0.4)
+                    d.rectangle((W - tw - 52 + q * 7, y_ + 8 + (14 - hh) / 2 + 4, W - tw - 47 + q * 7, y_ + 8 + (14 + hh) / 2 + 4), fill=ORANGE)
+                d.text((W - 16 - tw + 4, y_ + 5), tag, font=fnt_t, fill=BROWN)
         # ends: hard cut to black on the last frames (Episode 2 camel, Episode 1 smash to black)
         if fi >= N - 2:
             fr = Image.new("RGB", (W, H), (0, 0, 0))

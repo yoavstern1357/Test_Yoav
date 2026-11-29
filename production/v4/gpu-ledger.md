@@ -47,3 +47,5 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | ep0102-stills-fix2-001 | images (klein, 7 clips START+END re-roll: olive jacket C01/C12, Grandma mustache C04, girl on stool C20, extras C21, Ep2 C05, C13; 14 images) | planned about 6 (cap 30) | 2026-11-29 |
 | ep0102-stills-fix2-001 | RESULT: complete, 14 images | about 6 | 2026-11-29 |
 | ep0102-clips-001 | clips (ltx98d, 8 steps, 12 fps + Real-ESRGAN, no RIFE; 45 clips Ep1+Ep2, portrait, 1 variant, 146 s total) | planned about 28 (cap 75) | 2026-11-29 |
+| ep0102-clips-001 | RESULT: complete, 45/45 clips; 51 GPU-min summed over both T4 workers (about 40 min wall) | about 51 | 2026-11-29 |
+| ep0102-clips-fix1-001 | clips (ltx98d re-roll round 1: e1_C19 e2_C10 e2_C11 with seed+400, blob on the eye / full-body drift) | planned about 4 (cap 30) | 2026-11-29 |
