@@ -1,0 +1,415 @@
+{
+ "_note": "Final-cut shot timeline of Episodes 1 and 2 (v5), copied from tools/episode_maker/out/animatic-v5/ep0N.timeline.json (git-ignored) so review_pack.py works on a fresh checkout. t0/dur in seconds in the rendered master.",
+ "episodes": {
+  "ep01": {
+   "total": 71.792,
+   "shots": [
+    {
+     "id": "C01",
+     "pace": "fast",
+     "line_at": 0.55,
+     "t0": 0.0,
+     "dur": 3.125,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C21",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 3.125,
+     "dur": 2.0,
+     "plan_dur": 2.0
+    },
+    {
+     "id": "C22",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 5.125,
+     "dur": 2.0,
+     "plan_dur": 2.0
+    },
+    {
+     "id": "C23",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 7.125,
+     "dur": 2.0,
+     "plan_dur": 2.0
+    },
+    {
+     "id": "K01",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 9.125,
+     "dur": 1.5,
+     "plan_dur": 1.5
+    },
+    {
+     "id": "C02",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 10.625,
+     "dur": 3.25,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C03",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 13.875,
+     "dur": 2.458,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C04",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 16.333,
+     "dur": 2.708,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C05",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 19.042,
+     "dur": 1.75,
+     "plan_dur": 2.0
+    },
+    {
+     "id": "C06",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 20.792,
+     "dur": 3.542,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C07",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 24.333,
+     "dur": 4.375,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C08",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 28.708,
+     "dur": 2.5,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C09",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 31.208,
+     "dur": 3.583,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C10",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 34.792,
+     "dur": 2.042,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "C11",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 36.833,
+     "dur": 3.375,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C12",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 40.208,
+     "dur": 2.25,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "K02",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 42.458,
+     "dur": 1.0,
+     "plan_dur": 1.0
+    },
+    {
+     "id": "C13",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 43.458,
+     "dur": 1.208,
+     "plan_dur": 2.0
+    },
+    {
+     "id": "C14",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 44.667,
+     "dur": 3.125,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C15",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 47.792,
+     "dur": 4.25,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C16",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 52.042,
+     "dur": 4.583,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "K03",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 56.625,
+     "dur": 1.583,
+     "plan_dur": 1.5
+    },
+    {
+     "id": "K04",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 58.208,
+     "dur": 5.75,
+     "plan_dur": 6.5
+    },
+    {
+     "id": "C17",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 63.958,
+     "dur": 3.083,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C19",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 67.042,
+     "dur": 2.458,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "C20",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 69.5,
+     "dur": 2.292,
+     "plan_dur": 2.5
+    }
+   ]
+  },
+  "ep02": {
+   "total": 69.375,
+   "shots": [
+    {
+     "id": "C01",
+     "pace": "fast",
+     "line_at": 0.35,
+     "t0": 0.0,
+     "dur": 2.417,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "K01",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 2.417,
+     "dur": 1.0,
+     "plan_dur": 1.0
+    },
+    {
+     "id": "C02",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 3.417,
+     "dur": 3.625,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C03",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 7.042,
+     "dur": 2.292,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C04",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 9.333,
+     "dur": 2.833,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C05",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 12.167,
+     "dur": 2.792,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C06",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 14.958,
+     "dur": 4.292,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C07",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 19.25,
+     "dur": 4.5,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C08",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 23.75,
+     "dur": 2.042,
+     "plan_dur": 2.0
+    },
+    {
+     "id": "C09",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 25.792,
+     "dur": 3.417,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C10",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 29.208,
+     "dur": 1.75,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C11",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 30.958,
+     "dur": 4.75,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C12",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 35.708,
+     "dur": 3.333,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C13",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 39.042,
+     "dur": 2.917,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C14",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 41.958,
+     "dur": 2.417,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C15",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 44.375,
+     "dur": 2.583,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C16",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 46.958,
+     "dur": 4.583,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C17",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 51.542,
+     "dur": 2.833,
+     "plan_dur": 3.5
+    },
+    {
+     "id": "C18",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 54.375,
+     "dur": 2.375,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "C19",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 56.75,
+     "dur": 3.625,
+     "plan_dur": 3.0
+    },
+    {
+     "id": "C20",
+     "pace": "fast",
+     "line_at": 0.2,
+     "t0": 60.375,
+     "dur": 2.042,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "C21",
+     "pace": "medium",
+     "line_at": 0.28,
+     "t0": 62.417,
+     "dur": 3.083,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "C22",
+     "pace": "calm",
+     "line_at": 0.45,
+     "t0": 65.5,
+     "dur": 1.875,
+     "plan_dur": 2.5
+    },
+    {
+     "id": "C23",
+     "pace": "fast",
+     "line_at": null,
+     "t0": 67.375,
+     "dur": 2.0,
+     "plan_dur": 2.0
+    }
+   ]
+  }
+ }
+}

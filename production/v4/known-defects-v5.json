@@ -1,0 +1,204 @@
+{
+  "_note": "Known defects and weak spots of the v5 cuts of Episodes 1 and 2, collected from HANDOFF.md section 0.00, production/v4/production-log-ep01-ep02.md (stills gate, clips gate, final render notes) and the QC reports (qc_stills, qc_clips, qc_flash). Read by tools/episode_maker/review_pack.py to pre-fill the IMPROVEMENT BRIEF. status: defect = real, worth fixing; accepted = known and accepted, fix only if cheap; resolved = fixed in a re-roll; false_alarm = the QC flag is wrong (intended look). qc_stale = clips re-rolled after the last qc_clips run, so their old automatic flags are ignored.",
+  "qc_stale": [
+    "e1_C19",
+    "e2_C10",
+    "e2_C11"
+  ],
+  "global": [
+    {
+      "status": "accepted",
+      "text": "16:9 versions are a cover-crop of the portrait clips (no landscape stills were generated); softer than the 9:16 master.",
+      "source": "production-log checkpoint 11"
+    },
+    {
+      "status": "accepted",
+      "text": "A few zoom crops (punch / reaction) of Grandma and the Uncle cut the chin.",
+      "source": "production-log checkpoint 11"
+    },
+    {
+      "status": "accepted",
+      "text": "Mouth flaps are procedural sprites on the face (not real lip-sync); clips are 12 fps on twos duplicated to 24 fps, so motion is a little steppy.",
+      "source": "HANDOFF 0.00"
+    },
+    {
+      "status": "accepted",
+      "text": "Some END stills of Uncle clips are slightly more olive/khaki than their START stills (brown jacket requested: earth-brown).",
+      "source": "production-log stills fix1"
+    }
+  ],
+  "shots": {
+    "ep01": {
+      "C01": [
+        {
+          "status": "defect",
+          "text": "Uncle jacket still reads olive/khaki instead of earth-brown.",
+          "source": "production-log stills fix1 (not fixed)",
+          "suggest": "Recolor the Uncle's jacket to earth-brown linen (warm brown, not olive or khaki); change nothing else.",
+          "priority": "P1"
+        }
+      ],
+      "C04": [
+        {
+          "status": "defect",
+          "text": "Grandma has a faint mustache (should read clearly as an old woman: white-grey bun with two crossed pins, jade jacket).",
+          "source": "production-log stills fix1 (not fixed)",
+          "suggest": "Make Grandma clearly an old woman: smooth upper lip with no mustache; keep her white-grey bun with two crossed wooden pins, jade-green jacket and cream apron.",
+          "priority": "P1"
+        }
+      ],
+      "C05": [
+        {
+          "status": "resolved",
+          "text": "Extra background person removed in the re-roll.",
+          "source": "production-log stills fix1"
+        }
+      ],
+      "C12": [
+        {
+          "status": "defect",
+          "text": "Uncle jacket still olive/khaki instead of earth-brown.",
+          "source": "production-log stills fix1 (not fixed)",
+          "suggest": "Recolor the Uncle's jacket to earth-brown linen (warm brown, not olive or khaki); change nothing else.",
+          "priority": "P1"
+        }
+      ],
+      "C11": [
+        {
+          "status": "false_alarm",
+          "text": "qc_clips FACE_SMEAR flag judged fine by eye.",
+          "source": "production-log checkpoint 10"
+        }
+      ],
+      "C14": [
+        {
+          "status": "false_alarm",
+          "text": "qc_clips FACE_ADDED flag is the intended gag.",
+          "source": "production-log checkpoint 10"
+        }
+      ],
+      "C19": [
+        {
+          "status": "resolved",
+          "text": "Dark blob over one eye at the end of the clip: re-rolled (ep0102-clips-fix1-001), now clean.",
+          "source": "production-log checkpoint 10-11"
+        }
+      ],
+      "C20": [
+        {
+          "status": "accepted",
+          "text": "Runs from its START keyframe only (the END keyframe always invented a child); carved-doodle stool is a little soft.",
+          "source": "HANDOFF 0.00, stills gate",
+          "suggest": "Sharpen the carved doodle on the stool (a conical hat above a dumpling) only; do not add any person or child.",
+          "priority": "P2"
+        }
+      ],
+      "C21": [
+        {
+          "status": "accepted",
+          "text": "People in the background of the street stall (the pack allows max 2 faces).",
+          "source": "production-log stills fix1",
+          "suggest": "Remove the people in the background; keep exactly the Boy and the Uncle in front of the stall.",
+          "priority": "P2"
+        }
+      ],
+      "C23": [
+        {
+          "status": "accepted",
+          "text": "SOFT flag (sharpness drops mid-clip); the giant dumpling gag shot, judged a gag.",
+          "source": "qc_clips"
+        }
+      ],
+      "K01": [
+        {
+          "status": "accepted",
+          "text": "Code-made title card; simple. Do not let an engine redraw the title lettering.",
+          "source": "HANDOFF 0.00"
+        }
+      ],
+      "K02": [
+        {
+          "status": "accepted",
+          "text": "Code-made duotone impact frame with speed lines; simple.",
+          "source": "HANDOFF 0.00"
+        }
+      ],
+      "K03": [
+        {
+          "status": "accepted",
+          "text": "Code-made parchment scroll; the seal and the caption both say LEGEND SAYS (redundant); simple.",
+          "source": "production-log checkpoint 11"
+        }
+      ],
+      "K04": [
+        {
+          "status": "accepted",
+          "text": "Code-made paper-cut legend scene; simple, stepped about 8 fps.",
+          "source": "HANDOFF 0.00"
+        }
+      ]
+    },
+    "ep02": {
+      "C05": [
+        {
+          "status": "accepted",
+          "text": "A partial listener at the right frame edge (every re-roll draws one); breaks the max-2-faces look.",
+          "source": "production-log stills fix1/fix2",
+          "suggest": "Remove the partial person at the right frame edge (fill with the background); keep the two main characters.",
+          "priority": "P1"
+        }
+      ],
+      "C10": [
+        {
+          "status": "resolved",
+          "text": "Dark blob over one eye at the end: re-rolled, now clean.",
+          "source": "production-log checkpoint 10-11"
+        }
+      ],
+      "C11": [
+        {
+          "status": "resolved",
+          "text": "Grandma walked around in a full-body frame instead of a close-up: re-rolled, now clean.",
+          "source": "production-log checkpoint 10-11"
+        }
+      ],
+      "C12": [
+        {
+          "status": "accepted",
+          "text": "Dad is a sepia silhouette from behind (never a face); the face-count flag is a false alarm. Keep it a silhouette, do not add a face.",
+          "source": "stills gate"
+        }
+      ],
+      "C13": [
+        {
+          "status": "defect",
+          "text": "END frame looks photographic and soft compared with the anime look.",
+          "source": "production-log stills fix1",
+          "suggest": "Make the picture painterly refined TV anime (cel shading, soft painted background) instead of photographic and soft; keep the composition and motion.",
+          "priority": "P1"
+        }
+      ],
+      "C17": [
+        {
+          "status": "false_alarm",
+          "text": "qc_clips FACE_SMEAR: the clip ends in an intended teary face.",
+          "source": "production-log checkpoint 10"
+        }
+      ],
+      "C23": [
+        {
+          "status": "false_alarm",
+          "text": "qc_clips FACE_SMEAR and TEXT flags are the camel and steam (no real text); also the camel counts as a 'person' in the stills gate.",
+          "source": "production-log checkpoint 10"
+        }
+      ],
+      "K01": [
+        {
+          "status": "accepted",
+          "text": "Code-made title hit; simple. Do not let an engine redraw the title lettering.",
+          "source": "HANDOFF 0.00"
+        }
+      ]
+    }
+  }
+}
