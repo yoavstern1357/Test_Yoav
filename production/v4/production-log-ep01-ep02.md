@@ -27,3 +27,11 @@ Lead: production sub-agent. Rules: nothing uploaded or published; every GPU job 
 - GPU this task so far: 15 + 15 + 13 = 43 min (finished jobs); running: `charsheets-v5-s2-001`.
 
 - Creator note 2026-11-29: local place/dish names (Nanxiang, Guangzhou, xiaolongbao) may use local-style pronunciation; TTS-input respellings (Nahn-shee-ahng, Gwahng-joh) are kept, captions and scripts keep the real spelling; the American accent applies to the English narration and dialogue.
+
+## Checkpoint 4 (2026-11-29): character sheets stage 2 done, refs approved by delegation
+- `charsheets-v5-s2-001` landed (74 images, about 15 min). QC: `tools/episode_maker/out/charsheets-v5/qc2.md` (1 face and 1 person everywhere, no text; Boy ribbon with two tails and sandals clean; Uncle bald, no hat except one false HAT? on the comic pose caused by the raised chopsticks; Uncle jacket still khaki, Grandma jacket renders mid jade but the checker says SAGE?).
+- Fix for the Uncle jacket: `tools/episode_maker/recolor_uncle.py` recolors the khaki linen to earth-brown #7A5230 (keeps folds, skips sash, towel, skin, head, sandals). Applied to all Uncle refs.
+- **Approved refs** (`tools/episode_maker/specs/refs/`, 20 files, 8.9 MB): front, q34, side, back, full, bust for Boy, Uncle, Grandma + `lineup_boy_uncle_land.png`. Boards to look at: `tools/episode_maker/out/charsheets-v5/final_boy.png`, `final_uncle.png`, `final_grandma.png`, `final_lineups.png`; full sheets: `out/charsheets-v5/stage2-sheets/*.png` (turnarounds, poses, expressions).
+- Weak spots: the 12 expression images per character came out as full-body figures (head-and-shoulders request ignored), so they are NOT used as expression refs; the Grandma/Boy lineup regressed to sage and was dropped.
+- Frozen prompt blocks written into `production/character-bible.md` ("FROZEN REFERENCE SHEETS AND STILL-PROMPT BLOCKS").
+- Camel, giant dumpling and Dad silhouette: to be generated with the stills job (extras of the stills input).
