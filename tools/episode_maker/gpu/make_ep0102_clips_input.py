@@ -61,6 +61,8 @@ def main():
             for key, base in (("start", cid.split("_")[1]), ("end", cid.split("_")[1] + "_end")):
                 p = os.path.join(a.frames, "ep" + e, base + ".png")
                 if not os.path.exists(p):
+                    if key == "end":
+                        item.pop("end"); continue         # START-only clip (e.g. e1_C20)
                     sys.exit(f"missing still {p}")
                 Image.open(p).convert("RGB").save(os.path.join(out, "images", f"{cid}{'' if key == 'start' else '_end'}.jpg"), quality=92)
                 item[key]["portrait"] = f"images/{cid}{'' if key == 'start' else '_end'}.jpg"

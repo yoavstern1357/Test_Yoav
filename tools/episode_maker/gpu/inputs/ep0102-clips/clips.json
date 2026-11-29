@@ -1,0 +1,864 @@
+{
+ "defaults": {
+  "backend": "ltx98d",
+  "width": 480,
+  "height": 832,
+  "fps": 12,
+  "gen_fps": 12,
+  "fit": "cover",
+  "upscale": [
+   720,
+   1280
+  ],
+  "crf": 14,
+  "post": {
+   "esrgan": true
+  },
+  "orientations": [
+   "portrait"
+  ],
+  "style": "soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation"
+ },
+ "clips": [
+  {
+   "id": "e1_C01",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He stares, frozen, as his right eye twitches twice and his lower lip starts to tremble. Mouth gently closed, not talking.",
+   "seconds": 3.42,
+   "seed": 9005,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C01.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C01_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C21",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. Both bite into their soup dumplings at the same moment; golden soup bursts and their eyes go wide with joy. Mouth gently closed, not talking.",
+   "seconds": 2.6,
+   "seed": 9010,
+   "variants": 1,
+   "motion": "medium",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C21.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C21_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C22",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The dumplings roll and bob around them while both laugh with their heads thrown back. Mouth gently closed, not talking.",
+   "seconds": 2.6,
+   "seed": 9015,
+   "variants": 1,
+   "motion": "medium",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C22.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C22_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C23",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. Both run in terror toward the lens while the giant dumpling rolls after them, mouth chomping. Mouth gently closed, not talking.",
+   "seconds": 2.5,
+   "seed": 9020,
+   "variants": 1,
+   "motion": "high",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C23.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C23_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C02",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. A warm host smile; his open hand sweeps down as he leans in toward the lens with bright, curious eyes. Mouth gently closed, not talking.",
+   "seconds": 3.55,
+   "seed": 9025,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C02.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C02_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C03",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He taps the chopstick-mic once against his palm; on the last word one eyebrow arches, curious. Mouth gently closed, not talking.",
+   "seconds": 2.76,
+   "seed": 9030,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C03.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C03_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C04",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Uncle and Grandma. No other people. The Uncle draws one long, deep breath of steam, his shoulders rising; his eyes pop open in bliss; Grandma keeps kneading, unimpressed. Mouth gently closed, not talking.",
+   "seconds": 3.01,
+   "seed": 9035,
+   "variants": 1,
+   "motion": "medium",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C04.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C04_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C05",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes slide to the lens and his lids drop, deadpan; nothing else moves. Mouth gently closed, not talking.",
+   "seconds": 2.5,
+   "seed": 9040,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C05.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C05_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C06",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She keeps her face perfectly flat; her eyes rise slowly to the lens; one eyebrow lifts a hair. Mouth gently closed, not talking.",
+   "seconds": 3.84,
+   "seed": 9045,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C06.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C06_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C07",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The cleaver chops fast, chop-chop-chop; the amber cubes jump and settle like little gems.",
+   "seconds": 4.67,
+   "seed": 9050,
+   "variants": 1,
+   "motion": "high",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C07.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C07_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C08",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen slowly as he understands; his brows rise. Mouth gently closed, not talking.",
+   "seconds": 2.8,
+   "seed": 9055,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C08.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C08_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C09",
+   "prompt": "Static camera, fixed framing. No people in the picture. Inside the skin the amber cubes slowly melt into golden soup; the skin sags softly with the weight.",
+   "seconds": 3.88,
+   "seed": 9060,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C09.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C09_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C10",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He thrusts the dumpling up beside his face, fierce and joyful. Mouth gently closed, not talking.",
+   "seconds": 2.34,
+   "seed": 9065,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C10.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C10_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C11",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy holds still, earnest; behind him, blurred, the Uncle pops the whole dumpling into his mouth. Mouth gently closed, not talking.",
+   "seconds": 3.67,
+   "seed": 9070,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C11.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C11_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C12",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. His cheeks swell and his face flushes from pink to red, eyes bulging. Mouth gently closed, not talking.",
+   "seconds": 2.55,
+   "seed": 9075,
+   "variants": 1,
+   "motion": "medium",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C12.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C12_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C13",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. The ribbon settles; he blinks once, deadpan. Mouth gently closed, not talking.",
+   "seconds": 2.5,
+   "seed": 9080,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C13.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C13_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C14",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. The hand presses the ice pack to his cheek; he winces, then goes limp with relief. Mouth gently closed, not talking.",
+   "seconds": 3.42,
+   "seed": 9085,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C14.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C14_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C15",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopsticks lower the dumpling gently into the spoon; it sags and wobbles.",
+   "seconds": 4.55,
+   "seed": 9090,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C15.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C15_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C16",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopstick pokes a tiny hole; a thread of steam escapes; the large hands tremble like an earthquake.",
+   "seconds": 4.88,
+   "seed": 9095,
+   "variants": 1,
+   "motion": "medium",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C16.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C16_end.jpg"
+   }
+  },
+  {
+   "id": "e1_C17",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. His eyes slowly open, shining with happy tears, and his smile trembles. Mouth gently closed, not talking.",
+   "seconds": 3.38,
+   "seed": 9100,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C17.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C17_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C19",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He starts a small smile, then his eyes drop and widen. Mouth gently closed, not talking.",
+   "seconds": 2.76,
+   "seed": 9105,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C19.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C19_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e1_C20",
+   "prompt": "Static camera, fixed framing. No people in the picture. Steam curls slowly across the little carving; nothing else moves.",
+   "seconds": 2.59,
+   "seed": 9110,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C20.jpg"
+   }
+  },
+  {
+   "id": "e2_C01",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He freezes bent over the stool; his eyes slide slowly to the spoon pressed against his forehead. Mouth gently closed, not talking.",
+   "seconds": 2.72,
+   "seed": 9115,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C01.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C01_end.jpg"
+   }
+  },
+  {
+   "id": "e2_C02",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy gives the lens one calm, deadpan look; behind him, blurred, the Uncle stays frozen mid-bend. Mouth gently closed, not talking.",
+   "seconds": 3.92,
+   "seed": 9120,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C02.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C02_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C03",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. A warm host smile; he lifts the little book toward the lens, proud and a bit shy. Mouth gently closed, not talking.",
+   "seconds": 2.59,
+   "seed": 9125,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C03.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C03_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C04",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He keeps the innocent face; his eyes dart sideways to check he is not watched. Mouth gently closed, not talking.",
+   "seconds": 3.13,
+   "seed": 9130,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C04.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C04_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C05",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He tilts his head and asks, openly curious. Mouth gently closed, not talking.",
+   "seconds": 3.09,
+   "seed": 9135,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C05.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C05_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C06",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. Her fingers pleat the edge round, one small fold after another, steady and unhurried.",
+   "seconds": 4.59,
+   "seed": 9140,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C06.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C06_end.jpg"
+   }
+  },
+  {
+   "id": "e2_C07",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He tips his head back, eyes shut, in slow theatrical agony. Mouth gently closed, not talking.",
+   "seconds": 4.8,
+   "seed": 9145,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C07.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C07_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C08",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. Her eyes rise slowly to the lens; one eyebrow lifts a hair. Mouth gently closed, not talking.",
+   "seconds": 2.34,
+   "seed": 9150,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C08.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C08_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C09",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She stops; her stern face slowly softens. Mouth gently closed, not talking.",
+   "seconds": 3.72,
+   "seed": 9155,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C09.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C09_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C10",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen and he draws a small breath, hoping. Mouth gently closed, not talking.",
+   "seconds": 2.05,
+   "seed": 9160,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C10.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C10_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C11",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. Her gaze drifts down toward the stool and her smile deepens. Mouth gently closed, not talking.",
+   "seconds": 5.0,
+   "seed": 9165,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C11.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C11_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C12",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The spoon lowers very slowly; steam curls; the lantern flickers once.",
+   "seconds": 3.63,
+   "seed": 9170,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C12.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C12_end.jpg"
+   }
+  },
+  {
+   "id": "e2_C13",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The small finger slides slowly along the first line of the page; steam curls across the paper.",
+   "seconds": 3.22,
+   "seed": 9175,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C13.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C13_end.jpg"
+   }
+  },
+  {
+   "id": "e2_C14",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. A small tender smile spreads slowly across her face. Mouth gently closed, not talking.",
+   "seconds": 2.72,
+   "seed": 9180,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C14.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C14_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C15",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He lifts his eyes to the lens, quietly certain. Mouth gently closed, not talking.",
+   "seconds": 2.88,
+   "seed": 9185,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C15.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C15_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C16",
+   "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The hand sets the spoon down gently; a thread of steam rises from the dumpling.",
+   "seconds": 4.88,
+   "seed": 9190,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C16.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C16_end.jpg"
+   }
+  },
+  {
+   "id": "e2_C17",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He trembles with effort, nose an inch from the dumpling, lips pressed tight. Mouth gently closed, not talking.",
+   "seconds": 3.13,
+   "seed": 9195,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C17.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C17_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C18",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He turns his eyes to the lens, lids dropping, deadpan. Mouth gently closed, not talking.",
+   "seconds": 2.67,
+   "seed": 9200,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C18.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C18_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C19",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She holds the point; her secret smile slowly grows. Mouth gently closed, not talking.",
+   "seconds": 3.92,
+   "seed": 9205,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C19.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C19_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C20",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He pumps his fist once, fierce and joyful. Mouth gently closed, not talking.",
+   "seconds": 2.34,
+   "seed": 9210,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C20.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C20_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C21",
+   "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy raises one eyebrow at the lens; behind him the blurred Uncle turns to the right. Mouth gently closed, not talking.",
+   "seconds": 3.38,
+   "seed": 9215,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C21.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C21_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C22",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He takes a quiet breath and lifts his eyes to the lens; the ribbon stirs. Mouth gently closed, not talking.",
+   "seconds": 2.17,
+   "seed": 9220,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C22.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C22_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C23",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. One tiny puff of steam from the Uncle's ear; the camel blinks slowly. Mouth gently closed, not talking.",
+   "seconds": 2.7,
+   "seed": 9225,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C23.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C23_end.jpg"
+   }
+  }
+ ]
+}
