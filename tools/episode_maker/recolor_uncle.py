@@ -35,3 +35,29 @@ def recolor(src, dst, target=(0x30, 0x52, 0x7A)):
     cv2.imwrite(dst, np.clip(res, 0, 255).astype(np.uint8)); return float(m.mean())
 if __name__ == "__main__":
     print(recolor(sys.argv[1], sys.argv[2]))
+
+
+def recolor_still(src, dst, target=(0x30, 0x52, 0x7A)):
+    """Scene stills: khaki / olive / light-brown linen (OpenCV hue 21-42) -> earth-brown #7A5230, no geometric exclusions (skin, sash, sandals and trousers sit at other hues)."""
+    bgr = cv2.imread(src); hsv = cv2.cvtColor(bgr, cv2.COLOR_BGR2HSV).astype(np.float32)
+    H, S, V = hsv[..., 0], hsv[..., 1] / 255, hsv[..., 2] / 255
+    m = ((H >= 16.5) & (H <= 42) & (S >= 0.22) & (S <= 0.62) & (V >= 0.25) & (V <= 0.92)).astype(np.uint8)
+    sash = ((H >= 9) & (H <= 20) & (S > 0.50) & (V > 0.6)).astype(np.uint8)
+    m[cv2.dilate(sash, np.ones((5, 5), np.uint8)) > 0] = 0                   # keep the orange sash orange
+    m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((5, 5), np.uint8)); m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, np.ones((9, 9), np.uint8))
+    n, lab, st, _ = cv2.connectedComponentsWithStats(m, 8)                  # only the jacket: the biggest blob (+ big neighbours), not walls / floor / trees
+    if n > 1:
+        big = st[1:, cv2.CC_STAT_AREA].max(); keep = [i + 1 for i in range(n - 1) if st[i + 1, cv2.CC_STAT_AREA] >= 0.5 * big]
+        core = np.isin(lab, keep).astype(np.uint8)
+        hull = cv2.dilate(core, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (101, 101)))     # bridges the sash: pieces of the same jacket above and below it
+        m = (m.astype(bool) & hull.astype(bool)).astype(np.uint8)
+        n2, lab2, st2, _ = cv2.connectedComponentsWithStats(m, 8)
+        m = np.isin(lab2, [i for i in range(1, n2) if st2[i, cv2.CC_STAT_AREA] > 0.004 * m.size]).astype(np.uint8)
+    m = cv2.morphologyEx(m, cv2.MORPH_CLOSE, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (25, 25)))
+    mf = cv2.GaussianBlur(m.astype(np.float32), (0, 0), 1.2)[..., None]
+    th, ts, tv = cv2.cvtColor(np.uint8([[target]]), cv2.COLOR_BGR2HSV)[0, 0].astype(np.float32)
+    ref_v = max(float(np.median(V[m > 0])), 0.01) if m.sum() else 0.6
+    nv = np.clip(V / ref_v * (tv / 255), 0, 1)
+    out = np.stack([np.full_like(H, th), np.clip(S * 255 * 1.0 + 20, 90, 200), nv * 255], -1)
+    rec = cv2.cvtColor(out.astype(np.uint8), cv2.COLOR_HSV2BGR).astype(np.float32)
+    cv2.imwrite(dst, np.clip(bgr.astype(np.float32) * (1 - mf) + rec * mf, 0, 255).astype(np.uint8)); return float(m.mean())
