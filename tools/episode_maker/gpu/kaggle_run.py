@@ -90,6 +90,15 @@ def main():
         sys.exit(f"task {task!r} needs {input_json} in {job['input']}")
     user = username()
     print("kaggle user ok", flush=True)
+    if job.get("fetch_only"):
+        # Only download the output of an already finished kernel (slug = prefix + run_id): no upload, no new session.
+        k_slug = slug_prefix + job["run_id"].lower().replace("_", "-")
+        print("fetch_only:", f"{user}/{k_slug}", flush=True)
+        status = sh("kaggle", "kernels", "status", f"{user}/{k_slug}", check=False).lower()
+        os.makedirs(a.out, exist_ok=True)
+        sh("kaggle", "kernels", "output", f"{user}/{k_slug}", "-p", a.out, check=False)
+        open(os.path.join(a.out, "kaggle_status.txt"), "w").write(status)
+        return
     work = tempfile.mkdtemp()
 
     # 1. dataset
