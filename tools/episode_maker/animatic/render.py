@@ -114,8 +114,35 @@ def audio(ep, lay, total, out_wav, silences):
         return m
     mm = synth.music(total, mood_at, change_times=[c[0] for c in chg])
     mus[: len(mm)] = mm
-    if os.environ.get("MUSIC_BED") != "1":      # creator feedback 2026-11-28: no synthesized music bed (set MUSIC_BED=1 to bring it back)
+    if os.environ.get("MUSIC_BED") != "1" and not os.environ.get("MUSIC_FILE"):      # creator feedback 2026-11-28: no synthesized music bed (set MUSIC_BED=1 to bring it back)
         mus[:] = 0
+    mf = os.environ.get("MUSIC_FILE")           # generated bed (ACE-Step) looped under the whole episode, off on the "off" moods
+    if mf:
+        def load_bed(f, gain_rms=0.09):
+            w, sr0 = sf.read(f, dtype="float32", always_2d=True); w = w.mean(axis=1)
+            w = signal.resample_poly(w, SR, sr0).astype(np.float32)
+            return w / (np.sqrt(np.mean(w ** 2)) + 1e-9) * gain_rms
+        def loop(w, length, xf=0.5):
+            x = int(xf * SR); out = w.copy()
+            while len(out) < length:
+                f = np.linspace(0, 1, x, dtype=np.float32)
+                out = np.concatenate([out[:-x], out[-x:] * (1 - f) + w[:x] * f, w[x:]])
+            return out[:length]
+        bed = loop(load_bed(mf), n)
+        bed *= np.minimum(1, np.arange(n) / (1.5 * SR)).astype(np.float32)
+        mus[:] = bed
+        cue = os.environ.get("MUSIC_CUE")        # emotional cue under the Dad beat (ep02 C12-C15)
+        if cue and ep == "ep02":
+            ids = [o for o in lay if o["id"] in ("C12", "C13", "C14", "C15")]
+            a0, b0 = ids[0]["t0"], ids[-1]["t0"] + ids[-1]["dur"]
+            cw = load_bed(cue)[: int((b0 - a0) * SR)]
+            ramp = np.minimum(1, np.minimum(np.arange(len(cw)) / SR / 0.8, (len(cw) - np.arange(len(cw))) / SR / 0.8)).astype(np.float32)
+            i0, i1 = int(a0 * SR), int(a0 * SR) + len(cw)
+            mus[i0:i1] *= 1 - ramp; mus[i0:i1] += cw * ramp
+        for o in lay:                            # off moods: silence with 0.3 s ramps
+            if mood_for(o, ep) == "off":
+                i, j = int(o["t0"] * SR), int((o["t0"] + o["dur"]) * SR)
+                mus[i:j] *= 0
     # held tone: Episode 1 C19-C20 (music drops out on "Wait", one tone, cut at the end)
     if ep == "ep01":
         a = [o for o in lay if o["id"] in ("C19", "C20")]
