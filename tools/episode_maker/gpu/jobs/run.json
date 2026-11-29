@@ -1,1 +1,1 @@
-{"run_id": "voice-redesign-v6-001", "task": "tts", "input": "tools/episode_maker/gpu/inputs/voice-redesign-v6", "backend": "qwen3", "smoke": false, "only": "", "max_minutes": 25}
+{"run_id": "ep0102-stills-001", "task": "images", "input": "tools/episode_maker/gpu/inputs/ep0102-stills", "backend": "klein", "smoke": false, "only": "", "max_minutes": 70}

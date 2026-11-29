@@ -1,0 +1,1635 @@
+{
+ "defaults": {
+  "backend": "klein",
+  "width": 768,
+  "height": 1344,
+  "variants": 1,
+  "ref_max": 704,
+  "orientations": [
+   "portrait"
+  ]
+ },
+ "images": [
+  {
+   "id": "e1_C01",
+   "seed": 7007,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up, centred: the Uncle, completely bald with a thin curled mustache and an earth-brown linen jacket, sitting very still on a low wooden stool, a blue ice pack tied to his left cheek, tongue stiffly out, eyes wide and haunted, a bead of sweat on his bald head; an old canal lane softly blurred behind him, cool morning light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C01_end",
+   "seed": 7007,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C01",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing, pose and light; change only: his right eye is squeezed half shut in a twitch and his lower lip trembles. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C21",
+   "seed": 7014,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Boy and the Uncle. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Boy in his conical leaf hat with an orange chin ribbon and the Uncle, completely bald with a thin curled mustache and an earth-brown linen jacket, side by side at a steaming street stall, each holding a plump soup dumpling in chopsticks just before their wide open smiling mouths, eyes shining, steam rising, warm golden light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C21_end",
+   "seed": 7014,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C21",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: each dumpling is bitten and golden soup bursts out of it, their cheeks round, eyes wide with joy. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C22",
+   "seed": 7021,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_q34.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/uncle_q34.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Boy and the Uncle. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Wide shot of a huge round pool filled to the brim with plump pleated soup dumplings like a ball pit, warm golden light and soft steam; the Boy in his conical leaf hat with an orange chin ribbon sits waist-deep in dumplings at left, laughing, and the Uncle, completely bald with a thin curled mustache, lounges at right on one big dumpling like a float, laughing, eyes shut with joy. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C22_end",
+   "seed": 7021,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C22",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_q34.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: the dumplings have shifted and bobbed, the Boy's arms are thrown up and the Uncle's float has tilted him back, both still laughing. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C23",
+   "seed": 7028,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_q34.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/uncle_q34.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Boy and the Uncle. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Wide shot of an old Asian city street at dusk lined with glowing paper lanterns; the Boy in his conical leaf hat with an orange chin ribbon and the Uncle, completely bald with a thin curled mustache, run side by side straight toward the lens with wide terrified eyes and open mouths; far behind them a giant round pleated dumpling with a huge toothy mouth and no eyes, softly blurred, steam rising from its top. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C23_end",
+   "seed": 7028,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C23",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_q34.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: both are a step closer to the lens, their eyes even wider, and the giant dumpling is right behind them with its mouth open wide. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C02",
+   "seed": 7035,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Medium close-up of the Boy in his conical leaf hat with an orange chin ribbon, at a small steaming food stall in an old canal town, facing the lens, one open hand raised in a friendly welcome, a warm bright smile; bamboo steamers softly blurred behind him, warm morning light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C02_end",
+   "seed": 7035,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C02",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: his hand is lowered and he leans a little closer, eyes bright. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C03",
+   "seed": 7042,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy at the stall, a chopstick held like a microphone at chin height, eyebrows lifted, eyes shining with curiosity, steam lit gold behind him. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C03_end",
+   "seed": 7042,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C03",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: one eyebrow arched higher and the chopstick tilted toward the lens. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C04",
+   "seed": 7049,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_q34.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/grandma_q34.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Uncle and Grandma. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Medium shot of a tiny old food stall with stacked bamboo steamers breathing steam; the Uncle, bald with a thin curled mustache, in the foreground at right, crouched with his face in the steam, eyes closed, nostrils wide; Grandma, with a white-grey bun held by two crossed wooden pins and a cream apron, behind the counter at left, kneading dough, eyes down. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C04_end",
+   "seed": 7049,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C04",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_q34.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the Uncle's eyes are wide open with wonder and his chin is lifted into the steam; Grandma is still kneading with her eyes down. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C05",
+   "seed": 7056,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy at the stall, turned three-quarters toward the lens, a flat unimpressed face, steam drifting behind him. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C05_end",
+   "seed": 7056,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C05",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his eyelids lowered to a half-lidded deadpan and his eyes slid to the lens. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C06",
+   "seed": 7063,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: Grandma. No other person, no duplicate, no reflection of a person. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Medium close-up of Grandma, her white-grey bun held by two crossed wooden pins, behind her counter, holding one finished pleated dumpling at chest height in her floury fingers, eyes down on it, a calm flat face, steam between her and the lens. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C06_end",
+   "seed": 7063,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C06",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: her eyes lifted to the lens and one eyebrow raised a millimeter. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C07",
+   "seed": 7070,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro on a wooden board in warm side light: a block of amber pork-skin jelly; an old woman's floury hand holds a cleaver raised above it; only the hand is visible. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e1_C07_end",
+   "seed": 7070,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e1_C07",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: the jelly is a neat heap of tiny glistening cubes and the cleaver rests flat on the board. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C08",
+   "seed": 7077,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy at the counter, chin just above its edge, eyes fixed on something below the lens, curious, steam lit gold behind him. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C08_end",
+   "seed": 7077,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C08",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his eyes huge and his mouth slightly open in wonder. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C09",
+   "seed": 7084,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No people in the picture. Scene: Macro of one soup dumpling in a bamboo steamer, its thin pleated skin glowing see-through, small amber jelly cubes visible inside, steam curling up, warm light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e1_C09_end",
+   "seed": 7084,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e1_C09",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: the cubes have melted into golden soup that fills the skin, with one gentle ripple. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C10",
+   "seed": 7091,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, completely bald with a thin curled mustache, chin up, one hand holding a plump soup dumpling pinched in chopsticks raised beside his face, mouth closed in a fierce grin, eyes blazing. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C10_end",
+   "seed": 7091,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C10",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the chopsticks raised higher and his eyes squeezed shut in fierce joy. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C11",
+   "seed": 7098,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Boy and the Uncle. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Boy facing the lens with calm host poise, chopstick-mic in hand; behind him, soft and out of focus, the Uncle holds a soup dumpling up near his open mouth with chopsticks. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C11_end",
+   "seed": 7098,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C11",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: behind the Boy, the out-of-focus Uncle's cheeks are round and full and the dumpling is gone. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C12",
+   "seed": 7105,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, bald with a thin curled mustache, at the stall with his cheeks puffed round and full, lips pressed shut, eyes wide. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C12_end",
+   "seed": 7105,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C12",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his cheeks even rounder, his face flushed red and his eyes bulging with tears at the corners. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C13",
+   "seed": 7112,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy facing the lens, flat-faced, his hat ribbon blown out sideways, a puff of steam drifting behind him. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C13_end",
+   "seed": 7112,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C13",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the ribbon has settled down and his eyes are half-lidded. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C14",
+   "seed": 7119,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, bald with a thin curled mustache, sitting in a wooden water barrel, water up to his chest, dripping, tongue out, humbled eyes; an old woman's hand holds a blue ice pack just beside his cheek; only the hand is visible. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C14_end",
+   "seed": 7119,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C14",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the ice pack is pressed against his cheek and a thin wisp of steam rises from his head. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C15",
+   "seed": 7126,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro: chopsticks in an old woman's hand pinch a soup dumpling by its twisted top knot above a white porcelain spoon; soft steam; only the hand is visible. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e1_C15_end",
+   "seed": 7126,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e1_C15",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the dumpling rests in the spoon, sagging softly like a small water balloon. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C16",
+   "seed": 7133,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro: the soup dumpling resting in a white spoon held by a large man's two trembling hands; the tip of a chopstick just touching its skin; only the hands are visible. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e1_C16_end",
+   "seed": 7133,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e1_C16",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: a tiny hole in the skin with a thin thread of steam curling out. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C17",
+   "seed": 7140,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, bald with a thin curled mustache, eyes closed in bliss, a white spoon held just below his chin, steam curling up past his cheek, a soft smile with lips closed, warm light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C17_end",
+   "seed": 7140,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C17",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: his eyes are open and brimming with happy tears. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C19",
+   "seed": 7147,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Soft close-up of the Boy in warm late light, the stall blurred behind him, a small smile, eyes lowered toward something just below the lens. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e1_C19_end",
+   "seed": 7147,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e1_C19",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: his eyes wide and his smile gone, quiet surprise. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e1_C20",
+   "seed": 7154,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No people in the picture. Scene: Macro of the worn edge of an old wooden stool in warm side light: a small carved doodle of a conical hat above a dumpling is scratched into the wood; no people. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e1_C20_end",
+   "seed": 7154,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e1_C20",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: a thin curl of steam drifts across the carving. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C01",
+   "seed": 7161,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, completely bald with a thin curled mustache and an earth-brown linen jacket, frozen bent halfway down toward a small worn wooden stool, eyes wide and guilty; the tip of a wooden spoon held by an old woman's floury hand is pressed against his forehead; only the hand is visible; an old canal lane softly blurred behind him, morning light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C01_end",
+   "seed": 7161,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C01",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: one bead of sweat on his bald head and his eyes slid sideways to the spoon. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C02",
+   "seed": 7168,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Boy and the Uncle. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Boy in his conical leaf hat with an orange chin ribbon facing the lens with calm host poise; behind him, soft and out of focus, the Uncle still frozen bent halfway down toward a small wooden stool. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C02_end",
+   "seed": 7168,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C02",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the Boy's eyebrow raised and the out-of-focus Uncle behind him has not moved at all. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C03",
+   "seed": 7175,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Medium close-up of the Boy at a small steaming food stall in an old canal town, holding a small worn leather book tied with a string in both hands, a warm smile; bamboo steamers softly blurred behind him, warm morning light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C03_end",
+   "seed": 7175,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C03",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: he lifts the book a little higher toward the lens. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C04",
+   "seed": 7182,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, completely bald with a thin curled mustache, bent halfway down, a sly innocent face, one eyebrow raised, lips pressed in a thin hopeful smile. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C04_end",
+   "seed": 7182,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C04",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his sly smile broadened and his eyes darted sideways. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C05",
+   "seed": 7189,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy at the stall, turned toward someone just beside the lens, curious, eyebrows lifted, steam drifting behind him. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C05_end",
+   "seed": 7189,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C05",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his head tilted a little and his lips parted to ask. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C06",
+   "seed": 7196,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro in warm light: an old woman's floury hands hold a round dough wrapper around a small ball of pork filling, her thumb and finger pinching the edge into the first pleat; only the hands are visible. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e2_C06_end",
+   "seed": 7196,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e2_C06",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: a ring of fine pleats now circles the dumpling, closed at the top. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C07",
+   "seed": 7203,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, completely bald with a thin curled mustache, slumped on a low wooden stool, his chin on his fist, wet dramatic eyes fixed on the lens. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C07_end",
+   "seed": 7203,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C07",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his head tipped back and his eyes shut in theatrical agony. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C08",
+   "seed": 7210,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: Grandma. No other person, no duplicate, no reflection of a person. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Medium close-up of Grandma, her white-grey bun held by two crossed wooden pins, behind her counter, pleating a dumpling in her floury fingers, eyes down, a flat calm face. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C08_end",
+   "seed": 7210,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C08",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: her eyes lifted to the lens and one eyebrow raised a millimeter. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C09",
+   "seed": 7217,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: Grandma. No other person, no duplicate, no reflection of a person. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Close-up of Grandma, looking up from her dough for the first time at something just above the lens, flour on her cheek, a stern face, warm light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C09_end",
+   "seed": 7217,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C09",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: her face softened and her eyes glistening. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C10",
+   "seed": 7224,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy in his conical leaf hat looking up at someone just above the lens, hopeful, lips parted. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C10_end",
+   "seed": 7224,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C10",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his eyes wide and a small, brave breath. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C11",
+   "seed": 7231,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: Grandma. No other person, no duplicate, no reflection of a person. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Close-up of Grandma, eyes glistening, a faint warm smile, looking toward the lens, warm lantern light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C11_end",
+   "seed": 7231,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C11",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: her gaze lowered toward a small wooden stool and her smile deeper. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C12",
+   "seed": 7238,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Sepia, warm dusk: a man's silhouette seen from behind wearing a conical leaf hat, seated on a small wooden stool at the same food stall, lantern light, a spoon held above a steaming dumpling; his face is never visible. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, face",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e2_C12_end",
+   "seed": 7238,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, face",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e2_C12",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: the spoon lowered to the dumpling, steam rising, his shoulders relaxed. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C13",
+   "seed": 7245,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro of an open old book on a wooden counter in warm light: a faded ink sketch of a small food stall with a little stool and a steaming dumpling, a tiny doodle of a conical hat above a dumpling in the corner, and a few lines of faded brush strokes; a child's finger rests beneath the first line. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e2_C13_end",
+   "seed": 7245,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e2_C13",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: the child's finger has slid along the first line and a thin curl of steam drifts across the page. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C14",
+   "seed": 7252,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: Grandma. No other person, no duplicate, no reflection of a person. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Close-up of Grandma, a soft faraway look, flour on her cheek, warm lantern light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C14_end",
+   "seed": 7252,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C14",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: a small tender smile. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C15",
+   "seed": 7259,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy in warm late light, the small worn book held against his chest, a quiet hopeful look, eyes lowered. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C15_end",
+   "seed": 7259,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C15",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: his eyes lifted to the lens, steady and certain. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C16",
+   "seed": 7266,
+   "variants": 1,
+   "refs": [],
+   "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro: an old woman's hand sets a white porcelain spoon holding one soup dumpling on a worn wooden counter, soft steam rising; only the hand is visible. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "orientations": [
+    "portrait"
+   ],
+   "keep_characters": false
+  },
+  {
+   "id": "e2_C16_end",
+   "seed": 7266,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+   "keep_characters": false,
+   "refs": [
+    {
+     "path": "@e2_C16",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: the hand has withdrawn and a tiny hole in the skin sends up a thread of steam. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C17",
+   "seed": 7273,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, completely bald with a thin curled mustache, bent over a white spoon with a soup dumpling just below his chin, nostrils flared, eyes locked on the dumpling, lips pressed tight and trembling. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C17_end",
+   "seed": 7273,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C17",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his whole face trembling harder and one tear on his cheek. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C18",
+   "seed": 7280,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Close-up of the Boy facing the lens, flat-faced, steam drifting behind him. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C18_end",
+   "seed": 7280,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C18",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his eyelids lowered to a half-lidded deadpan. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C19",
+   "seed": 7287,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: Grandma. No other person, no duplicate, no reflection of a person. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Scene: Medium close-up of Grandma leaning over her counter, one arm raised and pointing far off to the right, a small secret smile, steam behind her. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C19_end",
+   "seed": 7287,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, glasses, earrings, headscarf, pale green jacket, sage green, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C19",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/grandma_bust.png",
+     "role": "Grandma exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: her eyebrows lifted and her smile wider. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C20",
+   "seed": 7294,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, completely bald with a thin curled mustache, chin up, one fist raised beside his face, a bulging travel bundle on his back with a bamboo steamer strapped to it, mouth closed in a fierce grin, eyes blazing. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C20_end",
+   "seed": 7294,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C20",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: his fist raised higher and his eyes squeezed shut in fierce joy. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C21",
+   "seed": 7301,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    },
+    {
+     "path": "refs/uncle_bust.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly exactly TWO people in the picture: the Boy and the Uncle. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Boy facing the lens, flat; behind him, soft and out of focus, the Uncle with a bulging travel bundle on his back and a fist raised. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C21_end",
+   "seed": 7301,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C21",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the Boy's eyebrow raised and the blurred Uncle turned toward the right, ready to go. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C22",
+   "seed": 7308,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Soft close-up of the Boy in warm late light, the small worn book held to his chest, the stall blurred behind him, a small smile, eyes lowered. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C22_end",
+   "seed": 7308,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C22",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/boy_bust.png",
+     "role": "the Boy exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing and light; change only: his eyes meet the lens, a tender smile, the hat ribbon lifted by a breeze. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  },
+  {
+   "id": "e2_C23",
+   "seed": 7315,
+   "variants": 1,
+   "refs": [
+    {
+     "path": "refs/uncle_q34.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Medium shot: the Uncle, completely bald with a thin curled mustache, sitting on a small stool beside a bulging travel bundle, giving a thumbs up with eyes shut in pride; beside him a calm camel with a small bamboo steamer on its back, staring into the lens. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos.",
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "orientations": [
+    "portrait"
+   ]
+  },
+  {
+   "id": "e2_C23_end",
+   "seed": 7315,
+   "variants": 1,
+   "orientations": [
+    "portrait"
+   ],
+   "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+   "keep_characters": true,
+   "refs": [
+    {
+     "path": "@e2_C23",
+     "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"
+    },
+    {
+     "path": "refs/uncle_q34.png",
+     "role": "the Uncle exactly (face, costume, colors, proportions); only this one character"
+    }
+   ],
+   "prompt": "The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: a tiny puff of steam rises from the Uncle's ear and the camel's eyes are closed mid-blink. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos."
+  }
+ ]
+}
