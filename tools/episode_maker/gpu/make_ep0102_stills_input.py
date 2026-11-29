@@ -45,10 +45,23 @@ def who_line(c):
     return f"Exactly {words} in the picture: " + " and ".join(NAME[x] for x in names) + ". No other person, no duplicate, no reflection of a person."
 
 
+XTRA = {   # re-roll hints per clip (second pass, targeted fixes)
+    "e1_C04": " Grandma is a short elderly WOMAN with white-grey hair in a bun with two crossed wooden pins, a deep jade-green jacket and cream apron, NO mustache, NOT bald; the Uncle is the big bald man with the mustache; two clearly different people.",
+    "e1_C05": " Nobody else is in the picture, no person in the background.", "e1_C21": " Nobody else is in the picture, no third person anywhere, the background has no people.",
+    "e2_C05": " Nobody else is in the picture, no second person, no one at the edge of the frame.",
+    "e2_C12": " A flat sepia monochrome silhouette of a man seen from behind, wearing a conical leaf hat, warm golden dusk light, no face visible at all.",
+}
+UNCLE_DARK = "a DARK chocolate-brown (#5A3A22, coffee-brown, never green, never khaki, never olive, never tan) linen"
+
+
 def main():
     args = sys.argv[1:]
     land = "--land" in args
-    only = []
+    only = []; seed_add = 0; nvar = 1
+    if "--seedadd" in args:
+        seed_add = int(args[args.index("--seedadd") + 1]); args = [a for a in args if a not in ("--seedadd", str(seed_add))]
+    if "--variants" in args:
+        nvar = int(args[args.index("--variants") + 1]); args = [a for a in args if a not in ("--variants", str(nvar))]
     if "--only" in args:
         only = args[args.index("--only") + 1].split(","); args = [a for a in args if a not in ("--only", ",".join(only))]
     pos = [a for a in args if not a.startswith("--")]
@@ -68,17 +81,19 @@ def main():
                 r = ref_for(n, c["shot"]); refs.append(r)
                 shutil.copy(os.path.join(EM, "specs", "refs", os.path.basename(r["path"])), os.path.join(out, "refs", os.path.basename(r["path"])))
             cast = " ".join(f"{LOOK[n]}." for n in names)
+            if only and "uncle" in names:
+                cast = cast.replace("a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket", UNCLE_DARK.replace("a DARK", "a DARK", 1) + " work jacket")
             neg = ", ".join([BASE_NEG] + [NEG[n] for n in names])
             if "dad" in c["partial"]:
                 neg += ", face"
-            start = (f"{who_line(c)} {cast} Scene: {c['start_kf']}" + comp(c["caption"]) + " " + STYLE).replace("  ", " ")
-            it = dict(id=cid, seed=seed, variants=1, refs=refs, prompt=start, negative=neg, orientations=["landscape" if land else "portrait"])
+            start = (f"{who_line(c)} {cast} Scene: {c['start_kf']}" + comp(c["caption"]) + " " + STYLE + (XTRA.get(cid, "") if only else "")).replace("  ", " ")
+            it = dict(id=cid, seed=seed + seed_add, variants=nvar, refs=refs, prompt=start, negative=neg, orientations=["landscape" if land else "portrait"])
             if not refs:
                 it["keep_characters"] = False
             items.append(it)
             endp = (f"The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. {c['end_kf']} " + STYLE)
-            items.append(dict(id=cid + "_end", seed=seed, variants=1, orientations=it["orientations"], negative=neg, keep_characters=bool(refs),
-                              refs=[{"path": "@" + cid, "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"}] + refs[:1], prompt=endp))
+            items.append(dict(id=cid + "_end", seed=seed + seed_add, variants=nvar, orientations=it["orientations"], negative=neg, keep_characters=bool(refs),
+                              refs=[{"path": "@" + cid + ("__v1" if nvar > 1 else ""), "role": "the START frame of the same shot: keep place, framing, people, costumes and style identical"}] + refs[:1], prompt=endp))
     job = {"defaults": {"backend": "klein", "width": 768, "height": 1344, "variants": 1, "ref_max": 704, "orientations": ["landscape" if land else "portrait"]}, "images": items}
     json.dump(job, open(os.path.join(out, "images.json"), "w"), indent=1, ensure_ascii=False)
     print(len(items), "images ->", out)

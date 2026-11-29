@@ -40,3 +40,5 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | ep0102-stills-001 | images (klein, Ep1+Ep2: START+END for 45 AI clips, portrait only, 90 images, refs = approved sheets) | planned about 35 (cap 70) | 2026-11-29 |
 | voice-redesign-v6-001 | RESULT: complete, 98 wavs; kernel about 14 min | about 14 | 2026-11-29 |
 | voices-v6-final-001 | tts (qwen3 v6 cast: 27 lines x 3 variants for Uncle/Grandma/Narrator + 2 Boy name lines) | planned about 14 (cap 25) | 2026-11-29 |
+| ep0102-stills-001 | RESULT: complete, 90 images | about 20 (wall; fill in) | 2026-11-29 |
+| ep0102-stills-fix1-001 | images (klein, 16 clips START+END re-roll: khaki Uncle jacket, Grandma drawn bald in C04, background extras, Dad silhouette; 32 images) | planned about 12 (cap 40) | 2026-11-29 |
