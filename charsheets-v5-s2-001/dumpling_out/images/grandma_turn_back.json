@@ -1,0 +1,19 @@
+{
+ "id": "grandma_turn_back",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 6330,
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 22.8,
+ "prompt": "Reference images: image 1 is Grandma exactly (bun with crossed pins, face, jade jacket, apron, colors, proportions); only this one woman (full body); image 2 is the same character, face close-up. Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). Character model sheet view. Exactly ONE character in the whole image: Grandma. No other person, no second figure, no duplicate, no reflection. Grandma, the old dumpling master: a sturdy short elderly woman, about 4.5 heads tall, calm and kind, white-grey hair pulled back flat into a tall round bun pierced by two crossed plain wooden pins, calm half-closed crescent eyes with smile lines, small straight brows, round-square face with soft cheeks, a DEEP JADE-GREEN (#2F6B4F, dark saturated green, clearly NOT pale sage) cotton jacket with a high collar and a side opening, sleeves tied back above the elbows with an orange cord, a long plain cream apron to mid-shin with an orange apron sash, dark trousers, black cloth shoes, a little flour on her hands, a short thin wooden rolling pin tucked in the apron sash. No glasses, no earrings, no headscarf, no sage or pale-green clothes. Full body from head to feet, back view seen from directly behind, arms relaxed, calm neutral friendly expression, feet on a plain floor line, exactly the same design, size and colors as the references. Vertical composition. Soft watercolor anime, refined TV anime character illustration in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light. Plain flat cream background (#FFFAF0) everywhere, no scenery, no props unless named, no frame, no border. No text, no labels, no numbers, no letters, no logos. Avoid: glasses, earrings, headscarf, light green jacket, sage-green, second person, child, kimono, text.",
+ "negative": "glasses, earrings, headscarf, light green jacket, sage-green, second person, child, kimono, text",
+ "refs": [
+  "refs/grandma_full.png",
+  "refs/grandma_bust.png"
+ ]
+}

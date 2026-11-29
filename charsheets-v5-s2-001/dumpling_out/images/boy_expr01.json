@@ -1,0 +1,19 @@
+{
+ "id": "boy_expr01",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 6300,
+ "size": [
+  768,
+  768
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 12.4,
+ "prompt": "Reference images: image 1 is the same character, face close-up; image 2 is the Boy exactly (face, hat, chin ribbon, tunic, sash, trousers, sandals, colors, proportions); only this one child (full body). Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). Character expression portrait. Exactly ONE character in the whole image: the Boy. No other person, no second figure, no duplicate, no reflection. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Head and shoulders portrait, front view with a very slight three-quarter turn, expression: curious and neutral, calm friendly closed-mouth look. The same face design, headwear or bare head, hair and costume as the references. Square composition, vertical composition. Soft watercolor anime, refined TV anime character illustration in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light. Plain flat cream background (#FFFAF0) everywhere, no scenery, no props unless named, no frame, no border. No text, no labels, no numbers, no letters, no logos. Avoid: second person, adult, bag, shoulder strap, pocket, shoes, missing chin ribbon, thin string, white clothes, kimono, text.",
+ "negative": "second person, adult, bag, shoulder strap, pocket, shoes, missing chin ribbon, thin string, white clothes, kimono, text",
+ "refs": [
+  "refs/boy_bust.png",
+  "refs/boy_full.png"
+ ]
+}

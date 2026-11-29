@@ -1,0 +1,19 @@
+{
+ "id": "uncle_expr06__v1",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 6405,
+ "size": [
+  768,
+  768
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 12.6,
+ "prompt": "Reference images: image 1 is the same character, face close-up; image 2 is the Uncle exactly (bald head, mustache, jacket, towel, sash, trousers, sandals, colors, proportions); only this one man (full body). Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). Character expression portrait. Exactly ONE character in the whole image: the Uncle. No other person, no second figure, no duplicate, no reflection. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, clearly NOT khaki, NOT olive, NOT tan) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Head and shoulders portrait, front view with a very slight three-quarter turn, expression: humbled: head lowered, eyebrows tilted, mustache drooping. The same face design, headwear or bare head, hair and costume as the references. Square composition, vertical composition. Soft watercolor anime, refined TV anime character illustration in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light. Plain flat cream background (#FFFAF0) everywhere, no scenery, no props unless named, no frame, no border. No text, no labels, no numbers, no letters, no logos. Avoid: khaki jacket, olive jacket, tan jacket, hat, cap, headband, hair on the head, beard, side fringe, thick bushy mustache, kimono, gi, karate uniform, second person, child, text.",
+ "negative": "khaki jacket, olive jacket, tan jacket, hat, cap, headband, hair on the head, beard, side fringe, thick bushy mustache, kimono, gi, karate uniform, second person, child, text",
+ "refs": [
+  "refs/uncle_bust.png",
+  "refs/uncle_full.png"
+ ]
+}

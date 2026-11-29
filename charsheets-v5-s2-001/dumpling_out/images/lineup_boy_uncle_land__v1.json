@@ -1,0 +1,19 @@
+{
+ "id": "lineup_boy_uncle_land__v1",
+ "orientation": "landscape",
+ "backend": "klein",
+ "seed": 6954,
+ "size": [
+  1344,
+  768
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 19.6,
+ "prompt": "Reference images: image 1 is the Boy exactly (face, hat, chin ribbon, tunic, sash, trousers, sandals, colors, proportions); only this one child (full body); image 2 is the Uncle exactly (bald head, mustache, jacket, towel, sash, trousers, sandals, colors, proportions); only this one man (full body). Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). Scale lineup. Exactly TWO characters in the whole image, no third person: the Boy (small, his head top at the Uncle's belt) standing next to the Uncle (very large, a head and a half taller than anyone), both full body, side by side, front view, relaxed, friendly, both feet visible. Each keeps exactly the design of its reference. Wide horizontal 16:9 composition. Soft watercolor anime, refined TV anime character illustration in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light. Plain flat cream background (#FFFAF0) everywhere, no scenery, no props unless named, no frame, no border. No text, no labels, no numbers, no letters, no logos. Wide horizontal 16:9 composition, cinematic widescreen framing with the subjects spread across the width and open space on both sides, not a cropped vertical picture. Avoid: third person, duplicate, hat on the Uncle, text.",
+ "negative": "third person, duplicate, hat on the Uncle, text",
+ "refs": [
+  "refs/boy_full.png",
+  "refs/uncle_full.png"
+ ]
+}
