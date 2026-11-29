@@ -1,0 +1,1316 @@
+[{"stream_name":"stderr","time":7.696888686,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.696931803,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.696936041,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.696938468,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.273516249,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.273549552,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.273553216,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.273555792,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.422755132,"data":"Kaggle\n"}
+,{"stream_name":"stdout","time":9.422783826,"data":"GPU 0: Tesla T4 (UUID: GPU-8ff89bdb-edcf-b206-097f-6129eb9d751d)\n"}
+,{"stream_name":"stdout","time":9.422788765,"data":"GPU 1: Tesla T4 (UUID: GPU-b80670c9-8c1a-8f0b-6526-f2e9d7ceb0e1)\n"}
+,{"stream_name":"stdout","time":9.422792595,"data":"\n"}
+,{"stream_name":"stdout","time":38.342277603,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":38.342305683,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":38.342311426,"data":"ydata-profiling 4.18.4 requires numpy\u003c2.4,\u003e=1.22, but you have numpy 2.5.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.342329435,"data":"litellm 1.109.1 requires huggingface-hub\u003c2.0,\u003e=0.34.0, but you have huggingface-hub 2.5.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.342336261,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.34234036,"data":"datasets 4.8.5 requires huggingface-hub\u003c2.0,\u003e=0.25.0, but you have huggingface-hub 2.5.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.34234413,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.342348003,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.342352258,"data":"numba 0.61.2 requires numpy\u003c2.3,\u003e=1.24, but you have numpy 2.5.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":38.342356145,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stderr","time":53.258925321,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":53.258958141,"data":"\n"}
+,{"stream_name":"stderr","time":53.258964454,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stdout","time":59.560519326,"data":"\u001b[0mdiffusers 0.43.0 | transformers 5.24.1 | torch 2.11.0+cu130 | cuda True | gpus 2\n"}
+,{"stream_name":"stdout","time":59.585986175,"data":"Writing generate_images.py\n"}
+,{"stream_name":"stdout","time":59.843596898,"data":"inputs: /kaggle/input/datasets/thedumplingboy/dumpling-input-ep0102-stills-001\n"}
+,{"stream_name":"stdout","time":60.286961599,"data":"06:50:44 90 images (0 already done)\r\n"}
+,{"stream_name":"stdout","time":60.539447021,"data":"  e1_C01                       klein  768x1344 steps=4 seed=7007 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":60.539470964,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":60.539475847,"data":"      WARNING: prompt has 409 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":60.539480139,"data":"  e1_C01_end                   klein  768x1344 steps=4 seed=7007 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":60.539484419,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":60.793018326,"data":"  e1_C21                       klein  768x1344 steps=4 seed=7014 phase=1 refs=2 ~0.7 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":60.793047165,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character; image 2 is the Uncle exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":60.7930511,"data":"      WARNING: prompt has 544 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":60.793053741,"data":"  e1_C21_end                   klein  768x1344 steps=4 seed=7014 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":60.793056347,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.248904596,"data":"  e1_C22                       klein  768x1344 steps=4 seed=7021 phase=1 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.248938381,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character; image 2 is the Uncle exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":61.248944984,"data":"      WARNING: prompt has 555 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.248948621,"data":"  e1_C22_end                   klein  768x1344 steps=4 seed=7021 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.248953334,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.248958168,"data":"  e1_C23                       klein  768x1344 steps=4 seed=7028 phase=1 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.248962573,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character; image 2 is the Uncle exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":61.24896722,"data":"      WARNING: prompt has 544 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.248970984,"data":"  e1_C23_end                   klein  768x1344 steps=4 seed=7028 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.248987889,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.248991761,"data":"  e1_C02                       klein  768x1344 steps=4 seed=7035 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.248995314,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.248998987,"data":"      WARNING: prompt has 367 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.249002358,"data":"  e1_C02_end                   klein  768x1344 steps=4 seed=7035 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.249005823,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.249010625,"data":"  e1_C03                       klein  768x1344 steps=4 seed=7042 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.24901576,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.249023611,"data":"      WARNING: prompt has 344 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.249025931,"data":"  e1_C03_end                   klein  768x1344 steps=4 seed=7042 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.249028266,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.400512325,"data":"  e1_C04                       klein  768x1344 steps=4 seed=7049 phase=1 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.400541741,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character; image 2 is Grandma exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":61.400560709,"data":"      WARNING: prompt has 562 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.400565274,"data":"  e1_C04_end                   klein  768x1344 steps=4 seed=7049 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.40056936,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.400573662,"data":"  e1_C05                       klein  768x1344 steps=4 seed=7056 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.4005778,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.400581652,"data":"      WARNING: prompt has 337 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.400585044,"data":"  e1_C05_end                   klein  768x1344 steps=4 seed=7056 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.400598864,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655261774,"data":"  e1_C06                       klein  768x1344 steps=4 seed=7063 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655286654,"data":"      Reference images: image 1 is Grandma exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655291556,"data":"      WARNING: prompt has 374 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.65529528,"data":"  e1_C06_end                   klein  768x1344 steps=4 seed=7063 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655298957,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is Grandma exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.65530281,"data":"  e1_C07                       klein  768x1344 steps=4 seed=7070 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.65531932,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro on a wooden board in warm side light: a block of amber pork-skin jell\r\n"}
+,{"stream_name":"stdout","time":61.655325593,"data":"  e1_C07_end                   klein  768x1344 steps=4 seed=7070 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655329833,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655334354,"data":"  e1_C08                       klein  768x1344 steps=4 seed=7077 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655338001,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655342002,"data":"      WARNING: prompt has 342 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655345171,"data":"  e1_C08_end                   klein  768x1344 steps=4 seed=7077 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.65534872,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655352442,"data":"  e1_C09                       klein  768x1344 steps=4 seed=7084 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655357814,"data":"      No people in the picture. Scene: Macro of one soup dumpling in a bamboo steamer, its thin pleated skin glowing see-through, small amber jelly cubes visible inside, steam \r\n"}
+,{"stream_name":"stdout","time":61.655361313,"data":"  e1_C09_end                   klein  768x1344 steps=4 seed=7084 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655364758,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655368645,"data":"  e1_C10                       klein  768x1344 steps=4 seed=7091 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655382985,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.655387657,"data":"      WARNING: prompt has 384 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655391352,"data":"  e1_C10_end                   klein  768x1344 steps=4 seed=7091 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655395493,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.655399861,"data":"  e1_C11                       klein  768x1344 steps=4 seed=7098 phase=1 refs=2 ~0.7 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655403412,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character; image 2 is the Uncle exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":61.655407144,"data":"      WARNING: prompt has 519 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655410531,"data":"  e1_C11_end                   klein  768x1344 steps=4 seed=7098 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655414616,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655418795,"data":"  e1_C12                       klein  768x1344 steps=4 seed=7105 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655422672,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.655427509,"data":"      WARNING: prompt has 375 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655431122,"data":"  e1_C12_end                   klein  768x1344 steps=4 seed=7105 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655434644,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.65543829,"data":"  e1_C13                       klein  768x1344 steps=4 seed=7112 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655441737,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.65544545,"data":"      WARNING: prompt has 338 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655448762,"data":"  e1_C13_end                   klein  768x1344 steps=4 seed=7112 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655452247,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655455877,"data":"  e1_C14                       klein  768x1344 steps=4 seed=7119 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655462892,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.655467434,"data":"      WARNING: prompt has 394 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655471498,"data":"  e1_C14_end                   klein  768x1344 steps=4 seed=7119 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655475592,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.655479535,"data":"  e1_C15                       klein  768x1344 steps=4 seed=7126 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655483975,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro: chopsticks in an old woman's hand pinch a soup dumpling by its twist\r\n"}
+,{"stream_name":"stdout","time":61.655487829,"data":"  e1_C15_end                   klein  768x1344 steps=4 seed=7126 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655492015,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655495919,"data":"  e1_C16                       klein  768x1344 steps=4 seed=7133 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655499365,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro: the soup dumpling resting in a white spoon held by a large man's two\r\n"}
+,{"stream_name":"stdout","time":61.655503014,"data":"  e1_C16_end                   klein  768x1344 steps=4 seed=7133 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.65550646,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655510167,"data":"  e1_C17                       klein  768x1344 steps=4 seed=7140 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655513646,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.655517324,"data":"      WARNING: prompt has 386 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655520678,"data":"  e1_C17_end                   klein  768x1344 steps=4 seed=7140 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655524225,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.655527899,"data":"  e1_C19                       klein  768x1344 steps=4 seed=7147 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655531407,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655535013,"data":"      WARNING: prompt has 341 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655541765,"data":"  e1_C19_end                   klein  768x1344 steps=4 seed=7147 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655546906,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655555327,"data":"  e1_C20                       klein  768x1344 steps=4 seed=7154 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655575025,"data":"      No people in the picture. Scene: Macro of the worn edge of an old wooden stool in warm side light: a small carved doodle of a conical hat above a dumpling is scratched in\r\n"}
+,{"stream_name":"stdout","time":61.655579045,"data":"  e1_C20_end                   klein  768x1344 steps=4 seed=7154 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655583522,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655587619,"data":"  e2_C01                       klein  768x1344 steps=4 seed=7161 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655591229,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.655595643,"data":"      WARNING: prompt has 413 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655599385,"data":"  e2_C01_end                   klein  768x1344 steps=4 seed=7161 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655603119,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.65560681,"data":"  e2_C02                       klein  768x1344 steps=4 seed=7168 phase=1 refs=2 ~0.7 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655622421,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character; image 2 is the Uncle exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":61.655626408,"data":"      WARNING: prompt has 525 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655629844,"data":"  e2_C02_end                   klein  768x1344 steps=4 seed=7168 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655633324,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655636979,"data":"  e2_C03                       klein  768x1344 steps=4 seed=7175 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655640954,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655644657,"data":"      WARNING: prompt has 358 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655648011,"data":"  e2_C03_end                   klein  768x1344 steps=4 seed=7175 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655655326,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655659348,"data":"  e2_C04                       klein  768x1344 steps=4 seed=7182 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655664481,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.65566827,"data":"      WARNING: prompt has 378 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655673328,"data":"  e2_C04_end                   klein  768x1344 steps=4 seed=7182 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655676882,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.655681204,"data":"  e2_C05                       klein  768x1344 steps=4 seed=7189 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655685225,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655689399,"data":"      WARNING: prompt has 338 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655693481,"data":"  e2_C05_end                   klein  768x1344 steps=4 seed=7189 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655697519,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655701341,"data":"  e2_C06                       klein  768x1344 steps=4 seed=7196 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655705225,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro in warm light: an old woman's floury hands hold a round dough wrapper\r\n"}
+,{"stream_name":"stdout","time":61.655709002,"data":"  e2_C06_end                   klein  768x1344 steps=4 seed=7196 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655712464,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655716189,"data":"  e2_C07                       klein  768x1344 steps=4 seed=7203 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655719987,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.655724124,"data":"      WARNING: prompt has 379 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655727754,"data":"  e2_C07_end                   klein  768x1344 steps=4 seed=7203 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655731386,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.655739089,"data":"  e2_C08                       klein  768x1344 steps=4 seed=7210 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.65574241,"data":"      Reference images: image 1 is Grandma exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655745947,"data":"      WARNING: prompt has 361 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655749393,"data":"  e2_C08_end                   klein  768x1344 steps=4 seed=7210 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655752799,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is Grandma exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655756745,"data":"  e2_C09                       klein  768x1344 steps=4 seed=7217 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655760384,"data":"      Reference images: image 1 is Grandma exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655764533,"data":"      WARNING: prompt has 359 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655770142,"data":"  e2_C09_end                   klein  768x1344 steps=4 seed=7217 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655773544,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is Grandma exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655777792,"data":"  e2_C10                       klein  768x1344 steps=4 seed=7224 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655781849,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655785594,"data":"      WARNING: prompt has 337 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655788964,"data":"  e2_C10_end                   klein  768x1344 steps=4 seed=7224 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655792421,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655796059,"data":"  e2_C11                       klein  768x1344 steps=4 seed=7231 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655799542,"data":"      Reference images: image 1 is Grandma exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655803952,"data":"      WARNING: prompt has 348 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.655807851,"data":"  e2_C11_end                   klein  768x1344 steps=4 seed=7231 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.6558111,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is Grandma exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.655814981,"data":"  e2_C12                       klein  768x1344 steps=4 seed=7238 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655823171,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Sepia, warm dusk: a man's silhouette seen from behind wearing a conical lea\r\n"}
+,{"stream_name":"stdout","time":61.655827702,"data":"  e2_C12_end                   klein  768x1344 steps=4 seed=7238 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.65583177,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655835469,"data":"  e2_C13                       klein  768x1344 steps=4 seed=7245 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655838945,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro of an open old book on a wooden counter in warm light: a faded ink sk\r\n"}
+,{"stream_name":"stdout","time":61.655842586,"data":"  e2_C13_end                   klein  768x1344 steps=4 seed=7245 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.655846129,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.655849773,"data":"  e2_C14                       klein  768x1344 steps=4 seed=7252 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.65585618,"data":"      Reference images: image 1 is Grandma exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.655859953,"data":"      WARNING: prompt has 346 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687375636,"data":"  e2_C14_end                   klein  768x1344 steps=4 seed=7252 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687400987,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is Grandma exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.687406525,"data":"  e2_C15                       klein  768x1344 steps=4 seed=7259 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687410896,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.687417866,"data":"      WARNING: prompt has 339 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687422471,"data":"  e2_C15_end                   klein  768x1344 steps=4 seed=7259 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687426652,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.687432267,"data":"  e2_C16                       klein  768x1344 steps=4 seed=7266 phase=1 refs=0 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687437218,"data":"      No faces and no full people: only a hand or an object is visible (see the description). Scene: Macro: an old woman's hand sets a white porcelain spoon holding one soup du\r\n"}
+,{"stream_name":"stdout","time":61.687455097,"data":"  e2_C16_end                   klein  768x1344 steps=4 seed=7266 phase=2 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687459389,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical. The same image as image 1 (the START frame): sam\r\n"}
+,{"stream_name":"stdout","time":61.687463698,"data":"  e2_C17                       klein  768x1344 steps=4 seed=7273 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.68746798,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.687472343,"data":"      WARNING: prompt has 386 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687476506,"data":"  e2_C17_end                   klein  768x1344 steps=4 seed=7273 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687481623,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.687486038,"data":"  e2_C18                       klein  768x1344 steps=4 seed=7280 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687501618,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.687505421,"data":"  e2_C18_end                   klein  768x1344 steps=4 seed=7280 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687510467,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.687531167,"data":"  e2_C19                       klein  768x1344 steps=4 seed=7287 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687535514,"data":"      Reference images: image 1 is Grandma exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.687540053,"data":"      WARNING: prompt has 357 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687543588,"data":"  e2_C19_end                   klein  768x1344 steps=4 seed=7287 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687547124,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is Grandma exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.687550811,"data":"  e2_C20                       klein  768x1344 steps=4 seed=7294 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687554275,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.687557921,"data":"      WARNING: prompt has 390 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687561241,"data":"  e2_C20_end                   klein  768x1344 steps=4 seed=7294 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687568444,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.687572693,"data":"  e2_C21                       klein  768x1344 steps=4 seed=7301 phase=1 refs=2 ~0.7 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687576247,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character; image 2 is the Uncle exactly (face, costume, colors, proportio\r\n"}
+,{"stream_name":"stdout","time":61.687579851,"data":"      WARNING: prompt has 514 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.68758328,"data":"  e2_C21_end                   klein  768x1344 steps=4 seed=7301 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687586741,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.687590444,"data":"  e2_C22                       klein  768x1344 steps=4 seed=7308 phase=1 refs=1 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687593957,"data":"      Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its ref\r\n"}
+,{"stream_name":"stdout","time":61.687599331,"data":"      WARNING: prompt has 343 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687606723,"data":"  e2_C22_end                   klein  768x1344 steps=4 seed=7308 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687621928,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Boy exactly (face, costume, color\r\n"}
+,{"stream_name":"stdout","time":61.687626411,"data":"  e2_C23                       klein  768x1344 steps=4 seed=7315 phase=1 refs=1 ~0.5 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687630375,"data":"      Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its r\r\n"}
+,{"stream_name":"stdout","time":61.687634731,"data":"      WARNING: prompt has 381 words, long prompts are truncated at 512 tokens\r\n"}
+,{"stream_name":"stdout","time":61.687638702,"data":"  e2_C23_end                   klein  768x1344 steps=4 seed=7315 phase=2 refs=2 ~0.6 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":61.687642313,"data":"      Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, col\r\n"}
+,{"stream_name":"stdout","time":61.687646005,"data":"06:50:45 estimated GPU time: 52 min on one T4 (about half with 2 GPUs) plus the model download. Estimates are not measured.\r\n"}
+,{"stream_name":"stdout","time":62.252473036,"data":"06:50:46 downloading black-forest-labs/FLUX.2-klein-4B (safetensors only) ...\r\n"}
+,{"stream_name":"stdout","time":62.455498801,"data":"\rDownloading bytes:                                          |  0.00B            \r\n"}
+,{"stream_name":"stdout","time":62.455523016,"data":"\rReconstructing (incomplete total...): |            |  0.00B /  0.00B            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.455527983,"data":"\r\n"}
+,{"stream_name":"stdout","time":62.506362214,"data":"\rFetching 18 files:   0%|                                 | 0/18 [00:00\u003c?, ?it/s]\u001b[A\u001b[AWarning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":62.557416807,"data":"\r\n"}
+,{"stream_name":"stdout","time":62.557451037,"data":"\rReconstructing (incomplete total...):   0%|        |  0.00B /   486B            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.557457994,"data":"\rReconstructing (incomplete total...): 100%|████████|   486B /   486B            \u001b[A\rDownloading bytes: █████████████████████████████████████████|   486B            \r\n"}
+,{"stream_name":"stdout","time":62.557464095,"data":"\r\n"}
+,{"stream_name":"stdout","time":62.609027329,"data":"\rFetching 18 files:   6%|█▍                       | 1/18 [00:00\u003c00:01,  9.71it/s]\u001b[A\u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.609055674,"data":"\rReconstructing (incomplete total...):  41%|███▎    |   486B / 1.19kB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.6090622,"data":"\rReconstructing (incomplete total...):  73%|█████▊  | 1.19kB / 1.64kB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.609067448,"data":"\rReconstructing (incomplete total...):  88%|███████ | 1.64kB / 1.85kB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.60907211,"data":"\rReconstructing (incomplete total...):   5%|▍       | 1.85kB / 34.7kB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.659164092,"data":"\rReconstructing (incomplete total...):   5%|▍       | 1.85kB / 36.2kB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.65918308,"data":"\rReconstructing (incomplete total...):   0%|        | 36.2kB / 4.97GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.659186616,"data":"\rReconstructing (incomplete total...):   0%|        | 36.2kB / 8.06GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.659189386,"data":"\rReconstructing (incomplete total...):   0%|        | 36.2kB / 8.06GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710272948,"data":"\rReconstructing (incomplete total...):   0%|        | 36.2kB / 8.06GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710293711,"data":"\rReconstructing (incomplete total...):   0%|        | 40.4kB / 8.06GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710299351,"data":"\rReconstructing (incomplete total...):   0%|        | 40.4kB / 8.06GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710320989,"data":"\rReconstructing (incomplete total...):   0%|        | 41.0kB / 8.06GB            \u001b[A\rDownloading bytes:                                          | 41.0kB            \r\n"}
+,{"stream_name":"stdout","time":62.71032908,"data":"\r\n"}
+,{"stream_name":"stdout","time":62.710333524,"data":"\rFetching 18 files:  44%|███████████              | 8/18 [00:00\u003c00:00, 33.95it/s]\u001b[A\u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710339343,"data":"\rReconstructing (incomplete total...):   0%|        | 41.0kB / 15.8GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710344246,"data":"\rReconstructing (incomplete total...):   0%|        | 41.0kB / 15.8GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.710348588,"data":"\rReconstructing (incomplete total...):   0%|        | 41.0kB / 15.8GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.761832171,"data":"\rReconstructing (incomplete total...):   0%|        | 46.4kB / 15.8GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.814066583,"data":"\rReconstructing (incomplete total...):   0%|        | 47.0kB / 16.0GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.814099251,"data":"\rReconstructing (incomplete total...):   0%|        | 4.50MB / 16.0GB            \u001b[A\r\n"}
+,{"stream_name":"stdout","time":62.814105013,"data":"\rReconstructing (incomplete total...):   0%|        | 4.50MB / 16.0GB            \u001b[A\rDownloading bytes:                                          | 4.50MB            \r\n"}
+,{"stream_name":"stdout","time":62.81410911,"data":"\r\n"}
+,{"stream_name":"stdout","time":63.221677876,"data":"\rFetching 18 files:  72%|█████████████████▎      | 13/18 [00:00\u003c00:00, 36.87it/s]\u001b[A\u001b[A\r\n"}
+,{"stream_name":"stdout","time":63.682546151,"data":"\rReconstructing (incomplete total...):   0%|        | 15.9MB / 16.0GB            \u001b[A\rDownloading bytes:                                          | 7.90MB, 15.9MB/s  \rDownloading bytes: ▏                                        | 70.3MB, 11.4MB/s  \rDownloading bytes: ▎                                        |  117MB,  119MB/s  \rDownloading bytes: ▍                                        |  156MB,  190MB/s  \r\n"}
+,{"stream_name":"stdout","time":64.203121836,"data":"\rReconstructing (incomplete total...):   1%|        | 83.0MB / 16.0GB, 25.4MB/s  \u001b[A\rDownloading bytes: ▍                                        |  189MB,  234MB/s  \rDownloading bytes: ▌                                        |  222MB,  257MB/s  \rDownloading bytes: ▋                                        |  270MB,  275MB/s  \rDownloading bytes: ▊                                        |  319MB,  329MB/s  \rDownloading bytes: ▉                                        |  363MB,  371MB/s  \r\n"}
+,{"stream_name":"stdout","time":64.250243514,"data":"\rReconstructing (incomplete total...):   1%|        |  217MB / 16.0GB, 89.3MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":64.512488889,"data":"\rReconstructing (incomplete total...):   2%|▏       |  284MB / 16.0GB,  169MB/s  \u001b[A\rDownloading bytes: █                                        |  435MB,  390MB/s  \rDownloading bytes: █▎                                       |  489MB,  373MB/s  \r\n"}
+,{"stream_name":"stdout","time":64.674797795,"data":"\rReconstructing (incomplete total...):   2%|▏       |  351MB / 16.0GB,  226MB/s  \u001b[A\rDownloading bytes: █▍                                       |  547MB,  415MB/s  \rDownloading bytes: █▌                                       |  615MB,  440MB/s  \r\n"}
+,{"stream_name":"stdout","time":64.831046226,"data":"\rReconstructing (incomplete total...):   3%|▏       |  418MB / 16.0GB,  248MB/s  \u001b[A\rDownloading bytes: █▋                                       |  672MB,  500MB/s  \r\n"}
+,{"stream_name":"stdout","time":65.038894033,"data":"\rReconstructing (incomplete total...):   3%|▎       |  552MB / 16.0GB,  270MB/s  \u001b[A\rDownloading bytes: █▉                                       |  736MB,  517MB/s  \rDownloading bytes: ██                                       |  801MB,  447MB/s  \r\n"}
+,{"stream_name":"stdout","time":65.154618797,"data":"\rReconstructing (incomplete total...):   4%|▎       |  620MB / 16.0GB,  430MB/s  \u001b[A\rDownloading bytes: ██▏                                      |  866MB,  489MB/s  \r\n"}
+,{"stream_name":"stdout","time":65.416676023,"data":"\rReconstructing (incomplete total...):   4%|▎       |  687MB / 16.0GB,  394MB/s  \u001b[A\rDownloading bytes: ██▍                                      |  946MB,  524MB/s  \rDownloading bytes: ██▋                                      | 1.03GB,  529MB/s  \r\n"}
+,{"stream_name":"stdout","time":66.880519227,"data":"\rReconstructing (incomplete total...):   7%|▌       | 1.05GB / 16.0GB,  427MB/s  \u001b[A\rDownloading bytes: ██▊                                      | 1.09GB,  541MB/s  \rDownloading bytes: ██▉                                      | 1.16GB,  561MB/s  \rDownloading bytes: ███▎                                     | 1.27GB,  581MB/s  \rDownloading bytes: ███▍                                     | 1.34GB,  575MB/s  \rDownloading bytes: ███▌                                     | 1.40GB,  583MB/s  \rDownloading bytes: ███▊                                     | 1.46GB,  594MB/s  \rDownloading bytes: ███▉                                     | 1.53GB,  600MB/s  \rDownloading bytes: ████▏                                    | 1.62GB,  574MB/s  \rDownloading bytes: ████▎                                    | 1.70GB,  504MB/s  \rDownloading bytes: ████▌                                    | 1.76GB,  478MB/s  \rDownloading bytes: ████▌                                    | 1.76GB,  514MB/s  \r\n"}
+,{"stream_name":"stdout","time":67.461353473,"data":"\rReconstructing (incomplete total...):   8%|▌       | 1.23GB / 16.0GB,  755MB/s  \u001b[A\rDownloading bytes: ████▋                                    | 1.83GB,  514MB/s  \rDownloading bytes: ████▊                                    | 1.88GB,  478MB/s  \rDownloading bytes: ████▉                                    | 1.94GB,  487MB/s  \rDownloading bytes: █████                                    | 1.99GB,  516MB/s  \rDownloading bytes: █████▎                                   | 2.05GB,  526MB/s  \rDownloading bytes: █████▍                                   | 2.11GB,  535MB/s  \r\n"}
+,{"stream_name":"stdout","time":67.666881895,"data":"\rReconstructing (incomplete total...):   8%|▋       | 1.30GB / 16.0GB,  291MB/s  \u001b[A\rDownloading bytes: █████▌                                   | 2.17GB,  539MB/s  \r\n"}
+,{"stream_name":"stdout","time":67.822851335,"data":"\rReconstructing (incomplete total...):   8%|▋       | 1.34GB / 16.0GB,  235MB/s  \u001b[A\rDownloading bytes: █████▊                                   | 2.25GB,  489MB/s  \r\n"}
+,{"stream_name":"stdout","time":68.109192573,"data":"\rReconstructing (incomplete total...):  13%|█       | 2.10GB / 16.0GB,  233MB/s  \u001b[A\rDownloading bytes: ██████                                   | 2.34GB,  499MB/s  \r\n"}
+,{"stream_name":"stdout","time":68.435995126,"data":"\rReconstructing (incomplete total...):  15%|█▏      | 2.37GB / 16.0GB,  801MB/s  \u001b[A\rDownloading bytes: ██████▏                                  | 2.41GB,  469MB/s  \rDownloading bytes: ██████▎                                  | 2.46GB,  427MB/s  \r\n"}
+,{"stream_name":"stdout","time":69.862447049,"data":"\rReconstructing (incomplete total...):  16%|█▎      | 2.57GB / 16.0GB,  822MB/s  \u001b[A\rDownloading bytes: ██████▌                                  | 2.54GB,  438MB/s  \rDownloading bytes: ██████▋                                  | 2.60GB,  423MB/s  \rDownloading bytes: ██████▊                                  | 2.65GB,  436MB/s  \rDownloading bytes: ██████▉                                  | 2.70GB,  446MB/s  \rDownloading bytes: ███████                                  | 2.76GB,  476MB/s  \rDownloading bytes: ███████▏                                 | 2.82GB,  502MB/s  \rDownloading bytes: ███████▍                                 | 2.88GB,  524MB/s  \rDownloading bytes: ███████▌                                 | 2.94GB,  537MB/s  \rDownloading bytes: ███████▋                                 | 2.99GB,  549MB/s  \rDownloading bytes: ███████▊                                 | 3.06GB,  556MB/s  \rDownloading bytes: ███████▉                                 | 3.12GB,  465MB/s  \rDownloading bytes: ████████▏                                | 3.18GB,  494MB/s  \rDownloading bytes: ████████▎                                | 3.24GB,  520MB/s  \r\n"}
+,{"stream_name":"stdout","time":69.964756306,"data":"\rReconstructing (incomplete total...):  18%|█▍      | 2.90GB / 16.0GB,  777MB/s  \u001b[A\rDownloading bytes: ████████▍                                | 3.31GB,  539MB/s  \rDownloading bytes: ████████▍                                | 3.31GB,  579MB/s  \r\n"}
+,{"stream_name":"stdout","time":70.850393101,"data":"\rReconstructing (incomplete total...):  19%|█▌      | 3.04GB / 16.0GB,  429MB/s  \u001b[A\rDownloading bytes: ████████▋                                | 3.38GB,  579MB/s  \rDownloading bytes: ████████▊                                | 3.45GB,  485MB/s  \rDownloading bytes: ████████▉                                | 3.50GB,  518MB/s  \rDownloading bytes: █████████▏                               | 3.56GB,  530MB/s  \rDownloading bytes: █████████▎                               | 3.62GB,  523MB/s  \rDownloading bytes: █████████▍                               | 3.68GB,  528MB/s  \rDownloading bytes: █████████▌                               | 3.75GB,  553MB/s  \r\n"}
+,{"stream_name":"stdout","time":71.114959098,"data":"\rReconstructing (incomplete total...):  20%|█▋      | 3.27GB / 16.0GB,  482MB/s  \u001b[A\rDownloading bytes: █████████▊                               | 3.82GB,  595MB/s  \rDownloading bytes: █████████▉                               | 3.87GB,  480MB/s  \r\n"}
+,{"stream_name":"stdout","time":71.536458942,"data":"\rReconstructing (incomplete total...):  24%|█▉      | 3.81GB / 16.0GB,  385MB/s  \u001b[A\rDownloading bytes: ██████████                               | 3.94GB,  487MB/s  \rDownloading bytes: ██████████▏                              | 3.99GB,  411MB/s  \rDownloading bytes: ██████████▍                              | 4.05GB,  446MB/s  \r\n"}
+,{"stream_name":"stdout","time":72.045395253,"data":"\rReconstructing (incomplete total...):  25%|██      | 4.01GB / 16.0GB,  656MB/s  \u001b[A\rDownloading bytes: ██████████▌                              | 4.11GB,  466MB/s  \rDownloading bytes: ██████████▋                              | 4.17GB,  487MB/s  \rDownloading bytes: ██████████▊                              | 4.23GB,  518MB/s  \rDownloading bytes: ██████████▉                              | 4.29GB,  535MB/s  \rDownloading bytes: ███████████▏                             | 4.35GB,  549MB/s  \r\n"}
+,{"stream_name":"stdout","time":72.446033597,"data":"\rReconstructing (incomplete total...):  26%|██      | 4.14GB / 16.0GB,  608MB/s  \u001b[A\rDownloading bytes: ███████████▎                             | 4.41GB,  449MB/s  \rDownloading bytes: ███████████▍                             | 4.47GB,  447MB/s  \r\n"}
+,{"stream_name":"stdout","time":72.859099924,"data":"\rReconstructing (incomplete total...):  27%|██▏     | 4.34GB / 16.0GB,  494MB/s  \u001b[A\rDownloading bytes: ███████████▌                             | 4.52GB,  418MB/s  \rDownloading bytes: ███████████▋                             | 4.57GB,  414MB/s  \rDownloading bytes: ███████████▊                             | 4.61GB,  421MB/s  \rDownloading bytes: ███████████▉                             | 4.66GB,  427MB/s  \r\n"}
+,{"stream_name":"stdout","time":72.96410033,"data":"\rReconstructing (incomplete total...):  28%|██▏     | 4.48GB / 16.0GB,  504MB/s  \u001b[A\rDownloading bytes: ████████████                             | 4.71GB,  432MB/s  \r\n"}
+,{"stream_name":"stdout","time":73.067223745,"data":"\rReconstructing (incomplete total...):  28%|██▎     | 4.54GB / 16.0GB,  445MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":73.598227596,"data":"\rReconstructing (incomplete total...):  29%|██▎     | 4.61GB / 16.0GB,  462MB/s  \u001b[A\rDownloading bytes: ████████████▏                            | 4.76GB,  444MB/s  \rDownloading bytes: ████████████▎                            | 4.80GB,  354MB/s  \rDownloading bytes: ████████████▍                            | 4.86GB,  363MB/s  \rDownloading bytes: ████████████▌                            | 4.89GB,  523MB/s  \rDownloading bytes: ████████████▋                            | 4.94GB,  523MB/s  \rDownloading bytes: ████████████▊                            | 5.01GB,  534MB/s  \r\n"}
+,{"stream_name":"stdout","time":73.969380167,"data":"\rReconstructing (incomplete total...):  30%|██▍     | 4.74GB / 16.0GB,  480MB/s  \u001b[A\rDownloading bytes: ████████████▉                            | 5.06GB,  478MB/s  \rDownloading bytes: █████████████                            | 5.12GB,  488MB/s  \rDownloading bytes: █████████████▎                           | 5.18GB,  502MB/s  \r\n"}
+,{"stream_name":"stdout","time":74.180063536,"data":"\rReconstructing (incomplete total...):  31%|██▌     | 5.01GB / 16.0GB,  384MB/s  \u001b[A\rDownloading bytes: █████████████▍                           | 5.25GB,  500MB/s  \rDownloading bytes: █████████████▌                           | 5.31GB,  534MB/s  \r\n"}
+,{"stream_name":"stdout","time":74.700876484,"data":"\rReconstructing (incomplete total...):  32%|██▌     | 5.08GB / 16.0GB,  492MB/s  \u001b[A\rDownloading bytes: █████████████▊                           | 5.37GB,  547MB/s  \rDownloading bytes: █████████████▉                           | 5.42GB,  469MB/s  \rDownloading bytes: ██████████████                           | 5.47GB,  483MB/s  \rDownloading bytes: ██████████████▏                          | 5.53GB,  499MB/s  \rDownloading bytes: ██████████████▎                          | 5.59GB,  511MB/s  \r\n"}
+,{"stream_name":"stdout","time":76.018248217,"data":"\rReconstructing (incomplete total...):  33%|██▋     | 5.28GB / 16.0GB,  447MB/s  \u001b[A\rDownloading bytes: ██████████████▌                          | 5.65GB,  521MB/s  \rDownloading bytes: ██████████████▋                          | 5.71GB,  522MB/s  \rDownloading bytes: ██████████████▊                          | 5.77GB,  541MB/s  \rDownloading bytes: ██████████████▉                          | 5.84GB,  544MB/s  \rDownloading bytes: ███████████████▏                         | 5.91GB,  585MB/s  \rDownloading bytes: ███████████████▎                         | 5.97GB,  522MB/s  \rDownloading bytes: ███████████████▍                         | 6.03GB,  535MB/s  \rDownloading bytes: ███████████████▌                         | 6.09GB,  539MB/s  \rDownloading bytes: ███████████████▊                         | 6.15GB,  548MB/s  \rDownloading bytes: ███████████████▉                         | 6.22GB,  568MB/s  \rDownloading bytes: ████████████████▏                        | 6.29GB,  564MB/s  \r\n"}
+,{"stream_name":"stdout","time":77.014402681,"data":"\rReconstructing (incomplete total...):  34%|██▋     | 5.41GB / 16.0GB,  427MB/s  \u001b[A\rDownloading bytes: ████████████████▎                        | 6.36GB,  605MB/s  \rDownloading bytes: ████████████████▍                        | 6.42GB,  521MB/s  \rDownloading bytes: ████████████████▌                        | 6.48GB,  533MB/s  \rDownloading bytes: ████████████████▊                        | 6.53GB,  546MB/s  \rDownloading bytes: ████████████████▉                        | 6.60GB,  552MB/s  \rDownloading bytes: █████████████████                        | 6.66GB,  532MB/s  \rDownloading bytes: █████████████████▏                       | 6.72GB,  547MB/s  \rDownloading bytes: █████████████████▍                       | 6.80GB,  561MB/s  \r\n"}
+,{"stream_name":"stdout","time":82.468780722,"data":"\rReconstructing (incomplete total...):  35%|██▊     | 5.62GB / 16.0GB,  230MB/s  \u001b[A\rDownloading bytes: █████████████████▋                       | 6.87GB,  606MB/s  \rDownloading bytes: █████████████████▊                       | 6.94GB,  550MB/s  \rDownloading bytes: ██████████████████                       | 7.02GB,  545MB/s  \rDownloading bytes: ██████████████████▏                      | 7.10GB,  592MB/s  \rDownloading bytes: ██████████████████▍                      | 7.18GB,  546MB/s  \rDownloading bytes: ██████████████████▌                      | 7.25GB,  578MB/s  \rDownloading bytes: ██████████████████▊                      | 7.31GB,  592MB/s  \rDownloading bytes: ██████████████████▉                      | 7.40GB,  600MB/s  \rDownloading bytes: ███████████████████▏                     | 7.46GB,  560MB/s  \rDownloading bytes: ███████████████████▎                     | 7.52GB,  537MB/s  \rDownloading bytes: ███████████████████▍                     | 7.58GB,  546MB/s  \rDownloading bytes: ███████████████████▍                     | 7.60GB,  620MB/s  \rDownloading bytes: ███████████████████▋                     | 7.67GB,  620MB/s  \rDownloading bytes: ███████████████████▊                     | 7.74GB,  533MB/s  \rDownloading bytes: ███████████████████▉                     | 7.79GB,  462MB/s  \rDownloading bytes: ████████████████████▏                    | 7.87GB,  435MB/s  \rDownloading bytes: ████████████████████▍                    | 7.95GB,  447MB/s  \rDownloading bytes: ████████████████████▌                    | 8.00GB,  435MB/s  \r\n"}
+,{"stream_name":"stdout","time":82.468838186,"data":"\r\n"}
+,{"stream_name":"stdout","time":89.381112925,"data":"\rFetching 18 files:  83%|████████████████████    | 15/18 [00:19\u003c00:00, 36.87it/s]\u001b[A\u001b[A\r\n"}
+,{"stream_name":"stdout","time":92.145761247,"data":"\rReconstructing (incomplete total...):  39%|███     | 6.15GB / 16.0GB,  221MB/s  \u001b[A\rDownloading bytes: ████████████████████▌                    | 8.04GB, 75.9MB/s  \rDownloading bytes: ████████████████████▊                    | 8.09GB, 19.1MB/s  \rDownloading bytes: ████████████████████▉                    | 8.15GB, 26.8MB/s  \rDownloading bytes: █████████████████████                    | 8.21GB, 37.8MB/s  \rDownloading bytes: █████████████████████▏                   | 8.26GB, 52.7MB/s  \rDownloading bytes: █████████████████████▎                   | 8.32GB, 71.7MB/s  \rDownloading bytes: █████████████████████▌                   | 8.40GB, 97.9MB/s  \r\n"}
+,{"stream_name":"stdout","time":93.066447816,"data":"\rReconstructing (incomplete total...):  41%|███▎    | 6.56GB / 16.0GB, 65.5MB/s  \u001b[A\rDownloading bytes: █████████████████████▋                   | 8.45GB,  141MB/s  \rDownloading bytes: █████████████████████▊                   | 8.50GB, 62.9MB/s  \rDownloading bytes: █████████████████████▉                   | 8.56GB, 81.2MB/s  \rDownloading bytes: ██████████████████████                   | 8.62GB,  110MB/s  \rDownloading bytes: ██████████████████████▎                  | 8.68GB,  146MB/s  \rDownloading bytes: ██████████████████████▍                  | 8.73GB,  188MB/s  \r\n"}
+,{"stream_name":"stdout","time":94.842719984,"data":"\rReconstructing (incomplete total...):  44%|███▌    | 7.03GB / 16.0GB, 82.9MB/s  \u001b[A\rDownloading bytes: ██████████████████████▌                  | 8.78GB,  216MB/s  \rDownloading bytes: ██████████████████████▋                  | 8.84GB,  194MB/s  \rDownloading bytes: ██████████████████████▊                  | 8.90GB,  243MB/s  \rDownloading bytes: ██████████████████████▉                  | 8.95GB,  291MB/s  \rDownloading bytes: ███████████████████████▏                 | 9.02GB,  343MB/s  \rDownloading bytes: ███████████████████████▎                 | 9.08GB,  405MB/s  \rDownloading bytes: ███████████████████████▍                 | 9.14GB,  444MB/s  \r\n"}
+,{"stream_name":"stdout","time":94.938560149,"data":"\rReconstructing (incomplete total...):  48%|███▊    | 7.62GB / 16.0GB,  123MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":96.763759368,"data":"\rReconstructing (incomplete total...):  54%|████▎   | 8.56GB / 16.0GB,  168MB/s  \u001b[A\rDownloading bytes: ███████████████████████▌                 | 9.20GB,  482MB/s  \rDownloading bytes: ███████████████████████▋                 | 9.26GB,  130MB/s  \rDownloading bytes: ███████████████████████▉                 | 9.31GB,  164MB/s  \rDownloading bytes: ████████████████████████                 | 9.37GB,  208MB/s  \rDownloading bytes: ████████████████████████▏                | 9.43GB,  255MB/s  \rDownloading bytes: ████████████████████████▎                | 9.49GB,  307MB/s  \rDownloading bytes: ████████████████████████▍                | 9.54GB,  358MB/s  \rDownloading bytes: ████████████████████████▋                | 9.60GB,  398MB/s  \rDownloading bytes: ████████████████████████▊                | 9.66GB,  436MB/s  \rDownloading bytes: ████████████████████████▉                | 9.71GB,  468MB/s  \rDownloading bytes: █████████████████████████                | 9.77GB,  490MB/s  \rDownloading bytes: █████████████████████████▏               | 9.83GB,  511MB/s  \rDownloading bytes: █████████████████████████▍               | 9.93GB,  526MB/s  \rDownloading bytes: █████████████████████████▋               | 10.0GB,  542MB/s  \rDownloading bytes: █████████████████████████▊               | 10.1GB,  558MB/s  \r\n"}
+,{"stream_name":"stdout","time":98.708292882,"data":"\rReconstructing (incomplete total...):  62%|████▉   | 9.83GB / 16.0GB,  317MB/s  \u001b[A\rDownloading bytes: █████████████████████████▉               | 10.1GB,  489MB/s  \rDownloading bytes: ██████████████████████████▏              | 10.2GB,  347MB/s  \rDownloading bytes: ██████████████████████████▎              | 10.2GB,  378MB/s  \rDownloading bytes: ██████████████████████████▍              | 10.3GB,  409MB/s  \rDownloading bytes: ██████████████████████████▌              | 10.3GB,  441MB/s  \rDownloading bytes: ██████████████████████████▋              | 10.4GB,  463MB/s  \rDownloading bytes: ██████████████████████████▊              | 10.5GB,  486MB/s  \rDownloading bytes: ██████████████████████████▉              | 10.5GB,  506MB/s  \rDownloading bytes: ███████████████████████████▏             | 10.6GB,  522MB/s  \rDownloading bytes: ███████████████████████████▎             | 10.6GB,  526MB/s  \rDownloading bytes: ███████████████████████████▍             | 10.7GB,  523MB/s  \rDownloading bytes: ███████████████████████████▋             | 10.8GB,  471MB/s  \rDownloading bytes: ███████████████████████████▊             | 10.8GB,  468MB/s  \rDownloading bytes: ███████████████████████████▉             | 10.9GB,  437MB/s  \r\n"}
+,{"stream_name":"stdout","time":99.96340858,"data":"\rReconstructing (incomplete total...):  66%|█████▎  | 10.6GB / 16.0GB,  430MB/s  \u001b[A\rDownloading bytes: ████████████████████████████             | 10.9GB,  439MB/s  \rDownloading bytes: ████████████████████████████▏            | 11.0GB,  316MB/s  \rDownloading bytes: ████████████████████████████▎            | 11.0GB,  340MB/s  \rDownloading bytes: ████████████████████████████▍            | 11.1GB,  389MB/s  \rDownloading bytes: ████████████████████████████▌            | 11.2GB,  422MB/s  \rDownloading bytes: ████████████████████████████▊            | 11.2GB,  451MB/s  \rDownloading bytes: ████████████████████████████▉            | 11.3GB,  480MB/s  \rDownloading bytes: █████████████████████████████            | 11.3GB,  497MB/s  \rDownloading bytes: █████████████████████████████▎           | 11.4GB,  515MB/s  \rDownloading bytes: █████████████████████████████▍           | 11.5GB,  545MB/s  \rDownloading bytes: █████████████████████████████▌           | 11.5GB,  547MB/s  \r\n"}
+,{"stream_name":"stdout","time":112.449798491,"data":"\rReconstructing (incomplete total...):  69%|█████▌  | 11.0GB / 16.0GB,  414MB/s  \u001b[A\rDownloading bytes: █████████████████████████████▊           | 11.6GB,  558MB/s  \rDownloading bytes: █████████████████████████████▉           | 11.7GB,  537MB/s  \rDownloading bytes: ██████████████████████████████▏          | 11.7GB,  533MB/s  \rDownloading bytes: ██████████████████████████████▎          | 11.8GB,  546MB/s  \rDownloading bytes: ██████████████████████████████▌          | 11.9GB,  549MB/s  \rDownloading bytes: ██████████████████████████████▋          | 12.0GB,  570MB/s  \rDownloading bytes: ██████████████████████████████▊          | 12.0GB,  581MB/s  \rDownloading bytes: ███████████████████████████████          | 12.1GB,  535MB/s  \rDownloading bytes: ███████████████████████████████          | 12.1GB,  533MB/s  \r\n"}
+,{"stream_name":"stdout","time":114.626324604,"data":"\rReconstructing (incomplete total...):  69%|█████▌  | 11.0GB / 16.0GB,  396MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":115.108641119,"data":"\rReconstructing (incomplete total...):  73%|█████▊  | 11.7GB / 16.0GB,  396MB/s  \u001b[A\rDownloading bytes: ███████████████████████████████          | 12.1GB,  533MB/s  \rDownloading bytes: ███████████████████████████████▏         | 12.1GB, 13.6MB/s  \r\n"}
+,{"stream_name":"stdout","time":115.635810495,"data":"\rReconstructing (incomplete total...):  80%|██████▍ | 12.9GB / 16.0GB,  124MB/s  \u001b[A\rDownloading bytes: ███████████████████████████████▎         | 12.2GB, 15.3MB/s  \rDownloading bytes: ███████████████████████████████▍         | 12.3GB, 23.0MB/s  \rDownloading bytes: ███████████████████████████████▌         | 12.3GB, 35.5MB/s  \rDownloading bytes: ███████████████████████████████▋         | 12.4GB, 44.7MB/s  \r\n"}
+,{"stream_name":"stdout","time":118.715153484,"data":"\rReconstructing (incomplete total...):  87%|██████▉ | 13.9GB / 16.0GB,  203MB/s  \u001b[A\rDownloading bytes: ███████████████████████████████▊         | 12.4GB, 57.6MB/s  \rDownloading bytes: ███████████████████████████████▉         | 12.4GB, 74.4MB/s  \rDownloading bytes: ████████████████████████████████         | 12.5GB, 97.2MB/s  \rDownloading bytes: ████████████████████████████████▏        | 12.5GB,  137MB/s  \rDownloading bytes: ████████████████████████████████▎        | 12.6GB,  182MB/s  \rDownloading bytes: ████████████████████████████████▍        | 12.7GB,  221MB/s  \rDownloading bytes: ████████████████████████████████▌        | 12.7GB,  276MB/s  \rDownloading bytes: ████████████████████████████████▋        | 12.8GB,  322MB/s  \rDownloading bytes: ████████████████████████████████▉        | 12.8GB,  366MB/s  \rDownloading bytes: █████████████████████████████████        | 12.9GB,  402MB/s  \rDownloading bytes: █████████████████████████████████▏       | 12.9GB,  436MB/s  \rDownloading bytes: █████████████████████████████████▎       | 13.0GB,  465MB/s  \rDownloading bytes: █████████████████████████████████▍       | 13.0GB,  487MB/s  \rDownloading bytes: █████████████████████████████████▌       | 13.1GB,  505MB/s  \rDownloading bytes: █████████████████████████████████▋       | 13.1GB,  514MB/s  \rDownloading bytes: █████████████████████████████████▉       | 13.2GB,  521MB/s  \rDownloading bytes: ██████████████████████████████████       | 13.3GB,  530MB/s  \rDownloading bytes: ██████████████████████████████████▏      | 13.3GB,  534MB/s  \rDownloading bytes: ██████████████████████████████████▎      | 13.4GB,  542MB/s  \rDownloading bytes: ██████████████████████████████████▍      | 13.4GB,  546MB/s  \rDownloading bytes: ██████████████████████████████████▋      | 13.5GB,  549MB/s  \rDownloading bytes: ██████████████████████████████████▊      | 13.6GB,  543MB/s  \rDownloading bytes: ███████████████████████████████████      | 13.6GB,  542MB/s  \rDownloading bytes: ███████████████████████████████████▏     | 13.7GB,  547MB/s  \rDownloading bytes: ███████████████████████████████████▎     | 13.8GB,  551MB/s  \rDownloading bytes: ███████████████████████████████████▍     | 13.8GB,  555MB/s  \rDownloading bytes: ███████████████████████████████████▌     | 13.9GB,  555MB/s  \r\n"}
+,{"stream_name":"stdout","time":118.715238233,"data":"\r\n"}
+,{"stream_name":"stdout","time":118.918970649,"data":"\rFetching 18 files:  89%|█████████████████████▎  | 16/18 [00:56\u003c00:10,  5.46s/it]\u001b[A\u001b[A\r\n"}
+,{"stream_name":"stdout","time":123.333275064,"data":"\rReconstructing (incomplete total...):  93%|███████▍| 14.9GB / 16.0GB,  299MB/s  \u001b[A\r\n"}
+,{"stream_name":"stdout","time":136.689025922,"data":"\rReconstructing (incomplete total...): 100%|████████| 16.0GB / 16.0GB,  302MB/s  \u001b[A\rDownloading bytes: ███████████████████████████████████▋     | 13.9GB,  558MB/s  \r\n"}
+,{"stream_name":"stdout","time":136.689049624,"data":"\r\n"}
+,{"stream_name":"stdout","time":136.689054567,"data":"\rFetching 18 files:  94%|██████████████████████▋ | 17/18 [01:14\u003c00:06,  6.99s/it]\u001b[A\u001b[A\rFetching 18 files: 100%|████████████████████████| 18/18 [01:14\u003c00:00,  4.13s/it]\r\n"}
+,{"stream_name":"stdout","time":136.689060949,"data":"\rDownloading bytes: █████████████████████████████████████████| 13.9GB,  558MB/s  \rDownload complete: █████████████████████████████████████████| 13.9GB,  558MB/s  \r\n"}
+,{"stream_name":"stdout","time":136.689099987,"data":"\rReconstruction complete: 100%|█████████████████████| 16.0GB / 16.0GB,  279MB/s  \u001b[A06:52:00 model ready, commit e7b7dc27f91deacad38e78976d1f2b499d76a294\r\n"}
+,{"stream_name":"stdout","time":136.742939817,"data":"06:52:01 2 GPUs: phase 1, starting 2 workers\r\n"}
+,{"stream_name":"stdout","time":136.945234732,"data":"[gpu0] 06:52:01 worker 1/2 phase 1: 23 images to do\r\n"}
+,{"stream_name":"stdout","time":136.945259779,"data":"[gpu1] 06:52:01 worker 2/2 phase 1: 22 images to do\r\n"}
+,{"stream_name":"stdout","time":139.429106756,"data":"[gpu1] 06:52:03 backend klein model=black-forest-labs/FLUX.2-klein-4B dtype=torch.float16 gpu=Tesla T4\r\n"}
+,{"stream_name":"stdout","time":139.429142217,"data":"[gpu0] 06:52:03 backend klein model=black-forest-labs/FLUX.2-klein-4B dtype=torch.float16 gpu=Tesla T4\r\n"}
+,{"stream_name":"stdout","time":142.41841152,"data":"[gpu1] Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\r\n"}
+,{"stream_name":"stdout","time":142.418439509,"data":"[gpu0] Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\r\n"}
+,{"stream_name":"stdout","time":142.469194578,"data":"\r\n"}
+,{"stream_name":"stdout","time":152.65646,"data":"\rReconstruction complete: 100%|█████████████████████| 16.0GB / 16.0GB,  279MB/s  \u001b[A[gpu0] /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\r\n"}
+,{"stream_name":"stdout","time":152.656497298,"data":"[gpu0]   deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\r\n"}
+,{"stream_name":"stdout","time":152.656504536,"data":"[gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\r\n"}
+,{"stream_name":"stdout","time":152.656511293,"data":"[gpu1]   deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\r\n"}
+,{"stream_name":"stdout","time":152.858379531,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":152.909207727,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":153.213723579,"data":"[gpu0] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":153.213750469,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":153.314943835,"data":"[gpu0] Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":153.314976771,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":153.43945609,"data":"[gpu0] Loading weights:  56%|█████▌    | 223/398 [00:00\u003c00:00, 2061.31it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":153.439480558,"data":"[gpu0] Loading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 1770.91it/s]\r\n"}
+,{"stream_name":"stdout","time":153.467369509,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":154.683978651,"data":"[gpu0] Loading pipeline components...:  33%|███▎      | 1/3 [00:00\u003c00:01,  1.74it/s]\r\n"}
+,{"stream_name":"stdout","time":154.684007929,"data":"[gpu1] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":154.937507187,"data":"[gpu1] Loading pipeline components...:  33%|███▎      | 1/3 [00:01\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":154.937541504,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":155.039038801,"data":"[gpu1] Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":155.039071314,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":155.090751526,"data":"[gpu1] Loading weights:  64%|██████▍   | 254/398 [00:00\u003c00:00, 2535.25it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":155.090785915,"data":"[gpu1] Loading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 2541.17it/s]\r\n"}
+,{"stream_name":"stdout","time":155.090792237,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":155.598450722,"data":"[gpu0] Loading pipeline components...:  67%|██████▋   | 2/3 [00:01\u003c00:00,  1.03it/s]\r\n"}
+,{"stream_name":"stdout","time":155.598486423,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.08it/s]\r\n"}
+,{"stream_name":"stdout","time":155.598491716,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.11it/s]\r\n"}
+,{"stream_name":"stdout","time":155.852634615,"data":"[gpu1] Loading pipeline components...:  67%|██████▋   | 2/3 [00:02\u003c00:00,  1.03it/s]\r\n"}
+,{"stream_name":"stdout","time":155.852665749,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.14it/s]\r\n"}
+,{"stream_name":"stdout","time":155.852670903,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.01it/s]\r\n"}
+,{"stream_name":"stdout","time":215.279216815,"data":"[gpu1] 06:53:19 prompts encoded for 22 images with the text encoder in torch.bfloat16 (encoder released)\r\n"}
+,{"stream_name":"stdout","time":215.87657840399999,"data":"[gpu1] 06:53:20 [e1_C21] 768x1344 steps=4 seed=7014 refs=[(544, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":216.029081317,"data":"[gpu1] /usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\r\n"}
+,{"stream_name":"stdout","time":216.029137501,"data":"[gpu1]   warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":216.079948893,"data":"[gpu1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":216.080261148,"data":"[gpu1] The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.\r\n"}
+,{"stream_name":"stdout","time":216.130900365,"data":"[gpu0] 06:53:20 prompts encoded for 23 images with the text encoder in torch.bfloat16 (encoder released)\r\n"}
+,{"stream_name":"stdout","time":216.181056992,"data":"[gpu0] 06:53:20 [e1_C01] 768x1344 steps=4 seed=7007 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":216.28292823499999,"data":"[gpu0] /usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\r\n"}
+,{"stream_name":"stdout","time":216.28295571,"data":"[gpu0]   warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":216.333411115,"data":"[gpu0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":216.333438962,"data":"[gpu0] The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.\r\n"}
+,{"stream_name":"stdout","time":216.945789592,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":216.945816676,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":247.228116008,"data":"[gpu0] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":247.22883915,"data":"[gpu1] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":247.22886923,"data":"[gpu1] Loading pipeline components...:  67%|██████▋   | 2/3 [00:30\u003c00:15, 15.12s/it]\r\n"}
+,{"stream_name":"stdout","time":247.228877192,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:30\u003c00:00, 10.08s/it]\r\n"}
+,{"stream_name":"stdout","time":247.228883156,"data":"[gpu0] Loading pipeline components...:  33%|███▎      | 1/3 [00:30\u003c01:00, 30.23s/it]\r\n"}
+,{"stream_name":"stdout","time":247.228888952,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:30\u003c00:00, 10.08s/it]\r\n"}
+,{"stream_name":"stdout","time":249.588441525,"data":"[gpu1] 06:53:53 pipeline loaded \r\n"}
+,{"stream_name":"stdout","time":249.638396007,"data":"[gpu0] 06:53:53 pipeline loaded \r\n"}
+,{"stream_name":"stdout","time":253.484439112,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":253.788479897,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":254.194154827,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":254.448494131,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":256.8329266,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  3.10it/s]\r\n"}
+,{"stream_name":"stdout","time":258.762738909,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  3.75it/s]\r\n"}
+,{"stream_name":"stdout","time":259.982697563,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.93s/it]\r\n"}
+,{"stream_name":"stdout","time":263.129408129,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.47s/it]\r\n"}
+,{"stream_name":"stdout","time":263.129471189,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.74s/it]\r\n"}
+,{"stream_name":"stdout","time":263.129479035,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.41s/it]\r\n"}
+,{"stream_name":"stdout","time":263.231106626,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.65s/it]\r\n"}
+,{"stream_name":"stdout","time":267.690148761,"data":"[gpu1]  75%|███████▌  | 3/4 [00:09\u003c00:03,  3.47s/it]\r\n"}
+,{"stream_name":"stdout","time":267.69022429,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.87s/it]\r\n"}
+,{"stream_name":"stdout","time":267.690230653,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.38s/it]\r\n"}
+,{"stream_name":"stdout","time":271.48768069,"data":"[gpu0] 06:54:15 [e1_C01] done in 55.4 s -\u003e /kaggle/working/dumpling_out/images/e1_C01.png\r\n"}
+,{"stream_name":"stdout","time":272.093915615,"data":"[gpu0] 06:54:16 [e1_C22] 768x1344 steps=4 seed=7021 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":273.1064642,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":276.913967515,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":277.788020992,"data":"[gpu1] 06:54:22 [e1_C21] done in 62.5 s -\u003e /kaggle/working/dumpling_out/images/e1_C21.png\r\n"}
+,{"stream_name":"stdout","time":277.877970175,"data":"[gpu1] 06:54:22 [e1_C23] 768x1344 steps=4 seed=7028 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":278.941670847,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":280.71786254,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.91s/it]\r\n"}
+,{"stream_name":"stdout","time":282.901297103,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":284.525963527,"data":"[gpu0]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.69s/it]\r\n"}
+,{"stream_name":"stdout","time":284.526061452,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  3.10s/it]\r\n"}
+,{"stream_name":"stdout","time":284.526105802,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  2.85s/it]\r\n"}
+,{"stream_name":"stdout","time":286.860618144,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.99s/it]\r\n"}
+,{"stream_name":"stdout","time":290.818137803,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.81s/it]\r\n"}
+,{"stream_name":"stdout","time":290.818231211,"data":"[gpu1] 100%|██████████| 4/4 [00:11\u003c00:00,  3.25s/it]\r\n"}
+,{"stream_name":"stdout","time":290.818256837,"data":"[gpu1] 100%|██████████| 4/4 [00:11\u003c00:00,  2.98s/it]\r\n"}
+,{"stream_name":"stdout","time":294.677751876,"data":"[gpu0] 06:54:38 [e1_C22] done in 23.2 s -\u003e /kaggle/working/dumpling_out/images/e1_C22.png\r\n"}
+,{"stream_name":"stdout","time":294.983125959,"data":"[gpu0] 06:54:39 [e1_C02] 768x1344 steps=4 seed=7035 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":295.792720213,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":299.338194036,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":300.709366886,"data":"[gpu1] 06:54:44 [e1_C23] done in 22.9 s -\u003e /kaggle/working/dumpling_out/images/e1_C23.png\r\n"}
+,{"stream_name":"stdout","time":300.758078219,"data":"[gpu1] 06:54:45 [e1_C03] 768x1344 steps=4 seed=7042 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":301.570561479,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":302.838927604,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.77s/it]\r\n"}
+,{"stream_name":"stdout","time":305.314381055,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":306.379426865,"data":"[gpu0]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.49s/it]\r\n"}
+,{"stream_name":"stdout","time":306.379472017,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.88s/it]\r\n"}
+,{"stream_name":"stdout","time":306.379479844,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.64s/it]\r\n"}
+,{"stream_name":"stdout","time":308.997299336,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.87s/it]\r\n"}
+,{"stream_name":"stdout","time":312.667945562,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.62s/it]\r\n"}
+,{"stream_name":"stdout","time":312.667999247,"data":"[gpu1] 100%|██████████| 4/4 [00:11\u003c00:00,  3.03s/it]\r\n"}
+,{"stream_name":"stdout","time":312.668008593,"data":"[gpu1] 100%|██████████| 4/4 [00:11\u003c00:00,  2.78s/it]\r\n"}
+,{"stream_name":"stdout","time":315.252462534,"data":"[gpu0] 06:54:59 [e1_C02] done in 20.6 s -\u003e /kaggle/working/dumpling_out/images/e1_C02.png\r\n"}
+,{"stream_name":"stdout","time":315.506161594,"data":"[gpu0] 06:54:59 [e1_C04] 768x1344 steps=4 seed=7049 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":316.520784426,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":320.581875465,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":321.902509906,"data":"[gpu1] 06:55:06 [e1_C03] done in 21.2 s -\u003e /kaggle/working/dumpling_out/images/e1_C03.png\r\n"}
+,{"stream_name":"stdout","time":321.902547204,"data":"[gpu1] 06:55:06 [e1_C05] 768x1344 steps=4 seed=7056 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":322.715711391,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":324.497920034,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.03s/it]\r\n"}
+,{"stream_name":"stdout","time":326.381074006,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":328.417255746,"data":"[gpu0]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.82s/it]\r\n"}
+,{"stream_name":"stdout","time":328.417300396,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  3.22s/it]\r\n"}
+,{"stream_name":"stdout","time":328.417321446,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  2.97s/it]\r\n"}
+,{"stream_name":"stdout","time":329.943285763,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.83s/it]\r\n"}
+,{"stream_name":"stdout","time":333.452093267,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.55s/it]\r\n"}
+,{"stream_name":"stdout","time":333.452207249,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.92s/it]\r\n"}
+,{"stream_name":"stdout","time":333.452216911,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.69s/it]\r\n"}
+,{"stream_name":"stdout","time":337.520588974,"data":"[gpu0] 06:55:21 [e1_C04] done in 22.3 s -\u003e /kaggle/working/dumpling_out/images/e1_C04.png\r\n"}
+,{"stream_name":"stdout","time":337.775956581,"data":"[gpu0] 06:55:22 [e1_C06] 768x1344 steps=4 seed=7063 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":338.486862456,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":341.961457563,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":342.29621842,"data":"[gpu1] 06:55:26 [e1_C05] done in 20.4 s -\u003e /kaggle/working/dumpling_out/images/e1_C05.png\r\n"}
+,{"stream_name":"stdout","time":342.29625576,"data":"[gpu1] 06:55:26 [e1_C07] 768x1344 steps=4 seed=7070 refs=[]\r\n"}
+,{"stream_name":"stdout","time":342.296262399,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":344.791420216,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":345.301112648,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.72s/it]\r\n"}
+,{"stream_name":"stdout","time":347.182648062,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.23s/it]\r\n"}
+,{"stream_name":"stdout","time":348.648405867,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.40s/it]\r\n"}
+,{"stream_name":"stdout","time":348.648445065,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.76s/it]\r\n"}
+,{"stream_name":"stdout","time":348.648451226,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.54s/it]\r\n"}
+,{"stream_name":"stdout","time":349.557883939,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.72s/it]\r\n"}
+,{"stream_name":"stdout","time":349.55795602,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.97s/it]\r\n"}
+,{"stream_name":"stdout","time":349.557963778,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.82s/it]\r\n"}
+,{"stream_name":"stdout","time":357.361332933,"data":"[gpu0] 06:55:41 [e1_C06] done in 19.8 s -\u003e /kaggle/working/dumpling_out/images/e1_C06.png\r\n"}
+,{"stream_name":"stdout","time":357.412321276,"data":"[gpu0] 06:55:41 [e1_C08] 768x1344 steps=4 seed=7077 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":358.120458881,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":359.08391114,"data":"[gpu1] 06:55:43 [e1_C07] done in 16.8 s -\u003e /kaggle/working/dumpling_out/images/e1_C07.png\r\n"}
+,{"stream_name":"stdout","time":359.083942746,"data":"[gpu1] 06:55:43 [e1_C09] 768x1344 steps=4 seed=7084 refs=[]\r\n"}
+,{"stream_name":"stdout","time":359.08394852,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":361.568089245,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":361.568164393,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":363.950868428,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.22s/it]\r\n"}
+,{"stream_name":"stdout","time":364.915740343,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.71s/it]\r\n"}
+,{"stream_name":"stdout","time":366.335356237,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.70s/it]\r\n"}
+,{"stream_name":"stdout","time":366.335400554,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.96s/it]\r\n"}
+,{"stream_name":"stdout","time":366.335406881,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":368.305273928,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.40s/it]\r\n"}
+,{"stream_name":"stdout","time":368.305328543,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.76s/it]\r\n"}
+,{"stream_name":"stdout","time":368.305337438,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.54s/it]\r\n"}
+,{"stream_name":"stdout","time":374.143542512,"data":"[gpu1] 06:55:58 [e1_C09] done in 15.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C09.png\r\n"}
+,{"stream_name":"stdout","time":374.43456854,"data":"[gpu1] 06:55:58 [e1_C11] 768x1344 steps=4 seed=7098 refs=[(544, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":375.95401765,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":376.055264164,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":377.019943526,"data":"[gpu0] 06:56:01 [e1_C08] done in 19.6 s -\u003e /kaggle/working/dumpling_out/images/e1_C08.png\r\n"}
+,{"stream_name":"stdout","time":377.020025052,"data":"[gpu0] 06:56:01 [e1_C10] 768x1344 steps=4 seed=7091 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":377.776626152,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":380.761377386,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  8.38it/s]\r\n"}
+,{"stream_name":"stdout","time":381.269449936,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":384.719111278,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.75s/it]\r\n"}
+,{"stream_name":"stdout","time":385.531719988,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.83s/it]\r\n"}
+,{"stream_name":"stdout","time":388.170716286,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.45s/it]\r\n"}
+,{"stream_name":"stdout","time":388.170759892,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.83s/it]\r\n"}
+,{"stream_name":"stdout","time":388.170766244,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.60s/it]\r\n"}
+,{"stream_name":"stdout","time":390.345472558,"data":"[gpu1]  75%|███████▌  | 3/4 [00:09\u003c00:03,  3.71s/it]\r\n"}
+,{"stream_name":"stdout","time":390.345514086,"data":"[gpu1] 100%|██████████| 4/4 [00:14\u003c00:00,  4.14s/it]\r\n"}
+,{"stream_name":"stdout","time":390.345520072,"data":"[gpu1] 100%|██████████| 4/4 [00:14\u003c00:00,  3.60s/it]\r\n"}
+,{"stream_name":"stdout","time":397.493785652,"data":"[gpu0] 06:56:21 [e1_C10] done in 20.5 s -\u003e /kaggle/working/dumpling_out/images/e1_C10.png\r\n"}
+,{"stream_name":"stdout","time":397.544657951,"data":"[gpu0] 06:56:21 [e1_C12] 768x1344 steps=4 seed=7105 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":398.253898358,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":401.348179483,"data":"[gpu1] 06:56:25 [e1_C11] done in 27.2 s -\u003e /kaggle/working/dumpling_out/images/e1_C11.png\r\n"}
+,{"stream_name":"stdout","time":401.399204082,"data":"[gpu1] 06:56:25 [e1_C13] 768x1344 steps=4 seed=7112 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":401.754019122,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":402.159420553,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":405.238203572,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.75s/it]\r\n"}
+,{"stream_name":"stdout","time":405.762058981,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":408.597333542,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.44s/it]\r\n"}
+,{"stream_name":"stdout","time":408.597379258,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.81s/it]\r\n"}
+,{"stream_name":"stdout","time":408.59757944,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.58s/it]\r\n"}
+,{"stream_name":"stdout","time":409.307569816,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":412.850410752,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":412.850449012,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.91s/it]\r\n"}
+,{"stream_name":"stdout","time":412.850456759,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.67s/it]\r\n"}
+,{"stream_name":"stdout","time":417.3044408,"data":"[gpu0] 06:56:41 [e1_C12] done in 19.8 s -\u003e /kaggle/working/dumpling_out/images/e1_C12.png\r\n"}
+,{"stream_name":"stdout","time":417.304478654,"data":"[gpu0] 06:56:41 [e1_C14] 768x1344 steps=4 seed=7119 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":418.063221613,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":421.559384059,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":423.223339801,"data":"[gpu1] 06:56:47 [e1_C13] done in 21.9 s -\u003e /kaggle/working/dumpling_out/images/e1_C13.png\r\n"}
+,{"stream_name":"stdout","time":423.223371776,"data":"[gpu1] 06:56:47 [e1_C15] 768x1344 steps=4 seed=7126 refs=[]\r\n"}
+,{"stream_name":"stdout","time":423.223377167,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":424.947332645,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.74s/it]\r\n"}
+,{"stream_name":"stdout","time":425.705094011,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":428.127815195,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.24s/it]\r\n"}
+,{"stream_name":"stdout","time":428.329966294,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.43s/it]\r\n"}
+,{"stream_name":"stdout","time":428.329999369,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.79s/it]\r\n"}
+,{"stream_name":"stdout","time":428.330005345,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":430.562289761,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.73s/it]\r\n"}
+,{"stream_name":"stdout","time":430.562346918,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.99s/it]\r\n"}
+,{"stream_name":"stdout","time":430.562354054,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.83s/it]\r\n"}
+,{"stream_name":"stdout","time":437.678048838,"data":"[gpu0] 06:57:01 [e1_C14] done in 20.4 s -\u003e /kaggle/working/dumpling_out/images/e1_C14.png\r\n"}
+,{"stream_name":"stdout","time":437.678089365,"data":"[gpu0] 06:57:01 [e1_C16] 768x1344 steps=4 seed=7133 refs=[]\r\n"}
+,{"stream_name":"stdout","time":437.678095698,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":439.162916796,"data":"[gpu1] 06:57:03 [e1_C15] done in 16.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C15.png\r\n"}
+,{"stream_name":"stdout","time":439.215012771,"data":"[gpu1] 06:57:03 [e1_C17] 768x1344 steps=4 seed=7140 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":439.973047147,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":440.073955259,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":442.462552095,"data":"[gpu0]  50%|█████     | 2/4 [00:02\u003c00:02,  1.21s/it]\r\n"}
+,{"stream_name":"stdout","time":443.624178314,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":444.836499571,"data":"[gpu0]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.70s/it]\r\n"}
+,{"stream_name":"stdout","time":444.836546424,"data":"[gpu0] 100%|██████████| 4/4 [00:07\u003c00:00,  1.96s/it]\r\n"}
+,{"stream_name":"stdout","time":444.836553944,"data":"[gpu0] 100%|██████████| 4/4 [00:07\u003c00:00,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":447.157890998,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.81s/it]\r\n"}
+,{"stream_name":"stdout","time":450.704131787,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.54s/it]\r\n"}
+,{"stream_name":"stdout","time":450.704182381,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.92s/it]\r\n"}
+,{"stream_name":"stdout","time":450.704190454,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.68s/it]\r\n"}
+,{"stream_name":"stdout","time":454.500837275,"data":"[gpu0] 06:57:18 [e1_C16] done in 16.8 s -\u003e /kaggle/working/dumpling_out/images/e1_C16.png\r\n"}
+,{"stream_name":"stdout","time":454.551652165,"data":"[gpu0] 06:57:18 [e1_C19] 768x1344 steps=4 seed=7147 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":455.361548095,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":458.810096006,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":459.874134768,"data":"[gpu1] 06:57:24 [e1_C17] done in 20.7 s -\u003e /kaggle/working/dumpling_out/images/e1_C17.png\r\n"}
+,{"stream_name":"stdout","time":459.874187895,"data":"[gpu1] 06:57:24 [e1_C20] 768x1344 steps=4 seed=7154 refs=[]\r\n"}
+,{"stream_name":"stdout","time":459.874193254,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":462.208373285,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.74s/it]\r\n"}
+,{"stream_name":"stdout","time":462.361042329,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":464.847331131,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.25s/it]\r\n"}
+,{"stream_name":"stdout","time":465.656652111,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.43s/it]\r\n"}
+,{"stream_name":"stdout","time":465.656690924,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.80s/it]\r\n"}
+,{"stream_name":"stdout","time":465.656696614,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":467.279298218,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.75s/it]\r\n"}
+,{"stream_name":"stdout","time":467.329763186,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  2.02s/it]\r\n"}
+,{"stream_name":"stdout","time":467.329823198,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.86s/it]\r\n"}
+,{"stream_name":"stdout","time":474.758378514,"data":"[gpu0] 06:57:39 [e1_C19] done in 20.3 s -\u003e /kaggle/working/dumpling_out/images/e1_C19.png\r\n"}
+,{"stream_name":"stdout","time":474.782811542,"data":"[gpu0] 06:57:39 [e2_C01] 768x1344 steps=4 seed=7161 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":475.490494292,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":476.504236783,"data":"[gpu1] 06:57:40 [e1_C20] done in 16.7 s -\u003e /kaggle/working/dumpling_out/images/e1_C20.png\r\n"}
+,{"stream_name":"stdout","time":476.605979493,"data":"[gpu1] 06:57:40 [e2_C02] 768x1344 steps=4 seed=7168 refs=[(544, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":478.17708179,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":478.278854456,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":478.938506585,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":482.337720263,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.73s/it]\r\n"}
+,{"stream_name":"stdout","time":482.946581084,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  8.37it/s]\r\n"}
+,{"stream_name":"stdout","time":485.68672596,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.41s/it]\r\n"}
+,{"stream_name":"stdout","time":485.686795758,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.77s/it]\r\n"}
+,{"stream_name":"stdout","time":485.686804311,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.55s/it]\r\n"}
+,{"stream_name":"stdout","time":487.665699729,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.80s/it]\r\n"}
+,{"stream_name":"stdout","time":492.383739013,"data":"[gpu1]  75%|███████▌  | 3/4 [00:09\u003c00:03,  3.69s/it]\r\n"}
+,{"stream_name":"stdout","time":492.383782716,"data":"[gpu1] 100%|██████████| 4/4 [00:14\u003c00:00,  4.09s/it]\r\n"}
+,{"stream_name":"stdout","time":492.383806523,"data":"[gpu1] 100%|██████████| 4/4 [00:14\u003c00:00,  3.56s/it]\r\n"}
+,{"stream_name":"stdout","time":494.714944183,"data":"[gpu0] 06:57:58 [e2_C01] done in 20.0 s -\u003e /kaggle/working/dumpling_out/images/e2_C01.png\r\n"}
+,{"stream_name":"stdout","time":494.765434743,"data":"[gpu0] 06:57:59 [e2_C03] 768x1344 steps=4 seed=7175 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":495.475462444,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":498.916580183,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":502.262236213,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.72s/it]\r\n"}
+,{"stream_name":"stdout","time":502.819600259,"data":"[gpu1] 06:58:07 [e2_C02] done in 26.3 s -\u003e /kaggle/working/dumpling_out/images/e2_C02.png\r\n"}
+,{"stream_name":"stdout","time":502.870772638,"data":"[gpu1] 06:58:07 [e2_C04] 768x1344 steps=4 seed=7182 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":503.631552859,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":505.701019501,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.40s/it]\r\n"}
+,{"stream_name":"stdout","time":505.701055094,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.76s/it]\r\n"}
+,{"stream_name":"stdout","time":505.70106222,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.54s/it]\r\n"}
+,{"stream_name":"stdout","time":507.184918652,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":510.684487845,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.78s/it]\r\n"}
+,{"stream_name":"stdout","time":514.228528629,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.50s/it]\r\n"}
+,{"stream_name":"stdout","time":514.228561441,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.88s/it]\r\n"}
+,{"stream_name":"stdout","time":514.22856691,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.65s/it]\r\n"}
+,{"stream_name":"stdout","time":514.279322488,"data":"[gpu0] 06:58:18 [e2_C03] done in 19.6 s -\u003e /kaggle/working/dumpling_out/images/e2_C03.png\r\n"}
+,{"stream_name":"stdout","time":514.33021511,"data":"[gpu0] 06:58:18 [e2_C05] 768x1344 steps=4 seed=7189 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":515.087436804,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":518.576175507,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":521.926479416,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.74s/it]\r\n"}
+,{"stream_name":"stdout","time":524.36068214,"data":"[gpu1] 06:58:28 [e2_C04] done in 21.5 s -\u003e /kaggle/working/dumpling_out/images/e2_C04.png\r\n"}
+,{"stream_name":"stdout","time":524.360721659,"data":"[gpu1] 06:58:28 [e2_C06] 768x1344 steps=4 seed=7196 refs=[]\r\n"}
+,{"stream_name":"stdout","time":524.360728722,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":525.325441838,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.43s/it]\r\n"}
+,{"stream_name":"stdout","time":525.325482274,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.79s/it]\r\n"}
+,{"stream_name":"stdout","time":525.325489236,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":526.848349348,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":529.332876302,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.26s/it]\r\n"}
+,{"stream_name":"stdout","time":531.815636563,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.76s/it]\r\n"}
+,{"stream_name":"stdout","time":531.815674506,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  2.02s/it]\r\n"}
+,{"stream_name":"stdout","time":531.815680586,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.86s/it]\r\n"}
+,{"stream_name":"stdout","time":533.988082366,"data":"[gpu0] 06:58:38 [e2_C05] done in 19.7 s -\u003e /kaggle/working/dumpling_out/images/e2_C05.png\r\n"}
+,{"stream_name":"stdout","time":534.039695774,"data":"[gpu0] 06:58:38 [e2_C07] 768x1344 steps=4 seed=7203 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":534.749512566,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":538.287541108,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":540.730959769,"data":"[gpu1] 06:58:45 [e2_C06] done in 16.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C06.png\r\n"}
+,{"stream_name":"stdout","time":540.783110018,"data":"[gpu1] 06:58:45 [e2_C08] 768x1344 steps=4 seed=7210 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":541.539035958,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":541.640166318,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.74s/it]\r\n"}
+,{"stream_name":"stdout","time":545.02989094,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.43s/it]\r\n"}
+,{"stream_name":"stdout","time":545.029925976,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.79s/it]\r\n"}
+,{"stream_name":"stdout","time":545.029931813,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":545.131055259,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":548.680414247,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":552.179484463,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":552.179907103,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.88s/it]\r\n"}
+,{"stream_name":"stdout","time":552.180049133,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.65s/it]\r\n"}
+,{"stream_name":"stdout","time":554.10557297,"data":"[gpu0] 06:58:58 [e2_C07] done in 20.1 s -\u003e /kaggle/working/dumpling_out/images/e2_C07.png\r\n"}
+,{"stream_name":"stdout","time":554.105624714,"data":"[gpu0] 06:58:58 [e2_C09] 768x1344 steps=4 seed=7217 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":554.865159755,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":558.313354348,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":561.204625562,"data":"[gpu1] 06:59:05 [e2_C08] done in 20.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C08.png\r\n"}
+,{"stream_name":"stdout","time":561.255231362,"data":"[gpu1] 06:59:05 [e2_C10] 768x1344 steps=4 seed=7224 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":561.709026822,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.73s/it]\r\n"}
+,{"stream_name":"stdout","time":562.011728357,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":565.102577282,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.42s/it]\r\n"}
+,{"stream_name":"stdout","time":565.102631294,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.79s/it]\r\n"}
+,{"stream_name":"stdout","time":565.102638141,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":565.607254214,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":569.188408081,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":572.693358984,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":572.693426076,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.91s/it]\r\n"}
+,{"stream_name":"stdout","time":572.693434733,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.68s/it]\r\n"}
+,{"stream_name":"stdout","time":574.568929744,"data":"[gpu0] 06:59:18 [e2_C09] done in 20.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C09.png\r\n"}
+,{"stream_name":"stdout","time":574.568979828,"data":"[gpu0] 06:59:18 [e2_C11] 768x1344 steps=4 seed=7231 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":575.327069884,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":578.767845543,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":582.164130533,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.73s/it]\r\n"}
+,{"stream_name":"stdout","time":583.125930427,"data":"[gpu1] 06:59:27 [e2_C10] done in 21.9 s -\u003e /kaggle/working/dumpling_out/images/e2_C10.png\r\n"}
+,{"stream_name":"stdout","time":583.125965789,"data":"[gpu1] 06:59:27 [e2_C12] 768x1344 steps=4 seed=7238 refs=[]\r\n"}
+,{"stream_name":"stdout","time":583.125972638,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":585.561750541,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.42s/it]\r\n"}
+,{"stream_name":"stdout","time":585.561781363,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.78s/it]\r\n"}
+,{"stream_name":"stdout","time":585.561788789,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":585.612285871,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":588.09530283,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.25s/it]\r\n"}
+,{"stream_name":"stdout","time":590.517880284,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.75s/it]\r\n"}
+,{"stream_name":"stdout","time":590.517923397,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  2.01s/it]\r\n"}
+,{"stream_name":"stdout","time":590.51793112,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.85s/it]\r\n"}
+,{"stream_name":"stdout","time":594.711145443,"data":"[gpu0] 06:59:38 [e2_C11] done in 20.2 s -\u003e /kaggle/working/dumpling_out/images/e2_C11.png\r\n"}
+,{"stream_name":"stdout","time":594.711174899,"data":"[gpu0] 06:59:38 [e2_C13] 768x1344 steps=4 seed=7245 refs=[]\r\n"}
+,{"stream_name":"stdout","time":594.711181132,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":597.095532894,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":598.414630762,"data":"[gpu1] 06:59:42 [e2_C12] done in 15.3 s -\u003e /kaggle/working/dumpling_out/images/e2_C12.png\r\n"}
+,{"stream_name":"stdout","time":598.414701891,"data":"[gpu1] 06:59:42 [e2_C14] 768x1344 steps=4 seed=7252 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":599.263869611,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":599.475456286,"data":"[gpu0]  50%|█████     | 2/4 [00:02\u003c00:02,  1.19s/it]\r\n"}
+,{"stream_name":"stdout","time":601.804090275,"data":"[gpu0]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.68s/it]\r\n"}
+,{"stream_name":"stdout","time":601.80415666,"data":"[gpu0] 100%|██████████| 4/4 [00:07\u003c00:00,  1.93s/it]\r\n"}
+,{"stream_name":"stdout","time":601.804163402,"data":"[gpu0] 100%|██████████| 4/4 [00:07\u003c00:00,  1.77s/it]\r\n"}
+,{"stream_name":"stdout","time":602.817961209,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":606.31695149,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":609.807124035,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":609.807175572,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.89s/it]\r\n"}
+,{"stream_name":"stdout","time":609.807181997,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.66s/it]\r\n"}
+,{"stream_name":"stdout","time":611.177064424,"data":"[gpu0] 06:59:55 [e2_C13] done in 16.5 s -\u003e /kaggle/working/dumpling_out/images/e2_C13.png\r\n"}
+,{"stream_name":"stdout","time":611.228092221,"data":"[gpu0] 06:59:55 [e2_C15] 768x1344 steps=4 seed=7259 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":612.038374363,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":615.480739516,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":618.830031038,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.71s/it]\r\n"}
+,{"stream_name":"stdout","time":619.236931007,"data":"[gpu1] 07:00:03 [e2_C14] done in 20.8 s -\u003e /kaggle/working/dumpling_out/images/e2_C14.png\r\n"}
+,{"stream_name":"stdout","time":619.236960683,"data":"[gpu1] 07:00:03 [e2_C16] 768x1344 steps=4 seed=7266 refs=[]\r\n"}
+,{"stream_name":"stdout","time":619.236965154,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":621.72914707,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":622.186411459,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.40s/it]\r\n"}
+,{"stream_name":"stdout","time":622.186452728,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.76s/it]\r\n"}
+,{"stream_name":"stdout","time":622.186458533,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.54s/it]\r\n"}
+,{"stream_name":"stdout","time":624.166844308,"data":"[gpu1]  50%|█████     | 2/4 [00:02\u003c00:02,  1.25s/it]\r\n"}
+,{"stream_name":"stdout","time":626.656754383,"data":"[gpu1]  75%|███████▌  | 3/4 [00:04\u003c00:01,  1.75s/it]\r\n"}
+,{"stream_name":"stdout","time":626.656789253,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  2.01s/it]\r\n"}
+,{"stream_name":"stdout","time":626.656794537,"data":"[gpu1] 100%|██████████| 4/4 [00:07\u003c00:00,  1.85s/it]\r\n"}
+,{"stream_name":"stdout","time":632.270054413,"data":"[gpu0] 07:00:16 [e2_C15] done in 21.1 s -\u003e /kaggle/working/dumpling_out/images/e2_C15.png\r\n"}
+,{"stream_name":"stdout","time":632.295800274,"data":"[gpu0] 07:00:16 [e2_C17] 768x1344 steps=4 seed=7273 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":633.109550221,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":636.102525778,"data":"[gpu1] 07:00:20 [e2_C16] done in 16.9 s -\u003e /kaggle/working/dumpling_out/images/e2_C16.png\r\n"}
+,{"stream_name":"stdout","time":636.152623801,"data":"[gpu1] 07:00:20 [e2_C18] 768x1344 steps=4 seed=7280 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":636.506415366,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":636.961096571,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":639.889990557,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.71s/it]\r\n"}
+,{"stream_name":"stdout","time":640.546667389,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":643.234688909,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.40s/it]\r\n"}
+,{"stream_name":"stdout","time":643.234730096,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.75s/it]\r\n"}
+,{"stream_name":"stdout","time":643.234735974,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":644.09650074,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.79s/it]\r\n"}
+,{"stream_name":"stdout","time":647.595965353,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":647.596006304,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.89s/it]\r\n"}
+,{"stream_name":"stdout","time":647.596013271,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.65s/it]\r\n"}
+,{"stream_name":"stdout","time":652.060771215,"data":"[gpu0] 07:00:36 [e2_C17] done in 19.8 s -\u003e /kaggle/working/dumpling_out/images/e2_C17.png\r\n"}
+,{"stream_name":"stdout","time":652.111710136,"data":"[gpu0] 07:00:36 [e2_C19] 768x1344 steps=4 seed=7287 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":652.868428828,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":656.317826222,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":657.383520987,"data":"[gpu1] 07:00:41 [e2_C18] done in 21.2 s -\u003e /kaggle/working/dumpling_out/images/e2_C18.png\r\n"}
+,{"stream_name":"stdout","time":657.434018621,"data":"[gpu1] 07:00:41 [e2_C20] 768x1344 steps=4 seed=7294 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":658.193696674,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":659.71764512,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.73s/it]\r\n"}
+,{"stream_name":"stdout","time":661.806904385,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":663.122413057,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.42s/it]\r\n"}
+,{"stream_name":"stdout","time":663.122445533,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.78s/it]\r\n"}
+,{"stream_name":"stdout","time":663.122451504,"data":"[gpu0] 100%|██████████| 4/4 [00:10\u003c00:00,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":665.318601271,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":668.88329485,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":668.883370703,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.91s/it]\r\n"}
+,{"stream_name":"stdout","time":668.883386026,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.68s/it]\r\n"}
+,{"stream_name":"stdout","time":672.388132073,"data":"[gpu0] 07:00:56 [e2_C19] done in 20.3 s -\u003e /kaggle/working/dumpling_out/images/e2_C19.png\r\n"}
+,{"stream_name":"stdout","time":672.439277732,"data":"[gpu0] 07:00:56 [e2_C21] 768x1344 steps=4 seed=7301 refs=[(544, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":673.902737387,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":674.05452343,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":678.611189115,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  8.82it/s]\r\n"}
+,{"stream_name":"stdout","time":679.017238864,"data":"[gpu1] 07:01:03 [e2_C20] done in 21.7 s -\u003e /kaggle/working/dumpling_out/images/e2_C20.png\r\n"}
+,{"stream_name":"stdout","time":679.068173456,"data":"[gpu1] 07:01:03 [e2_C22] 768x1344 steps=4 seed=7308 refs=[(544, 704)]\r\n"}
+,{"stream_name":"stdout","time":679.878557804,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":683.215654934,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.76s/it]\r\n"}
+,{"stream_name":"stdout","time":683.469610003,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":686.971222568,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.80s/it]\r\n"}
+,{"stream_name":"stdout","time":687.833768853,"data":"[gpu0]  75%|███████▌  | 3/4 [00:09\u003c00:03,  3.60s/it]\r\n"}
+,{"stream_name":"stdout","time":687.833808538,"data":"[gpu0] 100%|██████████| 4/4 [00:13\u003c00:00,  4.00s/it]\r\n"}
+,{"stream_name":"stdout","time":687.833814633,"data":"[gpu0] 100%|██████████| 4/4 [00:13\u003c00:00,  3.48s/it]\r\n"}
+,{"stream_name":"stdout","time":690.47435471,"data":"[gpu1]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":690.474400156,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.89s/it]\r\n"}
+,{"stream_name":"stdout","time":690.474407105,"data":"[gpu1] 100%|██████████| 4/4 [00:10\u003c00:00,  2.65s/it]\r\n"}
+,{"stream_name":"stdout","time":698.51555728,"data":"[gpu0] 07:01:22 [e2_C21] done in 26.1 s -\u003e /kaggle/working/dumpling_out/images/e2_C21.png\r\n"}
+,{"stream_name":"stdout","time":698.534361645,"data":"[gpu0] 07:01:22 [e2_C23] 768x1344 steps=4 seed=7315 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":699.040846917,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":699.649135311,"data":"[gpu1] 07:01:23 [e2_C22] done in 20.6 s -\u003e /kaggle/working/dumpling_out/images/e2_C22.png\r\n"}
+,{"stream_name":"stdout","time":702.141335955,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":705.233690784,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.56s/it]\r\n"}
+,{"stream_name":"stdout","time":708.279260761,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.18s/it]\r\n"}
+,{"stream_name":"stdout","time":708.279299472,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":708.279324157,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.31s/it]\r\n"}
+,{"stream_name":"stdout","time":717.604159701,"data":"[gpu0] 07:01:41 [e2_C23] done in 19.1 s -\u003e /kaggle/working/dumpling_out/images/e2_C23.png\r\n"}
+,{"stream_name":"stdout","time":720.195580232,"data":"07:01:44 2 GPUs: phase 2, starting 2 workers\r\n"}
+,{"stream_name":"stdout","time":721.058807677,"data":"[gpu1] 07:01:45 worker 2/2 phase 2: 22 images to do\r\n"}
+,{"stream_name":"stdout","time":721.058852598,"data":"[gpu0] 07:01:45 worker 1/2 phase 2: 23 images to do\r\n"}
+,{"stream_name":"stdout","time":725.224031664,"data":"[gpu0] 07:01:49 backend klein model=black-forest-labs/FLUX.2-klein-4B dtype=torch.float16 gpu=Tesla T4\r\n"}
+,{"stream_name":"stdout","time":725.224103026,"data":"[gpu1] 07:01:49 backend klein model=black-forest-labs/FLUX.2-klein-4B dtype=torch.float16 gpu=Tesla T4\r\n"}
+,{"stream_name":"stdout","time":735.904787979,"data":"[gpu1] Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\r\n"}
+,{"stream_name":"stdout","time":735.926240742,"data":"[gpu0] Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\r\n"}
+,{"stream_name":"stdout","time":744.703046284,"data":"[gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\r\n"}
+,{"stream_name":"stdout","time":744.703081982,"data":"[gpu1]   deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\r\n"}
+,{"stream_name":"stdout","time":744.703086241,"data":"[gpu0] /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\r\n"}
+,{"stream_name":"stdout","time":744.703089087,"data":"[gpu0]   deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\r\n"}
+,{"stream_name":"stdout","time":744.906147007,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":744.90618375,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":745.211037323,"data":"[gpu0] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":745.211071689,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.312821755,"data":"[gpu0] Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.312853028,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.414804066,"data":"[gpu0] Loading weights:  15%|█▍        | 59/398 [00:00\u003c00:00, 589.40it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.414850043,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.516405242,"data":"[gpu0] Loading weights:  30%|██▉       | 118/398 [00:00\u003c00:00, 558.03it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.516439306,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.617959959,"data":"[gpu0] Loading weights:  44%|████▎     | 174/398 [00:00\u003c00:00, 546.51it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.617991382,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.720245748,"data":"[gpu0] Loading weights:  58%|█████▊    | 229/398 [00:00\u003c00:00, 530.36it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.720290215,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.770501475,"data":"[gpu1] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":745.872604367,"data":"[gpu0] Loading weights:  80%|███████▉  | 318/398 [00:00\u003c00:00, 648.52it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.872636974,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":745.872641314,"data":"[gpu0] Loading weights:  96%|█████████▋| 384/398 [00:00\u003c00:00, 597.64it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":745.872645749,"data":"[gpu0] Loading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 607.08it/s]\r\n"}
+,{"stream_name":"stdout","time":745.872649583,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":746.027478107,"data":"[gpu1] Loading pipeline components...:  33%|███▎      | 1/3 [00:00\u003c00:01,  1.16it/s]\r\n"}
+,{"stream_name":"stdout","time":746.027511192,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":746.130905327,"data":"[gpu1] Loading weights:   0%|          | 0/398 [00:00\u003c?, ?it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":746.130944283,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":746.18099491,"data":"[gpu1] Loading weights:  58%|█████▊    | 229/398 [00:00\u003c00:00, 2270.35it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":746.181040041,"data":"[gpu1] Loading weights: 100%|██████████| 398/398 [00:00\u003c00:00, 2544.58it/s]\r\n"}
+,{"stream_name":"stdout","time":746.181046934,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":746.485769534,"data":"[gpu1] Loading pipeline components...:  67%|██████▋   | 2/3 [00:01\u003c00:00,  1.69it/s]\r\n"}
+,{"stream_name":"stdout","time":746.485800906,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:01\u003c00:00,  2.18it/s]\r\n"}
+,{"stream_name":"stdout","time":746.485805402,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:01\u003c00:00,  1.92it/s]\r\n"}
+,{"stream_name":"stdout","time":746.689938521,"data":"[gpu0] Loading pipeline components...:  33%|███▎      | 1/3 [00:00\u003c00:01,  1.06it/s]\r\n"}
+,{"stream_name":"stdout","time":746.894075318,"data":"[gpu0] Loading pipeline components...:  67%|██████▋   | 2/3 [00:01\u003c00:00,  1.15it/s]\r\n"}
+,{"stream_name":"stdout","time":746.894114874,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:01\u003c00:00,  1.74it/s]\r\n"}
+,{"stream_name":"stdout","time":746.894119103,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:01\u003c00:00,  1.51it/s]\r\n"}
+,{"stream_name":"stdout","time":820.348229384,"data":"[gpu1] 07:03:24 prompts encoded for 22 images with the text encoder in torch.bfloat16 (encoder released)\r\n"}
+,{"stream_name":"stdout","time":820.416349375,"data":"[gpu1] 07:03:24 [e1_C21_end] 768x1344 steps=4 seed=7014 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":820.518091565,"data":"[gpu1] /usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\r\n"}
+,{"stream_name":"stdout","time":820.518127894,"data":"[gpu1]   warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":820.568842098,"data":"[gpu1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":820.568907802,"data":"[gpu1] The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.\r\n"}
+,{"stream_name":"stdout","time":820.923212956,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":824.862173087,"data":"[gpu0] 07:03:29 prompts encoded for 23 images with the text encoder in torch.bfloat16 (encoder released)\r\n"}
+,{"stream_name":"stdout","time":824.964360257,"data":"[gpu0] 07:03:29 [e1_C01_end] 768x1344 steps=4 seed=7007 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":825.06601699,"data":"[gpu0] /usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:205: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\r\n"}
+,{"stream_name":"stdout","time":825.066055689,"data":"[gpu0]   warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":825.11675249,"data":"[gpu0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":825.116821591,"data":"[gpu0] The config attributes {'force_upcast': True} were passed to AutoencoderKLFlux2, but are not expected and will be ignored. Please verify your config.json configuration file.\r\n"}
+,{"stream_name":"stdout","time":825.528460533,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":828.183394897,"data":"[gpu1] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":828.184127452,"data":"[gpu1] Loading pipeline components...:  67%|██████▋   | 2/3 [00:07\u003c00:03,  3.65s/it]\r\n"}
+,{"stream_name":"stdout","time":828.184142615,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:07\u003c00:00,  2.43s/it]\r\n"}
+,{"stream_name":"stdout","time":831.04078135,"data":"[gpu1] 07:03:35 pipeline loaded \r\n"}
+,{"stream_name":"stdout","time":832.866176116,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":833.019221761,"data":"[gpu0] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":833.019279651,"data":"[gpu0] Loading pipeline components...:  67%|██████▋   | 2/3 [00:07\u003c00:03,  3.73s/it]\r\n"}
+,{"stream_name":"stdout","time":833.019288187,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:07\u003c00:00,  2.48s/it]\r\n"}
+,{"stream_name":"stdout","time":833.121155203,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":835.36004715,"data":"[gpu0] 07:03:39 pipeline loaded \r\n"}
+,{"stream_name":"stdout","time":836.93303573,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":837.188032803,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":837.340400284,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  3.67it/s]\r\n"}
+,{"stream_name":"stdout","time":841.402984391,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  3.82it/s]\r\n"}
+,{"stream_name":"stdout","time":841.706103765,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.59s/it]\r\n"}
+,{"stream_name":"stdout","time":845.657639059,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.58s/it]\r\n"}
+,{"stream_name":"stdout","time":846.01336598,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.39s/it]\r\n"}
+,{"stream_name":"stdout","time":846.013469955,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.77s/it]\r\n"}
+,{"stream_name":"stdout","time":846.013479595,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.29s/it]\r\n"}
+,{"stream_name":"stdout","time":850.049568464,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.37s/it]\r\n"}
+,{"stream_name":"stdout","time":850.049604408,"data":"[gpu0] 100%|██████████| 4/4 [00:13\u003c00:00,  3.76s/it]\r\n"}
+,{"stream_name":"stdout","time":850.04960988,"data":"[gpu0] 100%|██████████| 4/4 [00:13\u003c00:00,  3.28s/it]\r\n"}
+,{"stream_name":"stdout","time":856.671352977,"data":"[gpu1] 07:04:00 [e1_C21_end] done in 36.3 s -\u003e /kaggle/working/dumpling_out/images/e1_C21_end.png\r\n"}
+,{"stream_name":"stdout","time":857.130374712,"data":"[gpu1] 07:04:01 [e1_C23_end] 768x1344 steps=4 seed=7028 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":858.291427191,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":859.962985493,"data":"[gpu0] 07:04:04 [e1_C01_end] done in 35.1 s -\u003e /kaggle/working/dumpling_out/images/e1_C01_end.png\r\n"}
+,{"stream_name":"stdout","time":860.064553209,"data":"[gpu0] 07:04:04 [e1_C22_end] 768x1344 steps=4 seed=7021 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":861.128519982,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":862.393904452,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":865.181468584,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":866.347540576,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:04,  2.05s/it]\r\n"}
+,{"stream_name":"stdout","time":869.135621963,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.03s/it]\r\n"}
+,{"stream_name":"stdout","time":870.353153944,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:02,  2.85s/it]\r\n"}
+,{"stream_name":"stdout","time":870.353198851,"data":"[gpu1] 100%|██████████| 4/4 [00:12\u003c00:00,  3.27s/it]\r\n"}
+,{"stream_name":"stdout","time":870.353205049,"data":"[gpu1] 100%|██████████| 4/4 [00:12\u003c00:00,  3.01s/it]\r\n"}
+,{"stream_name":"stdout","time":873.041277247,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:02,  2.83s/it]\r\n"}
+,{"stream_name":"stdout","time":873.041330954,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  3.24s/it]\r\n"}
+,{"stream_name":"stdout","time":873.041338962,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  2.98s/it]\r\n"}
+,{"stream_name":"stdout","time":880.491888611,"data":"[gpu1] 07:04:24 [e1_C23_end] done in 23.9 s -\u003e /kaggle/working/dumpling_out/images/e1_C23_end.png\r\n"}
+,{"stream_name":"stdout","time":880.847477137,"data":"[gpu1] 07:04:25 [e1_C03_end] 768x1344 steps=4 seed=7042 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":882.21414021,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":882.315417727,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":884.089017345,"data":"[gpu0] 07:04:28 [e1_C22_end] done in 24.1 s -\u003e /kaggle/working/dumpling_out/images/e1_C22_end.png\r\n"}
+,{"stream_name":"stdout","time":884.191539201,"data":"[gpu0] 07:04:28 [e1_C02_end] 768x1344 steps=4 seed=7035 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":885.506986923,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":885.608421633,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":886.7233429,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.32it/s]\r\n"}
+,{"stream_name":"stdout","time":889.916037002,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.71it/s]\r\n"}
+,{"stream_name":"stdout","time":891.030444761,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.60s/it]\r\n"}
+,{"stream_name":"stdout","time":894.168930224,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":895.434692419,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":895.434768562,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.79s/it]\r\n"}
+,{"stream_name":"stdout","time":895.43477742,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.30s/it]\r\n"}
+,{"stream_name":"stdout","time":898.467040177,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.34s/it]\r\n"}
+,{"stream_name":"stdout","time":898.467109016,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.72s/it]\r\n"}
+,{"stream_name":"stdout","time":898.467116282,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.24s/it]\r\n"}
+,{"stream_name":"stdout","time":905.463614351,"data":"[gpu1] 07:04:49 [e1_C03_end] done in 25.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C03_end.png\r\n"}
+,{"stream_name":"stdout","time":905.514440482,"data":"[gpu1] 07:04:49 [e1_C05_end] 768x1344 steps=4 seed=7056 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":906.830787011,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":906.932637619,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":908.097330377,"data":"[gpu0] 07:04:52 [e1_C02_end] done in 24.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C02_end.png\r\n"}
+,{"stream_name":"stdout","time":908.451735844,"data":"[gpu0] 07:04:52 [e1_C04_end] 768x1344 steps=4 seed=7049 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":909.465133332,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":911.291147501,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.22it/s]\r\n"}
+,{"stream_name":"stdout","time":913.469731395,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":915.696660929,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.62s/it]\r\n"}
+,{"stream_name":"stdout","time":917.370188456,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.99s/it]\r\n"}
+,{"stream_name":"stdout","time":920.058814204,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":920.058857137,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.79s/it]\r\n"}
+,{"stream_name":"stdout","time":920.058863304,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.30s/it]\r\n"}
+,{"stream_name":"stdout","time":921.227063106,"data":"[gpu0]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.78s/it]\r\n"}
+,{"stream_name":"stdout","time":921.227114178,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  3.20s/it]\r\n"}
+,{"stream_name":"stdout","time":921.227120309,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  2.94s/it]\r\n"}
+,{"stream_name":"stdout","time":929.891512523,"data":"[gpu1] 07:05:14 [e1_C05_end] done in 24.5 s -\u003e /kaggle/working/dumpling_out/images/e1_C05_end.png\r\n"}
+,{"stream_name":"stdout","time":929.94318146,"data":"[gpu1] 07:05:14 [e1_C07_end] 768x1344 steps=4 seed=7070 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":930.49836688,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":931.158774336,"data":"[gpu0] 07:05:15 [e1_C04_end] done in 23.1 s -\u003e /kaggle/working/dumpling_out/images/e1_C04_end.png\r\n"}
+,{"stream_name":"stdout","time":931.564292573,"data":"[gpu0] 07:05:15 [e1_C06_end] 768x1344 steps=4 seed=7063 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":932.823120442,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":932.92430208,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":933.684154957,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":936.827509717,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.59s/it]\r\n"}
+,{"stream_name":"stdout","time":937.182575808,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.63it/s]\r\n"}
+,{"stream_name":"stdout","time":939.923349974,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.23s/it]\r\n"}
+,{"stream_name":"stdout","time":939.923390977,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":939.923397859,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.36s/it]\r\n"}
+,{"stream_name":"stdout","time":941.394209022,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":945.653103549,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.30s/it]\r\n"}
+,{"stream_name":"stdout","time":945.653168724,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.68s/it]\r\n"}
+,{"stream_name":"stdout","time":945.653175259,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.20s/it]\r\n"}
+,{"stream_name":"stdout","time":950.297584463,"data":"[gpu1] 07:05:34 [e1_C07_end] done in 20.4 s -\u003e /kaggle/working/dumpling_out/images/e1_C07_end.png\r\n"}
+,{"stream_name":"stdout","time":950.31137503,"data":"[gpu1] 07:05:34 [e1_C09_end] 768x1344 steps=4 seed=7084 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":950.917840421,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":954.060875816,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":955.732511553,"data":"[gpu0] 07:05:39 [e1_C06_end] done in 24.5 s -\u003e /kaggle/working/dumpling_out/images/e1_C06_end.png\r\n"}
+,{"stream_name":"stdout","time":955.783719711,"data":"[gpu0] 07:05:40 [e1_C08_end] 768x1344 steps=4 seed=7077 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":957.048724222,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":957.149947097,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":957.20048169,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.58s/it]\r\n"}
+,{"stream_name":"stdout","time":960.342904264,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.22s/it]\r\n"}
+,{"stream_name":"stdout","time":960.342938815,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":960.342944954,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.35s/it]\r\n"}
+,{"stream_name":"stdout","time":961.407918094,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.70it/s]\r\n"}
+,{"stream_name":"stdout","time":965.668288452,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.55s/it]\r\n"}
+,{"stream_name":"stdout","time":969.065013154,"data":"[gpu1] 07:05:53 [e1_C09_end] done in 18.8 s -\u003e /kaggle/working/dumpling_out/images/e1_C09_end.png\r\n"}
+,{"stream_name":"stdout","time":969.166863893,"data":"[gpu1] 07:05:53 [e1_C11_end] 768x1344 steps=4 seed=7098 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":969.927988126,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.32s/it]\r\n"}
+,{"stream_name":"stdout","time":969.92802021,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.69s/it]\r\n"}
+,{"stream_name":"stdout","time":969.928026116,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.21s/it]\r\n"}
+,{"stream_name":"stdout","time":970.485595257,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":970.586887061,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":974.942303943,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  8.98it/s]\r\n"}
+,{"stream_name":"stdout","time":979.304032391,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.61s/it]\r\n"}
+,{"stream_name":"stdout","time":979.760151283,"data":"[gpu0] 07:06:04 [e1_C08_end] done in 24.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C08_end.png\r\n"}
+,{"stream_name":"stdout","time":980.064153174,"data":"[gpu0] 07:06:04 [e1_C10_end] 768x1344 steps=4 seed=7091 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":981.382341436,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":981.428411711,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":983.709886802,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.42s/it]\r\n"}
+,{"stream_name":"stdout","time":983.709927051,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.80s/it]\r\n"}
+,{"stream_name":"stdout","time":983.709933404,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.31s/it]\r\n"}
+,{"stream_name":"stdout","time":985.637249406,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.67it/s]\r\n"}
+,{"stream_name":"stdout","time":989.894766143,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.54s/it]\r\n"}
+,{"stream_name":"stdout","time":994.151507045,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.32s/it]\r\n"}
+,{"stream_name":"stdout","time":994.1515401,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.68s/it]\r\n"}
+,{"stream_name":"stdout","time":994.151580694,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.21s/it]\r\n"}
+,{"stream_name":"stdout","time":995.113743865,"data":"[gpu1] 07:06:19 [e1_C11_end] done in 26.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C11_end.png\r\n"}
+,{"stream_name":"stdout","time":995.165385927,"data":"[gpu1] 07:06:19 [e1_C13_end] 768x1344 steps=4 seed=7112 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":996.525249535,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":996.626281899,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1000.933219204,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.03it/s]\r\n"}
+,{"stream_name":"stdout","time":1004.826390415,"data":"[gpu0] 07:06:29 [e1_C10_end] done in 25.1 s -\u003e /kaggle/working/dumpling_out/images/e1_C10_end.png\r\n"}
+,{"stream_name":"stdout","time":1004.878191995,"data":"[gpu0] 07:06:29 [e1_C12_end] 768x1344 steps=4 seed=7105 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1005.282748926,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.59s/it]\r\n"}
+,{"stream_name":"stdout","time":1006.19176702,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1006.292896023,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1009.631451188,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.40s/it]\r\n"}
+,{"stream_name":"stdout","time":1009.631493726,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.76s/it]\r\n"}
+,{"stream_name":"stdout","time":1009.631501129,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1010.493974503,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.77it/s]\r\n"}
+,{"stream_name":"stdout","time":1014.756841546,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":1018.941324629,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1018.941361815,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.66s/it]\r\n"}
+,{"stream_name":"stdout","time":1018.941367735,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.18s/it]\r\n"}
+,{"stream_name":"stdout","time":1021.263460528,"data":"[gpu1] 07:06:45 [e1_C13_end] done in 26.2 s -\u003e /kaggle/working/dumpling_out/images/e1_C13_end.png\r\n"}
+,{"stream_name":"stdout","time":1021.313496276,"data":"[gpu1] 07:06:45 [e1_C15_end] 768x1344 steps=4 seed=7126 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1021.919067141,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1025.048469464,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1028.187287777,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.58s/it]\r\n"}
+,{"stream_name":"stdout","time":1028.59316613,"data":"[gpu0] 07:06:52 [e1_C12_end] done in 23.8 s -\u003e /kaggle/working/dumpling_out/images/e1_C12_end.png\r\n"}
+,{"stream_name":"stdout","time":1028.695268466,"data":"[gpu0] 07:06:52 [e1_C14_end] 768x1344 steps=4 seed=7119 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1029.911475916,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1030.012824123,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1031.331030387,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.22s/it]\r\n"}
+,{"stream_name":"stdout","time":1031.331063349,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1031.331070708,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1034.270345204,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.39it/s]\r\n"}
+,{"stream_name":"stdout","time":1038.529665128,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.55s/it]\r\n"}
+,{"stream_name":"stdout","time":1041.513704116,"data":"[gpu1] 07:07:05 [e1_C15_end] done in 20.2 s -\u003e /kaggle/working/dumpling_out/images/e1_C15_end.png\r\n"}
+,{"stream_name":"stdout","time":1041.564589003,"data":"[gpu1] 07:07:05 [e1_C17_end] 768x1344 steps=4 seed=7140 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1042.823857959,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.33s/it]\r\n"}
+,{"stream_name":"stdout","time":1042.8238914,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.70s/it]\r\n"}
+,{"stream_name":"stdout","time":1042.823897184,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.22s/it]\r\n"}
+,{"stream_name":"stdout","time":1042.975150093,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1043.076749738,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1047.442300264,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.64it/s]\r\n"}
+,{"stream_name":"stdout","time":1051.79791331,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.60s/it]\r\n"}
+,{"stream_name":"stdout","time":1053.566962071,"data":"[gpu0] 07:07:17 [e1_C14_end] done in 25.0 s -\u003e /kaggle/working/dumpling_out/images/e1_C14_end.png\r\n"}
+,{"stream_name":"stdout","time":1053.617550023,"data":"[gpu0] 07:07:17 [e1_C16_end] 768x1344 steps=4 seed=7133 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1054.175426004,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1056.155506146,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1056.155553125,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1056.155561025,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1057.32401019,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1060.360435561,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.56s/it]\r\n"}
+,{"stream_name":"stdout","time":1063.448767423,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.19s/it]\r\n"}
+,{"stream_name":"stdout","time":1063.448810463,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":1063.448836406,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1066.844142847,"data":"[gpu1] 07:07:31 [e1_C17_end] done in 25.3 s -\u003e /kaggle/working/dumpling_out/images/e1_C17_end.png\r\n"}
+,{"stream_name":"stdout","time":1066.894834948,"data":"[gpu1] 07:07:31 [e1_C20_end] 768x1344 steps=4 seed=7154 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1067.451913996,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1070.645632131,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1073.782092747,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.60s/it]\r\n"}
+,{"stream_name":"stdout","time":1074.239243305,"data":"[gpu0] 07:07:38 [e1_C16_end] done in 20.7 s -\u003e /kaggle/working/dumpling_out/images/e1_C16_end.png\r\n"}
+,{"stream_name":"stdout","time":1074.340886209,"data":"[gpu0] 07:07:38 [e1_C19_end] 768x1344 steps=4 seed=7147 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1075.65923317,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1075.760523602,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1076.8769804,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.24s/it]\r\n"}
+,{"stream_name":"stdout","time":1076.877018677,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.56s/it]\r\n"}
+,{"stream_name":"stdout","time":1076.877024746,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1079.975279365,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.97it/s]\r\n"}
+,{"stream_name":"stdout","time":1084.126128044,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.50s/it]\r\n"}
+,{"stream_name":"stdout","time":1086.253659554,"data":"[gpu1] 07:07:50 [e1_C20_end] done in 19.4 s -\u003e /kaggle/working/dumpling_out/images/e1_C20_end.png\r\n"}
+,{"stream_name":"stdout","time":1086.355203976,"data":"[gpu1] 07:07:50 [e2_C02_end] 768x1344 steps=4 seed=7168 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1087.620690401,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1087.722175246,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1088.279992139,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.27s/it]\r\n"}
+,{"stream_name":"stdout","time":1088.280024623,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.63s/it]\r\n"}
+,{"stream_name":"stdout","time":1088.280031464,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.16s/it]\r\n"}
+,{"stream_name":"stdout","time":1092.085667397,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.68it/s]\r\n"}
+,{"stream_name":"stdout","time":1096.39137473,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.59s/it]\r\n"}
+,{"stream_name":"stdout","time":1098.311511683,"data":"[gpu0] 07:08:02 [e1_C19_end] done in 24.1 s -\u003e /kaggle/working/dumpling_out/images/e1_C19_end.png\r\n"}
+,{"stream_name":"stdout","time":1098.362475464,"data":"[gpu0] 07:08:02 [e2_C01_end] 768x1344 steps=4 seed=7161 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1099.628209396,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1099.729518661,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1100.743968301,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.39s/it]\r\n"}
+,{"stream_name":"stdout","time":1100.744017178,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.76s/it]\r\n"}
+,{"stream_name":"stdout","time":1100.744023031,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1103.872963598,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.55it/s]\r\n"}
+,{"stream_name":"stdout","time":1108.025110606,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.48s/it]\r\n"}
+,{"stream_name":"stdout","time":1111.832642449,"data":"[gpu1] 07:08:16 [e2_C02_end] done in 25.5 s -\u003e /kaggle/working/dumpling_out/images/e2_C02_end.png\r\n"}
+,{"stream_name":"stdout","time":1111.876796074,"data":"[gpu1] 07:08:16 [e2_C04_end] 768x1344 steps=4 seed=7182 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1112.230135022,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.25s/it]\r\n"}
+,{"stream_name":"stdout","time":1112.230202118,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.62s/it]\r\n"}
+,{"stream_name":"stdout","time":1112.230209445,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.15s/it]\r\n"}
+,{"stream_name":"stdout","time":1113.239862,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1113.343074133,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1117.651414903,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.71it/s]\r\n"}
+,{"stream_name":"stdout","time":1122.005840497,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.60s/it]\r\n"}
+,{"stream_name":"stdout","time":1122.914781546,"data":"[gpu0] 07:08:27 [e2_C01_end] done in 24.6 s -\u003e /kaggle/working/dumpling_out/images/e2_C01_end.png\r\n"}
+,{"stream_name":"stdout","time":1123.016248261,"data":"[gpu0] 07:08:27 [e2_C03_end] 768x1344 steps=4 seed=7175 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1124.277951593,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1126.401541175,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.40s/it]\r\n"}
+,{"stream_name":"stdout","time":1126.401620974,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.79s/it]\r\n"}
+,{"stream_name":"stdout","time":1126.401630563,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.30s/it]\r\n"}
+,{"stream_name":"stdout","time":1128.58201145,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1132.838499619,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.15s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.044183239,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.01s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.044215754,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.46s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.044221521,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.18s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.854480163,"data":"[gpu1] 07:08:42 [e2_C04_end] done in 26.1 s -\u003e /kaggle/working/dumpling_out/images/e2_C04_end.png\r\n"}
+,{"stream_name":"stdout","time":1137.905773364,"data":"[gpu1] 07:08:42 [e2_C06_end] 768x1344 steps=4 seed=7196 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1138.511681733,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1141.64536029,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1144.84779291,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.58s/it]\r\n"}
+,{"stream_name":"stdout","time":1146.655640059,"data":"[gpu0] 07:08:50 [e2_C03_end] done in 23.8 s -\u003e /kaggle/working/dumpling_out/images/e2_C03_end.png\r\n"}
+,{"stream_name":"stdout","time":1146.756854648,"data":"[gpu0] 07:08:51 [e2_C05_end] 768x1344 steps=4 seed=7189 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1147.915919689,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.23s/it]\r\n"}
+,{"stream_name":"stdout","time":1147.915982913,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1147.915989417,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1148.016724291,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1148.11782571,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1152.36968288,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.70it/s]\r\n"}
+,{"stream_name":"stdout","time":1156.574291127,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1158.291591166,"data":"[gpu1] 07:09:02 [e2_C06_end] done in 20.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C06_end.png\r\n"}
+,{"stream_name":"stdout","time":1158.393409581,"data":"[gpu1] 07:09:02 [e2_C08_end] 768x1344 steps=4 seed=7210 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1159.708808113,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1159.810178512,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1160.776784829,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.29s/it]\r\n"}
+,{"stream_name":"stdout","time":1160.776830338,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.66s/it]\r\n"}
+,{"stream_name":"stdout","time":1160.776837657,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.19s/it]\r\n"}
+,{"stream_name":"stdout","time":1164.173156622,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.17it/s]\r\n"}
+,{"stream_name":"stdout","time":1168.531286121,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.60s/it]\r\n"}
+,{"stream_name":"stdout","time":1170.355459529,"data":"[gpu0] 07:09:14 [e2_C05_end] done in 23.7 s -\u003e /kaggle/working/dumpling_out/images/e2_C05_end.png\r\n"}
+,{"stream_name":"stdout","time":1170.456757273,"data":"[gpu0] 07:09:14 [e2_C07_end] 768x1344 steps=4 seed=7203 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1171.671283851,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1171.773209816,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1172.886210787,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1172.88627241,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.79s/it]\r\n"}
+,{"stream_name":"stdout","time":1172.88628077,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.30s/it]\r\n"}
+,{"stream_name":"stdout","time":1176.083260605,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.91it/s]\r\n"}
+,{"stream_name":"stdout","time":1180.262363325,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":1183.000829785,"data":"[gpu1] 07:09:27 [e2_C08_end] done in 24.7 s -\u003e /kaggle/working/dumpling_out/images/e2_C08_end.png\r\n"}
+,{"stream_name":"stdout","time":1183.10290734,"data":"[gpu1] 07:09:27 [e2_C10_end] 768x1344 steps=4 seed=7224 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1184.372503841,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1184.475129481,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1184.528139859,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1184.52817541,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.68s/it]\r\n"}
+,{"stream_name":"stdout","time":1184.528181547,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.21s/it]\r\n"}
+,{"stream_name":"stdout","time":1188.833289932,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  8.98it/s]\r\n"}
+,{"stream_name":"stdout","time":1193.240690274,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1194.81300836,"data":"[gpu0] 07:09:39 [e2_C07_end] done in 24.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C07_end.png\r\n"}
+,{"stream_name":"stdout","time":1194.865214601,"data":"[gpu0] 07:09:39 [e2_C09_end] 768x1344 steps=4 seed=7217 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1196.131495274,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1196.232792598,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1197.604718266,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1197.604756776,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1197.604763829,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1200.402699116,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.89it/s]\r\n"}
+,{"stream_name":"stdout","time":1204.577516198,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":1208.78961453,"data":"[gpu1] 07:09:53 [e2_C10_end] done in 25.8 s -\u003e /kaggle/working/dumpling_out/images/e2_C10_end.png\r\n"}
+,{"stream_name":"stdout","time":1208.78964976,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.26s/it]\r\n"}
+,{"stream_name":"stdout","time":1208.789655683,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.63s/it]\r\n"}
+,{"stream_name":"stdout","time":1208.78965986,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.16s/it]\r\n"}
+,{"stream_name":"stdout","time":1208.799531107,"data":"[gpu1] 07:09:53 [e2_C12_end] 768x1344 steps=4 seed=7238 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1209.40984909,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1212.565843101,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1215.664955832,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.58s/it]\r\n"}
+,{"stream_name":"stdout","time":1218.754737903,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.21s/it]\r\n"}
+,{"stream_name":"stdout","time":1218.754763047,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.53s/it]\r\n"}
+,{"stream_name":"stdout","time":1218.7547687,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.33s/it]\r\n"}
+,{"stream_name":"stdout","time":1219.562856404,"data":"[gpu0] 07:10:03 [e2_C09_end] done in 24.8 s -\u003e /kaggle/working/dumpling_out/images/e2_C09_end.png\r\n"}
+,{"stream_name":"stdout","time":1219.663893739,"data":"[gpu0] 07:10:03 [e2_C11_end] 768x1344 steps=4 seed=7231 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1220.97620301,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1221.079631739,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1225.234398974,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.80it/s]\r\n"}
+,{"stream_name":"stdout","time":1227.613617437,"data":"[gpu1] 07:10:11 [e2_C12_end] done in 18.9 s -\u003e /kaggle/working/dumpling_out/images/e2_C12_end.png\r\n"}
+,{"stream_name":"stdout","time":1227.715964978,"data":"[gpu1] 07:10:11 [e2_C14_end] 768x1344 steps=4 seed=7252 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1229.030606666,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1229.132085315,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1229.436289503,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.49s/it]\r\n"}
+,{"stream_name":"stdout","time":1233.491448652,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.36it/s]\r\n"}
+,{"stream_name":"stdout","time":1233.643525039,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.27s/it]\r\n"}
+,{"stream_name":"stdout","time":1233.643592792,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.64s/it]\r\n"}
+,{"stream_name":"stdout","time":1233.643600822,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.17s/it]\r\n"}
+,{"stream_name":"stdout","time":1237.85278018,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1242.326442404,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1242.326481637,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1242.326488157,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1243.836056203,"data":"[gpu0] 07:10:28 [e2_C11_end] done in 24.3 s -\u003e /kaggle/working/dumpling_out/images/e2_C11_end.png\r\n"}
+,{"stream_name":"stdout","time":1243.886369635,"data":"[gpu0] 07:10:28 [e2_C13_end] 768x1344 steps=4 seed=7245 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1244.390810693,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1247.520005469,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1250.598949735,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.56s/it]\r\n"}
+,{"stream_name":"stdout","time":1252.871042414,"data":"[gpu1] 07:10:37 [e2_C14_end] done in 25.2 s -\u003e /kaggle/working/dumpling_out/images/e2_C14_end.png\r\n"}
+,{"stream_name":"stdout","time":1252.921805042,"data":"[gpu1] 07:10:37 [e2_C16_end] 768x1344 steps=4 seed=7266 refs=[(384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1253.477238823,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1253.680526775,"data":"[gpu0]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.19s/it]\r\n"}
+,{"stream_name":"stdout","time":1253.680572334,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":1253.680579566,"data":"[gpu0] 100%|██████████| 4/4 [00:09\u003c00:00,  2.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1256.671163629,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1259.804761005,"data":"[gpu1]  50%|█████     | 2/4 [00:03\u003c00:03,  1.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1262.94540464,"data":"[gpu1]  75%|███████▌  | 3/4 [00:06\u003c00:02,  2.24s/it]\r\n"}
+,{"stream_name":"stdout","time":1262.945451138,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1262.945472333,"data":"[gpu1] 100%|██████████| 4/4 [00:09\u003c00:00,  2.37s/it]\r\n"}
+,{"stream_name":"stdout","time":1264.616236424,"data":"[gpu0] 07:10:48 [e2_C13_end] done in 20.8 s -\u003e /kaggle/working/dumpling_out/images/e2_C13_end.png\r\n"}
+,{"stream_name":"stdout","time":1264.717571183,"data":"[gpu0] 07:10:48 [e2_C15_end] 768x1344 steps=4 seed=7259 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1266.033673358,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1270.272133395,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1273.794000896,"data":"[gpu1] 07:10:58 [e2_C16_end] done in 20.9 s -\u003e /kaggle/working/dumpling_out/images/e2_C16_end.png\r\n"}
+,{"stream_name":"stdout","time":1273.863476417,"data":"[gpu1] 07:10:58 [e2_C18_end] 768x1344 steps=4 seed=7280 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1274.470720283,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.13s/it]\r\n"}
+,{"stream_name":"stdout","time":1275.180002734,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1275.281334077,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1278.627894138,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:02,  2.98s/it]\r\n"}
+,{"stream_name":"stdout","time":1278.627936867,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.42s/it]\r\n"}
+,{"stream_name":"stdout","time":1278.627943291,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.15s/it]\r\n"}
+,{"stream_name":"stdout","time":1279.591504389,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.64it/s]\r\n"}
+,{"stream_name":"stdout","time":1283.951246014,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.59s/it]\r\n"}
+,{"stream_name":"stdout","time":1288.310445341,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.39s/it]\r\n"}
+,{"stream_name":"stdout","time":1288.310480028,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.77s/it]\r\n"}
+,{"stream_name":"stdout","time":1288.310486086,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1289.627668406,"data":"[gpu0] 07:11:13 [e2_C15_end] done in 25.0 s -\u003e /kaggle/working/dumpling_out/images/e2_C15_end.png\r\n"}
+,{"stream_name":"stdout","time":1289.729277437,"data":"[gpu0] 07:11:13 [e2_C17_end] 768x1344 steps=4 seed=7273 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1291.044040199,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1291.145470267,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1295.353017358,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.54it/s]\r\n"}
+,{"stream_name":"stdout","time":1299.356341345,"data":"[gpu1] 07:11:23 [e2_C18_end] done in 25.6 s -\u003e /kaggle/working/dumpling_out/images/e2_C18_end.png\r\n"}
+,{"stream_name":"stdout","time":1299.458560596,"data":"[gpu1] 07:11:23 [e2_C20_end] 768x1344 steps=4 seed=7294 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1299.508869619,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1300.825378563,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1300.927289827,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1303.710038834,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.27s/it]\r\n"}
+,{"stream_name":"stdout","time":1303.710102286,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.63s/it]\r\n"}
+,{"stream_name":"stdout","time":1303.710108619,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.17s/it]\r\n"}
+,{"stream_name":"stdout","time":1305.348032026,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.38it/s]\r\n"}
+,{"stream_name":"stdout","time":1309.670876443,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.60s/it]\r\n"}
+,{"stream_name":"stdout","time":1313.922315065,"data":"[gpu0] 07:11:38 [e2_C17_end] done in 24.3 s -\u003e /kaggle/working/dumpling_out/images/e2_C17_end.png\r\n"}
+,{"stream_name":"stdout","time":1314.024374269,"data":"[gpu0] 07:11:38 [e2_C19_end] 768x1344 steps=4 seed=7287 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1314.075745085,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1314.075781387,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1314.075787708,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1315.240528261,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1315.342104495,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1319.547527577,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.98it/s]\r\n"}
+,{"stream_name":"stdout","time":1323.695042845,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:05,  2.51s/it]\r\n"}
+,{"stream_name":"stdout","time":1325.264661723,"data":"[gpu1] 07:11:49 [e2_C20_end] done in 25.9 s -\u003e /kaggle/working/dumpling_out/images/e2_C20_end.png\r\n"}
+,{"stream_name":"stdout","time":1325.366377235,"data":"[gpu1] 07:11:49 [e2_C22_end] 768x1344 steps=4 seed=7308 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1326.683274761,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1326.835544703,"data":"[gpu1]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1327.90044176,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.27s/it]\r\n"}
+,{"stream_name":"stdout","time":1327.900501619,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.64s/it]\r\n"}
+,{"stream_name":"stdout","time":1327.900509526,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.17s/it]\r\n"}
+,{"stream_name":"stdout","time":1331.145354743,"data":"[gpu1]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.24it/s]\r\n"}
+,{"stream_name":"stdout","time":1335.564329858,"data":"[gpu1]  50%|█████     | 2/4 [00:04\u003c00:05,  2.59s/it]\r\n"}
+,{"stream_name":"stdout","time":1338.322775288,"data":"[gpu0] 07:12:02 [e2_C19_end] done in 24.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C19_end.png\r\n"}
+,{"stream_name":"stdout","time":1338.425486391,"data":"[gpu0] 07:12:02 [e2_C21_end] 768x1344 steps=4 seed=7301 refs=[(384, 704), (544, 704)]\r\n"}
+,{"stream_name":"stdout","time":1339.638692855,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1339.740532877,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1339.841959128,"data":"[gpu1]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.39s/it]\r\n"}
+,{"stream_name":"stdout","time":1339.8419832,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.77s/it]\r\n"}
+,{"stream_name":"stdout","time":1339.841988217,"data":"[gpu1] 100%|██████████| 4/4 [00:13\u003c00:00,  3.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1343.948959155,"data":"[gpu0]  25%|██▌       | 1/4 [00:00\u003c00:00,  9.91it/s]\r\n"}
+,{"stream_name":"stdout","time":1348.10454977,"data":"[gpu0]  50%|█████     | 2/4 [00:04\u003c00:04,  2.50s/it]\r\n"}
+,{"stream_name":"stdout","time":1350.33156183,"data":"[gpu1] 07:12:14 [e2_C22_end] done in 25.1 s -\u003e /kaggle/working/dumpling_out/images/e2_C22_end.png\r\n"}
+,{"stream_name":"stdout","time":1352.257213315,"data":"[gpu0]  75%|███████▌  | 3/4 [00:08\u003c00:03,  3.26s/it]\r\n"}
+,{"stream_name":"stdout","time":1352.257251282,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.62s/it]\r\n"}
+,{"stream_name":"stdout","time":1352.257257635,"data":"[gpu0] 100%|██████████| 4/4 [00:12\u003c00:00,  3.15s/it]\r\n"}
+,{"stream_name":"stdout","time":1362.778064518,"data":"[gpu0] 07:12:27 [e2_C21_end] done in 24.5 s -\u003e /kaggle/working/dumpling_out/images/e2_C21_end.png\r\n"}
+,{"stream_name":"stdout","time":1362.879684537,"data":"[gpu0] 07:12:27 [e2_C23_end] 768x1344 steps=4 seed=7315 refs=[(384, 704), (384, 704)]\r\n"}
+,{"stream_name":"stdout","time":1363.940950549,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1367.91695905,"data":"[gpu0]   0%|          | 0/4 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1371.742345125,"data":"[gpu0]  50%|█████     | 2/4 [00:03\u003c00:03,  1.96s/it]\r\n"}
+,{"stream_name":"stdout","time":1375.745569083,"data":"[gpu0]  75%|███████▌  | 3/4 [00:07\u003c00:02,  2.77s/it]\r\n"}
+,{"stream_name":"stdout","time":1375.745605297,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  3.22s/it]\r\n"}
+,{"stream_name":"stdout","time":1375.745611864,"data":"[gpu0] 100%|██████████| 4/4 [00:11\u003c00:00,  2.95s/it]\r\n"}
+,{"stream_name":"stdout","time":1386.177961496,"data":"[gpu0] 07:12:50 [e2_C23_end] done in 23.4 s -\u003e /kaggle/working/dumpling_out/images/e2_C23_end.png\r\n"}
+,{"stream_name":"stdout","time":1392.659555648,"data":"07:12:56 finished: 90/90 images ok. ZIP: /kaggle/working/dumpling_out/dumpling_images.zip (128.2 MB)\r\n"}
+,{"stream_name":"stdout","time":1392.659587136,"data":"\rDownload complete: █████████████████████████████████████████| 13.9GB,  558MB/s  \r\n"}
+,{"stream_name":"stdout","time":1392.659594319,"data":"\rReconstruction complete: 100%|█████████████████████| 16.0GB / 16.0GB,  279MB/s  \r\n"}
+,{"stream_name":"stdout","time":1392.970197134,"data":"model commit: e7b7dc27f91deacad38e78976d1f2b499d76a294\n"}
+,{"stream_name":"stdout","time":1392.970225265,"data":"e1_C01                           ok       55.4\n"}
+,{"stream_name":"stdout","time":1392.970230253,"data":"e1_C01_end                       ok       35.1\n"}
+,{"stream_name":"stdout","time":1392.970234781,"data":"e1_C21                           ok       62.5\n"}
+,{"stream_name":"stdout","time":1392.970239244,"data":"e1_C21_end                       ok       36.3\n"}
+,{"stream_name":"stdout","time":1392.970243651,"data":"e1_C22                           ok       23.2\n"}
+,{"stream_name":"stdout","time":1392.970247881,"data":"e1_C22_end                       ok       24.1\n"}
+,{"stream_name":"stdout","time":1392.970252189,"data":"e1_C23                           ok       22.9\n"}
+,{"stream_name":"stdout","time":1392.970256452,"data":"e1_C23_end                       ok       23.9\n"}
+,{"stream_name":"stdout","time":1392.970260753,"data":"e1_C02                           ok       20.6\n"}
+,{"stream_name":"stdout","time":1392.970265038,"data":"e1_C02_end                       ok       24.0\n"}
+,{"stream_name":"stdout","time":1392.970279504,"data":"e1_C03                           ok       21.2\n"}
+,{"stream_name":"stdout","time":1392.970282994,"data":"e1_C03_end                       ok       25.0\n"}
+,{"stream_name":"stdout","time":1392.970286405,"data":"e1_C04                           ok       22.3\n"}
+,{"stream_name":"stdout","time":1392.970289799,"data":"e1_C04_end                       ok       23.1\n"}
+,{"stream_name":"stdout","time":1392.97029315,"data":"e1_C05                           ok       20.4\n"}
+,{"stream_name":"stdout","time":1392.97029654,"data":"e1_C05_end                       ok       24.5\n"}
+,{"stream_name":"stdout","time":1392.970299933,"data":"e1_C06                           ok       19.8\n"}
+,{"stream_name":"stdout","time":1392.970303341,"data":"e1_C06_end                       ok       24.5\n"}
+,{"stream_name":"stdout","time":1392.970323227,"data":"e1_C07                           ok       16.8\n"}
+,{"stream_name":"stdout","time":1392.970328461,"data":"e1_C07_end                       ok       20.4\n"}
+,{"stream_name":"stdout","time":1392.970332066,"data":"e1_C08                           ok       19.6\n"}
+,{"stream_name":"stdout","time":1392.97033598,"data":"e1_C08_end                       ok       24.0\n"}
+,{"stream_name":"stdout","time":1392.970339565,"data":"e1_C09                           ok       15.0\n"}
+,{"stream_name":"stdout","time":1392.970342963,"data":"e1_C09_end                       ok       18.8\n"}
+,{"stream_name":"stdout","time":1392.970346278,"data":"e1_C10                           ok       20.5\n"}
+,{"stream_name":"stdout","time":1392.970353066,"data":"e1_C10_end                       ok       25.1\n"}
+,{"stream_name":"stdout","time":1392.970356412,"data":"e1_C11                           ok       27.2\n"}
+,{"stream_name":"stdout","time":1392.970359882,"data":"e1_C11_end                       ok       26.0\n"}
+,{"stream_name":"stdout","time":1392.970363242,"data":"e1_C12                           ok       19.8\n"}
+,{"stream_name":"stdout","time":1392.970366625,"data":"e1_C12_end                       ok       23.8\n"}
+,{"stream_name":"stdout","time":1392.970369941,"data":"e1_C13                           ok       21.9\n"}
+,{"stream_name":"stdout","time":1392.970373303,"data":"e1_C13_end                       ok       26.2\n"}
+,{"stream_name":"stdout","time":1392.970376626,"data":"e1_C14                           ok       20.4\n"}
+,{"stream_name":"stdout","time":1392.970380045,"data":"e1_C14_end                       ok       25.0\n"}
+,{"stream_name":"stdout","time":1392.97038336,"data":"e1_C15                           ok       16.0\n"}
+,{"stream_name":"stdout","time":1392.970386743,"data":"e1_C15_end                       ok       20.2\n"}
+,{"stream_name":"stdout","time":1392.970390074,"data":"e1_C16                           ok       16.8\n"}
+,{"stream_name":"stdout","time":1392.970393504,"data":"e1_C16_end                       ok       20.7\n"}
+,{"stream_name":"stdout","time":1392.970396826,"data":"e1_C17                           ok       20.7\n"}
+,{"stream_name":"stdout","time":1392.970400174,"data":"e1_C17_end                       ok       25.3\n"}
+,{"stream_name":"stdout","time":1392.970403483,"data":"e1_C19                           ok       20.3\n"}
+,{"stream_name":"stdout","time":1392.970406876,"data":"e1_C19_end                       ok       24.1\n"}
+,{"stream_name":"stdout","time":1392.970411408,"data":"e1_C20                           ok       16.7\n"}
+,{"stream_name":"stdout","time":1392.970414923,"data":"e1_C20_end                       ok       19.4\n"}
+,{"stream_name":"stdout","time":1392.970418281,"data":"e2_C01                           ok       20.0\n"}
+,{"stream_name":"stdout","time":1392.970425436,"data":"e2_C01_end                       ok       24.6\n"}
+,{"stream_name":"stdout","time":1392.970428836,"data":"e2_C02                           ok       26.3\n"}
+,{"stream_name":"stdout","time":1392.970432214,"data":"e2_C02_end                       ok       25.5\n"}
+,{"stream_name":"stdout","time":1392.970435548,"data":"e2_C03                           ok       19.6\n"}
+,{"stream_name":"stdout","time":1392.970438865,"data":"e2_C03_end                       ok       23.8\n"}
+,{"stream_name":"stdout","time":1392.970442197,"data":"e2_C04                           ok       21.5\n"}
+,{"stream_name":"stdout","time":1392.970445565,"data":"e2_C04_end                       ok       26.1\n"}
+,{"stream_name":"stdout","time":1392.970448911,"data":"e2_C05                           ok       19.7\n"}
+,{"stream_name":"stdout","time":1392.970452241,"data":"e2_C05_end                       ok       23.7\n"}
+,{"stream_name":"stdout","time":1392.970455546,"data":"e2_C06                           ok       16.4\n"}
+,{"stream_name":"stdout","time":1392.970458903,"data":"e2_C06_end                       ok       20.4\n"}
+,{"stream_name":"stdout","time":1392.970462221,"data":"e2_C07                           ok       20.1\n"}
+,{"stream_name":"stdout","time":1392.970465566,"data":"e2_C07_end                       ok       24.4\n"}
+,{"stream_name":"stdout","time":1392.97046889,"data":"e2_C08                           ok       20.4\n"}
+,{"stream_name":"stdout","time":1392.970472226,"data":"e2_C08_end                       ok       24.7\n"}
+,{"stream_name":"stdout","time":1392.970475594,"data":"e2_C09                           ok       20.4\n"}
+,{"stream_name":"stdout","time":1392.970478921,"data":"e2_C09_end                       ok       24.8\n"}
+,{"stream_name":"stdout","time":1392.970482237,"data":"e2_C10                           ok       21.9\n"}
+,{"stream_name":"stdout","time":1392.970485582,"data":"e2_C10_end                       ok       25.8\n"}
+,{"stream_name":"stdout","time":1392.970488937,"data":"e2_C11                           ok       20.2\n"}
+,{"stream_name":"stdout","time":1392.970492356,"data":"e2_C11_end                       ok       24.3\n"}
+,{"stream_name":"stdout","time":1392.970495746,"data":"e2_C12                           ok       15.3\n"}
+,{"stream_name":"stdout","time":1392.970499113,"data":"e2_C12_end                       ok       18.9\n"}
+,{"stream_name":"stdout","time":1392.970502456,"data":"e2_C13                           ok       16.5\n"}
+,{"stream_name":"stdout","time":1392.970505773,"data":"e2_C13_end                       ok       20.8\n"}
+,{"stream_name":"stdout","time":1392.970509138,"data":"e2_C14                           ok       20.8\n"}
+,{"stream_name":"stdout","time":1392.970512511,"data":"e2_C14_end                       ok       25.2\n"}
+,{"stream_name":"stdout","time":1392.970515836,"data":"e2_C15                           ok       21.1\n"}
+,{"stream_name":"stdout","time":1392.970519166,"data":"e2_C15_end                       ok       25.0\n"}
+,{"stream_name":"stdout","time":1392.970522514,"data":"e2_C16                           ok       16.9\n"}
+,{"stream_name":"stdout","time":1392.970525881,"data":"e2_C16_end                       ok       20.9\n"}
+,{"stream_name":"stdout","time":1392.970529204,"data":"e2_C17                           ok       19.8\n"}
+,{"stream_name":"stdout","time":1392.970532546,"data":"e2_C17_end                       ok       24.3\n"}
+,{"stream_name":"stdout","time":1392.970535875,"data":"e2_C18                           ok       21.2\n"}
+,{"stream_name":"stdout","time":1392.970539198,"data":"e2_C18_end                       ok       25.6\n"}
+,{"stream_name":"stdout","time":1392.970545401,"data":"e2_C19                           ok       20.3\n"}
+,{"stream_name":"stdout","time":1392.970548796,"data":"e2_C19_end                       ok       24.4\n"}
+,{"stream_name":"stdout","time":1392.970552155,"data":"e2_C20                           ok       21.7\n"}
+,{"stream_name":"stdout","time":1392.970555521,"data":"e2_C20_end                       ok       25.9\n"}
+,{"stream_name":"stdout","time":1392.970558841,"data":"e2_C21                           ok       26.1\n"}
+,{"stream_name":"stdout","time":1392.970562436,"data":"e2_C21_end                       ok       24.5\n"}
+,{"stream_name":"stdout","time":1392.970565828,"data":"e2_C22                           ok       20.6\n"}
+,{"stream_name":"stdout","time":1392.970569163,"data":"e2_C22_end                       ok       25.1\n"}
+,{"stream_name":"stdout","time":1392.97057268,"data":"e2_C23                           ok       19.1\n"}
+,{"stream_name":"stdout","time":1392.970576135,"data":"e2_C23_end                       ok       23.4\n"}
+,{"stream_name":"stdout","time":1393.035293655,"data":"\n"}
+,{"stream_name":"stdout","time":1393.035332853,"data":"ZIP: /kaggle/working/dumpling_out/dumpling_images.zip 128.2 MB\n"}
+,{"stream_name":"stdout","time":1393.131629693,"data":"Kaggle: open the Output tab / file panel on the right and download dumpling_out/images (or dumpling_images.zip)\n"}
+,{"stream_name":"stderr","time":1398.227281354,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1398.227308256,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1398.472032277,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1398.47205781,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1399.329164952,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1399.549576685,"data":"[NbConvertApp] Writing 2035281 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1402.100018234,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1403.065511281,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":1403.06553487,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":1403.066271254,"data":"[NbConvertApp] Writing 586855 bytes to __results__.html\n"}
+]

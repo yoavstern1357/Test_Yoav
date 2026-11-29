@@ -1,1 +1,1 @@
-thedumplingboy/dumpling-images-ep0102-stills-001 has status "kernelworkerstatus.running"
+thedumplingboy/dumpling-images-ep0102-stills-001 has status "kernelworkerstatus.complete"

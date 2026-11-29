@@ -1,0 +1,18 @@
+{
+ "id": "e1_C17",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 7140,
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 20.7,
+ "prompt": "Reference images: image 1 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). Exactly ONE person in the picture: the Uncle. No other person, no duplicate, no reflection of a person. the Uncle: a very large, fat, heavy round man with a big round belly and chubby rosy cheeks, warm, dignified and funny, a completely bald shiny round head with one small bright highlight (bare skin, NO hair on the head, NO hat, NO cap, NO headband), thick expressive black eyebrows, small kind dark eyes, a thin long black mustache with the tips curled upward past his cheeks (always a thin curled mustache, never a thick one), a rich EARTH-BROWN (#7A5230, chestnut brown, NOT khaki) linen work jacket with a mandarin collar and exactly three cloth knot buttons, sleeves pushed to the elbows, a wide orange cloth sash tied in front with two long tails, wide charcoal trousers, brown straw sandals, a white cotton towel over his LEFT shoulder (the viewer's right when he faces us). Scene: Close-up of the Uncle, bald with a thin curled mustache, eyes closed in bliss, a white spoon held just below his chin, steam curling up past his cheek, a soft smile with lips closed, warm light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos. Soft picture-book 2D animation still in the same painted style, line quality and warm golden light as the style reference: round friendly shapes, soft brown outlines, bright pastel colors, clean simple shapes, warm light. Natural, restrained facial expressions unless the scene asks for a big one. No text, no letters, no captions, no logos. Vertical 9:16 composition, tall framing with the subjects stacked top to bottom. Avoid: duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono.",
+ "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+ "refs": [
+  "refs/uncle_bust.png"
+ ]
+}

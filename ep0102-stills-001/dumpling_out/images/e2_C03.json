@@ -1,0 +1,18 @@
+{
+ "id": "e2_C03",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 7175,
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 19.6,
+ "prompt": "Reference images: image 1 is the Boy exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). Exactly ONE person in the picture: the Boy. No other person, no duplicate, no reflection of a person. the Boy: a small 7-year-old boy, about 4.5 heads tall, child proportions (he reaches an adult's belt), round soft child face with full cheeks, big dark-brown oval eyes, short black hair, a pale-straw conical leaf hat (Vietnamese non la) tied with a wide orange cloth chin ribbon that is ALWAYS visible under the chin, with two ribbon tails hanging down to the chest, a faded indigo cotton tunic with a diagonal side opening and two cloth knot buttons, a soft orange cloth sash knotted at the left hip, light hemp trousers rolled to mid-shin, flat brown straw sandals on bare feet. No bag, no shoulder strap, no pocket, no shoes. Scene: Medium close-up of the Boy at a small steaming food stall in an old canal town, holding a small worn leather book tied with a string in both hands, a warm smile; bamboo steamers softly blurred behind him, warm morning light. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos. Soft picture-book 2D animation still in the same painted style, line quality and warm golden light as the style reference: round friendly shapes, soft brown outlines, bright pastel colors, clean simple shapes, warm light. Natural, restrained facial expressions unless the scene asks for a big one. No text, no letters, no captions, no logos. Vertical 9:16 composition, tall framing with the subjects stacked top to bottom. Avoid: duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono.",
+ "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, missing chin ribbon, shoes, white clothes, kimono",
+ "refs": [
+  "refs/boy_bust.png"
+ ]
+}
