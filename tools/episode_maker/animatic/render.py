@@ -156,10 +156,13 @@ def audio(ep, lay, total, out_wav, silences):
     sf.write(out_wav, mix.astype(np.float32), SR)
 
 
+PRE = "acompressor=threshold=-22dB:ratio=3:attack=5:release=120:makeup=4,alimiter=limit=0.85:level=disabled,"   # tame peaks so a linear -14 LUFS pass is possible
+
+
 def loudnorm(inp, outp):
-    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", inp, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-i", inp, "-af", PRE + "loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
     j = json.loads(r.stderr[r.stderr.rindex("{"): r.stderr.rindex("}") + 1])
-    af = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
+    af = (PRE + f"loudnorm=I=-14:TP=-1.0:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
           f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
     subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", inp, "-af", af, "-ar", "44100", outp], check=True)
     return j
