@@ -34,3 +34,4 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | music-cues-v5-001 | RESULT: complete, 12 flac (6 cues x 2 seeds); kernel about 15 min wall | about 15 | 2026-11-28 |
 | charsheets-v5-s2-001 | images (klein, stage 2: 74 images, turnarounds/12 expressions/poses/lineups, picks stage 1) | planned about 20 (cap 40) | 2026-11-29 |
 | animatic-voices-v5b-001 | tts (qwen3 retake: 20 lines x 3 variants, brisker style, after script trims) | planned about 10 (cap 15) | 2026-11-29 |
+| animatic-voices-v5b-001 | RESULT: complete, 60 wavs (20 lines x 3 variants); script 9.5 min, kernel about 13 min wall | about 13 | 2026-11-29 |
