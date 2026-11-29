@@ -1,0 +1,187 @@
+{
+ "defaults": {
+  "backend": "qwen3",
+  "seed": 21,
+  "variants": 3
+ },
+ "voices": {
+  "boy": {
+   "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure.",
+   "exaggeration_scale": 1.0
+  },
+  "uncle": {
+   "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender.",
+   "exaggeration_scale": 1.0
+  },
+  "grandma": {
+   "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried.",
+   "exaggeration_scale": 1.0
+  },
+  "narrator": {
+   "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement.",
+   "exaggeration_scale": 1.0
+  }
+ },
+ "lines": [
+  {
+   "id": "ep01__C01",
+   "who": "narrator",
+   "text": "Defeated... by ONE dumpling.",
+   "clip": "C01",
+   "style": "neutral",
+   "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C04",
+   "who": "narrator",
+   "text": "The stall... of destiny!",
+   "clip": "C04",
+   "style": "neutral",
+   "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C06",
+   "who": "grandma",
+   "text": "Everyone asks. We make it solid.",
+   "clip": "C06",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C07",
+   "who": "grandma",
+   "text": "Pork skin, boiled, chilled to jelly.",
+   "clip": "C07",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C12",
+   "who": "narrator",
+   "text": "Three... two...",
+   "clip": "C12",
+   "style": "neutral",
+   "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C14",
+   "who": "uncle",
+   "text": "... There was soup inside. Hot!",
+   "clip": "C14",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C16",
+   "who": "grandma",
+   "text": "Tiny hole. Let it cool. Sip.",
+   "clip": "C16",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__K04",
+   "who": "narrator",
+   "text": "In eighteen seventy-one, a shop made its bun tiny. Jelly inside!",
+   "clip": "K04",
+   "style": "neutral",
+   "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep01__C17",
+   "who": "uncle",
+   "text": "I forgive you, little dumpling.",
+   "clip": "C17",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C01",
+   "who": "grandma",
+   "text": "Nobody sits on that stool.",
+   "clip": "C01",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C04",
+   "who": "uncle",
+   "text": "I'm not sitting. It's research.",
+   "clip": "C04",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C06",
+   "who": "grandma",
+   "text": "The waiting seat. Eighteen folds.",
+   "clip": "C06",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C07",
+   "who": "uncle",
+   "text": "Eighteen folds? I'll... perish.",
+   "clip": "C07",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C11",
+   "who": "grandma",
+   "text": "A man sat there once. Same hat.",
+   "clip": "C11",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C12",
+   "who": "boy",
+   "text": "Dad went away. His book stayed.",
+   "clip": "C12",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C14",
+   "who": "grandma",
+   "text": "He waited all afternoon.",
+   "clip": "C14",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C16",
+   "who": "grandma",
+   "text": "Tiny hole. Let it cool. Sip.",
+   "clip": "C16",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C17",
+   "who": "uncle",
+   "text": "I've been patient for nine seconds.",
+   "clip": "C17",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C19",
+   "who": "grandma",
+   "text": "Then he went south. To Gwahng-joh.",
+   "clip": "C19",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  },
+  {
+   "id": "ep02__C21",
+   "who": "boy",
+   "text": "He's already packed. Of course.",
+   "clip": "C21",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+  }
+ ]
+}

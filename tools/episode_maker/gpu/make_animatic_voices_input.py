@@ -18,6 +18,10 @@ VOICES = {who: {"qwen_voice": L.QWEN_DESIGNS[who][CAST[who]["qwen3_design"] - 1]
 BRISK = " Natural, brisk comedic timing like real quick talk, no long pauses, no sing-song."
 
 
+BRISK2 = " Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song."
+TRAILER = "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor."
+
+
 def style(who, kind, text, o):
     g, sp = o.get("gain", 0.0), o.get("speed", 1.0)
     if who == "narrator":
@@ -33,11 +37,14 @@ def style(who, kind, text, o):
 
 if __name__ == "__main__":
     name = sys.argv[1] if len(sys.argv) > 1 else "animatic-voices-v5"
+    RETAKE = [x for x in os.environ.get("RETAKE", "").split(",") if x]       # e.g. ep01__C01,ep02__C11 (retake job: brisker style, 3 variants)
     out = os.path.join(HERE, "inputs", name); os.makedirs(out, exist_ok=True)
     lines = []
     for ep, ls in LINES.items():
         for c, who, kind, text, o in ls:
-            lines.append({"id": f"{ep}__{c}", "who": who, "text": o.get("tts", text), "clip": c, "style": "neutral", "qwen": style(who, kind, text, o) + BRISK})
-    json.dump({"defaults": {"backend": "qwen3", "seed": 21, "variants": 1}, "voices": VOICES, "lines": lines},
+            if RETAKE and f"{ep}__{c}" not in RETAKE:
+                continue
+            lines.append({"id": f"{ep}__{c}", "who": who, "text": o.get("tts", text), "clip": c, "style": "neutral", "qwen": (TRAILER if RETAKE and who == "narrator" else style(who, kind, text, o)) + (BRISK2 if RETAKE else BRISK)})
+    json.dump({"defaults": {"backend": "qwen3", "seed": 21, "variants": 3 if RETAKE else 1}, "voices": VOICES, "lines": lines},
               open(os.path.join(out, "tts.json"), "w"), indent=1, ensure_ascii=False)
     print(len(lines), "lines ->", out)
