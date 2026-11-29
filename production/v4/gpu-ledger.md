@@ -35,3 +35,4 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | charsheets-v5-s2-001 | images (klein, stage 2: 74 images, turnarounds/12 expressions/poses/lineups, picks stage 1) | planned about 20 (cap 40) | 2026-11-29 |
 | animatic-voices-v5b-001 | tts (qwen3 retake: 20 lines x 3 variants, brisker style, after script trims) | planned about 10 (cap 15) | 2026-11-29 |
 | animatic-voices-v5b-001 | RESULT: complete, 60 wavs (20 lines x 3 variants); script 9.5 min, kernel about 13 min wall | about 13 | 2026-11-29 |
+| voice-redesign-v6-001 | tts (qwen3: 4 designs each Uncle/Grandma/Narrator x 7 lines, narrator "stall" respellings, boy name respellings; 98 lines) | planned about 18 (cap 25) | 2026-11-29 |

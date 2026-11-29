@@ -1,0 +1,847 @@
+{
+ "defaults": {
+  "backend": "qwen3",
+  "seed": 31,
+  "variants": 1
+ },
+ "voices": {
+  "uncle1": {
+   "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "uncle2": {
+   "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "uncle3": {
+   "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "uncle4": {
+   "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "grandma1": {
+   "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "grandma2": {
+   "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "grandma3": {
+   "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "grandma4": {
+   "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "narrator1": {
+   "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "narrator2": {
+   "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "narrator3": {
+   "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "narrator4": {
+   "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "boy": {
+   "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure.",
+   "exaggeration_scale": 1.0
+  }
+ },
+ "lines": [
+  {
+   "id": "uncle1__l1",
+   "who": "uncle1",
+   "text": "For dumpling research!",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle1__l2",
+   "who": "uncle1",
+   "text": "There was soup inside.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle1__l3",
+   "who": "uncle1",
+   "text": "I smell... destiny. And a little bit of ginger.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle1__l4",
+   "who": "uncle1",
+   "text": "Little one, a good meal is a good friend. Come, sit.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle1__r1",
+   "who": "uncle1",
+   "text": "...There was soup inside. Hot!",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle1__r2",
+   "who": "uncle1",
+   "text": "I've been patient for nine seconds.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle1__r3",
+   "who": "uncle1",
+   "text": "Eighteen folds? I'll... perish.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__l1",
+   "who": "uncle2",
+   "text": "For dumpling research!",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__l2",
+   "who": "uncle2",
+   "text": "There was soup inside.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__l3",
+   "who": "uncle2",
+   "text": "I smell... destiny. And a little bit of ginger.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__l4",
+   "who": "uncle2",
+   "text": "Little one, a good meal is a good friend. Come, sit.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__r1",
+   "who": "uncle2",
+   "text": "...There was soup inside. Hot!",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__r2",
+   "who": "uncle2",
+   "text": "I've been patient for nine seconds.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle2__r3",
+   "who": "uncle2",
+   "text": "Eighteen folds? I'll... perish.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__l1",
+   "who": "uncle3",
+   "text": "For dumpling research!",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__l2",
+   "who": "uncle3",
+   "text": "There was soup inside.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__l3",
+   "who": "uncle3",
+   "text": "I smell... destiny. And a little bit of ginger.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__l4",
+   "who": "uncle3",
+   "text": "Little one, a good meal is a good friend. Come, sit.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__r1",
+   "who": "uncle3",
+   "text": "...There was soup inside. Hot!",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__r2",
+   "who": "uncle3",
+   "text": "I've been patient for nine seconds.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle3__r3",
+   "who": "uncle3",
+   "text": "Eighteen folds? I'll... perish.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__l1",
+   "who": "uncle4",
+   "text": "For dumpling research!",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__l2",
+   "who": "uncle4",
+   "text": "There was soup inside.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__l3",
+   "who": "uncle4",
+   "text": "I smell... destiny. And a little bit of ginger.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__l4",
+   "who": "uncle4",
+   "text": "Little one, a good meal is a good friend. Come, sit.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__r1",
+   "who": "uncle4",
+   "text": "...There was soup inside. Hot!",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__r2",
+   "who": "uncle4",
+   "text": "I've been patient for nine seconds.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "uncle4__r3",
+   "who": "uncle4",
+   "text": "Eighteen folds? I'll... perish.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__l1",
+   "who": "grandma1",
+   "text": "Everybody asks. We never pour it in. First we turn it into jelly.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__l2",
+   "who": "grandma1",
+   "text": "Hah! Too hot? I did tell you, my dear.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__l3",
+   "who": "grandma1",
+   "text": "Your father sat right there. He was very patient.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__l4",
+   "who": "grandma1",
+   "text": "Eight folds, no more, no less. Watch my fingers.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__r1",
+   "who": "grandma1",
+   "text": "Everyone asks. We make it solid.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__r2",
+   "who": "grandma1",
+   "text": "A man sat there once. Same hat.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma1__r3",
+   "who": "grandma1",
+   "text": "Then perish quietly.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__l1",
+   "who": "grandma2",
+   "text": "Everybody asks. We never pour it in. First we turn it into jelly.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__l2",
+   "who": "grandma2",
+   "text": "Hah! Too hot? I did tell you, my dear.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__l3",
+   "who": "grandma2",
+   "text": "Your father sat right there. He was very patient.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__l4",
+   "who": "grandma2",
+   "text": "Eight folds, no more, no less. Watch my fingers.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__r1",
+   "who": "grandma2",
+   "text": "Everyone asks. We make it solid.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__r2",
+   "who": "grandma2",
+   "text": "A man sat there once. Same hat.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma2__r3",
+   "who": "grandma2",
+   "text": "Then perish quietly.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__l1",
+   "who": "grandma3",
+   "text": "Everybody asks. We never pour it in. First we turn it into jelly.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__l2",
+   "who": "grandma3",
+   "text": "Hah! Too hot? I did tell you, my dear.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__l3",
+   "who": "grandma3",
+   "text": "Your father sat right there. He was very patient.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__l4",
+   "who": "grandma3",
+   "text": "Eight folds, no more, no less. Watch my fingers.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__r1",
+   "who": "grandma3",
+   "text": "Everyone asks. We make it solid.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__r2",
+   "who": "grandma3",
+   "text": "A man sat there once. Same hat.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma3__r3",
+   "who": "grandma3",
+   "text": "Then perish quietly.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__l1",
+   "who": "grandma4",
+   "text": "Everybody asks. We never pour it in. First we turn it into jelly.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__l2",
+   "who": "grandma4",
+   "text": "Hah! Too hot? I did tell you, my dear.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__l3",
+   "who": "grandma4",
+   "text": "Your father sat right there. He was very patient.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__l4",
+   "who": "grandma4",
+   "text": "Eight folds, no more, no less. Watch my fingers.",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__r1",
+   "who": "grandma4",
+   "text": "Everyone asks. We make it solid.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__r2",
+   "who": "grandma4",
+   "text": "A man sat there once. Same hat.",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "grandma4__r3",
+   "who": "grandma4",
+   "text": "Then perish quietly.",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__l1",
+   "who": "narrator1",
+   "text": "Legend says, in a small shop, one very large bun.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__l2",
+   "who": "narrator1",
+   "text": "Many people believe it was the best bun in all the land.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__l3",
+   "who": "narrator1",
+   "text": "And so the hungry traveler walked on, toward the next town.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__l4",
+   "who": "narrator1",
+   "text": "Behold! The Great Bun of Nanxiang!",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__r1",
+   "who": "narrator1",
+   "text": "Defeated... by one dumpling.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__r2",
+   "who": "narrator1",
+   "text": "The stall... of destiny!",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__r3",
+   "who": "narrator1",
+   "text": "In eighteen seventy-one, a shop made its bun tiny. Jelly inside!",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__l1",
+   "who": "narrator2",
+   "text": "Legend says, in a small shop, one very large bun.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__l2",
+   "who": "narrator2",
+   "text": "Many people believe it was the best bun in all the land.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__l3",
+   "who": "narrator2",
+   "text": "And so the hungry traveler walked on, toward the next town.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__l4",
+   "who": "narrator2",
+   "text": "Behold! The Great Bun of Nanxiang!",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__r1",
+   "who": "narrator2",
+   "text": "Defeated... by one dumpling.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__r2",
+   "who": "narrator2",
+   "text": "The stall... of destiny!",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__r3",
+   "who": "narrator2",
+   "text": "In eighteen seventy-one, a shop made its bun tiny. Jelly inside!",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__l1",
+   "who": "narrator3",
+   "text": "Legend says, in a small shop, one very large bun.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__l2",
+   "who": "narrator3",
+   "text": "Many people believe it was the best bun in all the land.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__l3",
+   "who": "narrator3",
+   "text": "And so the hungry traveler walked on, toward the next town.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__l4",
+   "who": "narrator3",
+   "text": "Behold! The Great Bun of Nanxiang!",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__r1",
+   "who": "narrator3",
+   "text": "Defeated... by one dumpling.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__r2",
+   "who": "narrator3",
+   "text": "The stall... of destiny!",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__r3",
+   "who": "narrator3",
+   "text": "In eighteen seventy-one, a shop made its bun tiny. Jelly inside!",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__l1",
+   "who": "narrator4",
+   "text": "Legend says, in a small shop, one very large bun.",
+   "clip": "l1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__l2",
+   "who": "narrator4",
+   "text": "Many people believe it was the best bun in all the land.",
+   "clip": "l2",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__l3",
+   "who": "narrator4",
+   "text": "And so the hungry traveler walked on, toward the next town.",
+   "clip": "l3",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__l4",
+   "who": "narrator4",
+   "text": "Behold! The Great Bun of Nanxiang!",
+   "clip": "l4",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__r1",
+   "who": "narrator4",
+   "text": "Defeated... by one dumpling.",
+   "clip": "r1",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__r2",
+   "who": "narrator4",
+   "text": "The stall... of destiny!",
+   "clip": "r2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__r3",
+   "who": "narrator4",
+   "text": "In eighteen seventy-one, a shop made its bun tiny. Jelly inside!",
+   "clip": "r3",
+   "style": "neutral",
+   "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__s1",
+   "who": "narrator1",
+   "text": "The stawl... of destiny!",
+   "clip": "s1",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator1__s2",
+   "who": "narrator1",
+   "text": "The market stall... of destiny!",
+   "clip": "s2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__s1",
+   "who": "narrator2",
+   "text": "The stawl... of destiny!",
+   "clip": "s1",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator2__s2",
+   "who": "narrator2",
+   "text": "The market stall... of destiny!",
+   "clip": "s2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__s1",
+   "who": "narrator3",
+   "text": "The stawl... of destiny!",
+   "clip": "s1",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator3__s2",
+   "who": "narrator3",
+   "text": "The market stall... of destiny!",
+   "clip": "s2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__s1",
+   "who": "narrator4",
+   "text": "The stawl... of destiny!",
+   "clip": "s1",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "narrator4__s2",
+   "who": "narrator4",
+   "text": "The market stall... of destiny!",
+   "clip": "s2",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "boy__ep01C02a",
+   "who": "boy",
+   "text": "Welcome to Nahn-shee-ahng, soup dumpling town!",
+   "clip": "C02a",
+   "style": "neutral",
+   "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "boy__ep02C02a",
+   "who": "boy",
+   "text": "Welcome to Nahn-shee-ahng. He's... stuck.",
+   "clip": "C02a",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "boy__ep01C02b",
+   "who": "boy",
+   "text": "Welcome to Nan-shyahng, soup dumpling town!",
+   "clip": "C02b",
+   "style": "neutral",
+   "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "boy__ep02C02b",
+   "who": "boy",
+   "text": "Welcome to Nan-shyahng. He's... stuck.",
+   "clip": "C02b",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "boy__ep01C02c",
+   "who": "boy",
+   "text": "Welcome to Nahn-she-yang, soup dumpling town!",
+   "clip": "C02c",
+   "style": "neutral",
+   "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "boy__ep02C02c",
+   "who": "boy",
+   "text": "Welcome to Nahn-she-yang. He's... stuck.",
+   "clip": "C02c",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  }
+ ]
+}
