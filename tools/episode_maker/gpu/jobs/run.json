@@ -1,1 +1,1 @@
-{"run_id": "ep0102-stills-fix2-001", "task": "images", "input": "tools/episode_maker/gpu/inputs/ep0102-stills-fix2", "backend": "klein", "smoke": false, "only": "", "max_minutes": 30}
+{"run_id": "ep0102-stills-fix2-001", "task": "images", "input": "tools/episode_maker/gpu/inputs/ep0102-stills-fix2", "backend": "klein", "fetch_only": true}
