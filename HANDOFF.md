@@ -3,6 +3,16 @@
 Last updated: 2026-11-28. Working branch: `claude/charming-euler-0laws8` (GPU outputs on branch `gpu-results`). Read `CLAUDE.md` and `production/v4/PRODUCTION-BIBLE.md` (all decisions, incl. "v4.4 DIRECTIVES") first.
 
 ## 0. Current status
+### 0.00 Episodes 1 and 2: PRODUCED end to end (2026-11-29), START HERE for the pipeline as it really ran
+- Log of every stage with paths: `production/v4/production-log-ep01-ep02.md`; GPU minutes: `production/v4/gpu-ledger.md` (about 3 h used this task, quota 30 h/week).
+- Outputs (git-ignored, `tools/episode_maker/out/`): `episode-01-v5.mp4`, `episode-02-v5.mp4` (1080x1920 masters), `-land` (1920x1080 cover-crop of the portrait clips), `-mobile` versions (< 15 MB), animatics `animatic-ep0N-v5*.mp4`. Never uploaded; the creator approves first.
+- Cast v6 (`tools/episode_maker/voice_casts.json` key `v6`): Qwen3 VoiceDesign, Uncle design 1 (higher, clownish), Grandma design 3 (fragile), Narrator design 1 (American), Boy design 3. Place names use TTS-only respellings (Nahn-shee-ahng, Gwahng-joh); captions keep real spelling.
+- Refs: `tools/episode_maker/specs/refs/` (approved sheets; Uncle recolored earth-brown with `recolor_uncle.py`); frozen prompt blocks in `production/character-bible.md`.
+- Stills: `gpu/make_ep0102_stills_input.py` (+ `--only`, `--seedadd` for re-rolls), gate `qc_stills.py`, `make_stills_contact.py`, `merge_stills.py` -> `out/stills-v5/final/`.
+- Clips: `gpu/make_ep0102_clips_input.py <name> out/stills-v5/final [--only ids --seedadd N]` (ltx98d, 12 fps, no RIFE), gate `qc_clips.py out/clips-v5/raw --frames out/clips-v5/frames`, install `install_clips.sh raw inst [ids]` (12 -> 24 fps by duplication), mouths `make_mouths.py` (Rhubarb, 28 talk clips).
+- Final: `FINAL=1 python3 animatic/render.py ep01 [--land]` (real clips, CUTS/TRIM/zoom edit, captions, music via `MUSIC_FILE` / `MUSIC_CUE`, K01-K04 code scenes), everything with `final_all.sh` (renders, mobile files, qc_flash, loudness). Mastering -14 LUFS / -1 dBTP.
+- Known weak spots: Ep2 C05 partial listener at the frame edge; some Uncle END stills slightly olive; Ep1 C20 START-only; 16:9 is a crop (no landscape stills); K02-K04 are simple code scenes; mouth sprites are procedural.
+
 ### 0.0 v5 decisions (creator, 2026-11-28) and the v6 plan: START HERE
 - Decisions are at the end of `production/v4/PRODUCTION-BIBLE.md` ("v5 DECISIONS"). The approved structure is `production/v4/series-structure-plan.md` (**v6**); `series-format.md`, `season-map.md`, `character-bible.md`, `scripts/README.md` were updated to match (older text kept, marked superseded).
 - **Structure:** seasons 12 / 9 / 9 / 9; **no Uncle secret, no torn page**; Dad vanished and left his dumpling book ("What is Dad's Dumpling, and where is Dad?"); rival host "Pepper" arrives in Ep 6, with friendly "Bell Round" battles before and between; **recipe = a separate 60-s Short after every 2 story episodes** (new bonus dumpling); **1 upload per week**, 6 uploads banked before launch.

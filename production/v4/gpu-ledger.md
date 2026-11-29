@@ -49,3 +49,4 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | ep0102-clips-001 | clips (ltx98d, 8 steps, 12 fps + Real-ESRGAN, no RIFE; 45 clips Ep1+Ep2, portrait, 1 variant, 146 s total) | planned about 28 (cap 75) | 2026-11-29 |
 | ep0102-clips-001 | RESULT: complete, 45/45 clips; 51 GPU-min summed over both T4 workers (about 40 min wall) | about 51 | 2026-11-29 |
 | ep0102-clips-fix1-001 | clips (ltx98d re-roll round 1: e1_C19 e2_C10 e2_C11 with seed+400, blob on the eye / full-body drift) | planned about 4 (cap 30) | 2026-11-29 |
+| ep0102-clips-fix1-001 | RESULT: complete, 3 clips | about 5 | 2026-11-29 |
