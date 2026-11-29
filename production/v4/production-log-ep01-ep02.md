@@ -25,3 +25,5 @@ Lead: production sub-agent. Rules: nothing uploaded or published; every GPU job 
 - **Comparison files** (every style under both episodes' dialogue, 1.1-1.2 MB each): `/home/user/Test_Yoav/tools/episode_maker/out/music-cues-v5/{A_guzheng120,B_pipa120,C_kalimba90,D_dizi90}_{ep01,ep02}.mp3` (built by `animatic/music_compare.py`).
 - Voices: every line Whisper word error <= 0.17 except known name/number false alarms; no clipping; no design re-roll needed.
 - GPU this task so far: 15 + 15 + 13 = 43 min (finished jobs); running: `charsheets-v5-s2-001`.
+
+- Creator note 2026-11-29: local place/dish names (Nanxiang, Guangzhou, xiaolongbao) may use local-style pronunciation; TTS-input respellings (Nahn-shee-ahng, Gwahng-joh) are kept, captions and scripts keep the real spelling; the American accent applies to the English narration and dialogue.
