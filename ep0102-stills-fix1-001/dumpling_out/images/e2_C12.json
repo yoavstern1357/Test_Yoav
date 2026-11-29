@@ -1,0 +1,16 @@
+{
+ "id": "e2_C12",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 7591,
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 14.4,
+ "prompt": "No faces and no full people: only a hand or an object is visible (see the description). Scene: Sepia, warm dusk: a man's silhouette seen from behind wearing a conical leaf hat, seated on a small wooden stool at the same food stall, lantern light, a spoon held above a steaming dumpling; his face is never visible. Composition: faces and action in the upper two thirds, the lowest third calm (counter, floor, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos. A flat sepia monochrome silhouette of a man seen from behind, wearing a conical leaf hat, warm golden dusk light, no face visible at all. Soft picture-book 2D animation still in the same painted style, line quality and warm golden light as the style reference: round friendly shapes, soft brown outlines, bright pastel colors, clean simple shapes, warm light. Natural, restrained facial expressions unless the scene asks for a big one. No text, no letters, no captions, no logos. Vertical 9:16 composition, tall framing with the subjects stacked top to bottom. Avoid: duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, face.",
+ "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, face",
+ "refs": []
+}

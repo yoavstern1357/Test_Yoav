@@ -1,0 +1,19 @@
+{
+ "id": "e1_C10_end",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 7535,
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 23.9,
+ "prompt": "Reference images: image 1 is the START frame of the same shot: keep place, framing, people, costumes and style identical; image 2 is the Uncle exactly (face, costume, colors, proportions); only this one character. Create a NEW image; keep every character exactly as in its reference (same face, hat, clothes, colors and proportions). The same image as image 1 (the START frame): same place, same framing, same people with exactly the same faces, hats, costumes and colors. Same framing; change only: the chopsticks raised higher and his eyes squeezed shut in fierce joy. Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos. Soft picture-book 2D animation still in the same painted style, line quality and warm golden light as the style reference: round friendly shapes, soft brown outlines, bright pastel colors, clean simple shapes, warm light. Natural, restrained facial expressions unless the scene asks for a big one. No text, no letters, no captions, no logos. Vertical 9:16 composition, tall framing with the subjects stacked top to bottom. Avoid: duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono.",
+ "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands, khaki jacket, olive jacket, hat, cap, headband, hair on the head, thick bushy mustache, kimono",
+ "refs": [
+  "@e1_C10",
+  "refs/uncle_bust.png"
+ ]
+}
