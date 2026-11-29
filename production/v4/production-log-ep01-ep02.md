@@ -46,3 +46,8 @@ Lead: production sub-agent. Rules: nothing uploaded or published; every GPU job 
 - `voices-v6-final-001` landed (81 wavs, about 14 min). Takes picked with `animatic/pick_takes.py` (`RETAKE_RUN=voices-v6-final-001`, picks in `out/animatic-v5/take_picks_v6.json`); Ep1 C17 (Uncle "I forgive you") overridden to the 1.9 s take because the shortest was too rushed.
 - Cast: Uncle design 1 (higher, clownish), Grandma design 3 (fragile, elderly), Narrator design 1 (American, warm), Boy unchanged. Whisper: all lines clean except known number/name false alarms ("18", "3 2", "Nanshiang").
 - **Episode 1 71.8 s, Episode 2 69.4 s**, -13.9 / -14.0 LUFS, `qc_flash.py` PASS (9:16 and 16:9), beds B (Ep1) and C (Ep2 + Dad cue).
+
+## Checkpoint 8 (2026-11-29): stills re-roll pass 1
+- `ep0102-stills-fix1-001` landed (32 images). Gate: Ep1 13/16 PASS, Ep2 10/16 PASS (remaining DUP flags are the known false ones: camel, Dad silhouette, and genuine extras in Ep1 C21 and Ep2 C05; C13 SOFT). By eye the dark-brown jacket wording worked (Ep1 C10 C14 C17, Ep2 C01 C04 C07 C17 C23), Ep1 C05 is clean. Not fixed: Ep1 C01 and C12 still olive, Ep1 C04 Grandma has a faint mustache, Ep1 C21 background people, Ep2 C05 edge person, Ep2 C13 photographic and soft, Ep1 C20 girl on the stool.
+- Pass 2 pushed: `ep0102-stills-fix2-001` (7 clips, 14 images, new seeds, stronger hints). Merge tool: `tools/episode_maker/merge_stills.py` builds `out/stills-v5/final/ep0N/` (originals + approved picks, START and END together). Review sheets so far: `out/stills-v5/sheet_fix1_ep0{1,2}_{start,end}.png`.
+- Clips job waits for the final stills (clip prompts and keyframes depend on them).
