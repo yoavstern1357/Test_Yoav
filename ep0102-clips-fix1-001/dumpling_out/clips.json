@@ -1,0 +1,87 @@
+{
+ "defaults": {
+  "backend": "ltx98d",
+  "width": 480,
+  "height": 832,
+  "fps": 12,
+  "gen_fps": 12,
+  "fit": "cover",
+  "upscale": [
+   720,
+   1280
+  ],
+  "crf": 14,
+  "post": {
+   "esrgan": true
+  },
+  "orientations": [
+   "portrait"
+  ],
+  "style": "soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation"
+ },
+ "clips": [
+  {
+   "id": "e1_C19",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He starts a small smile, then his eyes drop and widen. Mouth gently closed, not talking.",
+   "seconds": 2.76,
+   "seed": 9405,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e1_C19.jpg"
+   },
+   "end": {
+    "portrait": "images/e1_C19_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C10",
+   "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen and he draws a small breath, hoping. Mouth gently closed, not talking.",
+   "seconds": 2.05,
+   "seed": 9410,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C10.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C10_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  },
+  {
+   "id": "e2_C11",
+   "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. Her gaze drifts down toward the stool and her smile deepens. Mouth gently closed, not talking.",
+   "seconds": 5.0,
+   "seed": 9415,
+   "variants": 1,
+   "motion": "low",
+   "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+   "start": {
+    "portrait": "images/e2_C11.jpg"
+   },
+   "end": {
+    "portrait": "images/e2_C11_end.jpg"
+   },
+   "width": 576,
+   "height": 1024,
+   "upscale": [
+    720,
+    1280
+   ]
+  }
+ ]
+}
