@@ -30,3 +30,6 @@
 Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cues, est. 14 min, cap 15). See `production/v4/music-cues-v5.md`.
 | charsheets-v5-s1-002 | RESULT: 19 images, complete (kernel finished); measured about 9 min wall (retry after the queue cleared) | about 9 | 2026-11-28 |
 | voice-samples-002 | RESULT: complete; measured about 21 min wall. Qwen3 12 usable sets (designs 2-4 for boy/uncle/grandma, 2-3 for narrator/host: the 9.5 min cap stopped it), Chatterbox 9, Orpheus 2 (grandma incomplete) | about 21 | 2026-11-28 |
+| animatic-voices-v5-001 | RESULT: complete, 43 ok / 0 failed (Qwen3, 4 designs); script about 7.5 min, kernel about 15 min wall incl. install | about 15 | 2026-11-28 |
+| music-cues-v5-001 | RESULT: complete, 12 flac (6 cues x 2 seeds); kernel about 15 min wall | about 15 | 2026-11-28 |
+| charsheets-v5-s2-001 | images (klein, stage 2: 74 images, turnarounds/12 expressions/poses/lineups, picks stage 1) | planned about 20 (cap 40) | 2026-11-29 |
