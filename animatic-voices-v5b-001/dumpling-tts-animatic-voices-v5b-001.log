@@ -1,0 +1,208 @@
+[{"stream_name":"stderr","time":11.567229225,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.567271987,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.56727764,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.567281161,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.280214075,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.280263104,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.280268271,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.280272231,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":13.734435779,"data":"Kaggle\n"}
+,{"stream_name":"stdout","time":13.734465416,"data":"GPU 0: Tesla T4 (UUID: GPU-4cf3d41a-6482-d57b-e6d4-51b4162d1567)\n"}
+,{"stream_name":"stdout","time":13.734470352,"data":"GPU 1: Tesla T4 (UUID: GPU-3e065024-5f22-c375-f148-da16a720148a)\n"}
+,{"stream_name":"stdout","time":13.734473946,"data":"\n"}
+,{"stream_name":"stdout","time":13.768875033,"data":"Writing generate_tts.py\n"}
+,{"stream_name":"stdout","time":13.95417876,"data":"inputs: /kaggle/input/datasets/thedumplingboy/dumpling-input-animatic-voices-v5b-001\n"}
+,{"stream_name":"stdout","time":13.9720407,"data":"\n"}
+,{"stream_name":"stdout","time":13.972061096000001,"data":"==================== qwen3 ====================\n"}
+,{"stream_name":"stdout","time":14.207281691,"data":"05:09:47 pinned: torch==2.11.0+cu130 torchvision==0.26.0+cu130 torchaudio==2.11.0+cu130 torchcodec==0.11.0+cu130 triton==3.6.0 numpy==2.1.3\n"}
+,{"stream_name":"stdout","time":116.033908795,"data":"05:11:29 torch 2.11.0+cu130 cuda 13.0 ok\n"}
+,{"stream_name":"stdout","time":117.207061123,"data":"05:11:30 transformers 4.57.3\n"}
+,{"stream_name":"stdout","time":118.126886959,"data":"05:11:31 backend qwen3 (Apache-2.0): 20 lines, 20 to do, 3 variant(s)\n"}
+,{"stream_name":"stdout","time":118.128399665,"data":"05:11:31   ep01__C01 narrator neutral | Defeated... by ONE dumpling.\n"}
+,{"stream_name":"stdout","time":118.129363161,"data":"05:11:31   ep01__C04 narrator neutral | The stall... of destiny!\n"}
+,{"stream_name":"stdout","time":118.130255991,"data":"05:11:31   ep01__C06 grandma neutral | Everyone asks. We make it solid.\n"}
+,{"stream_name":"stdout","time":118.131272631,"data":"05:11:31   ep01__C07 grandma neutral | Pork skin, boiled, chilled to jelly.\n"}
+,{"stream_name":"stdout","time":118.132279188,"data":"05:11:31   ep01__C12 narrator neutral | Three... two...\n"}
+,{"stream_name":"stdout","time":118.133343722,"data":"05:11:31   ep01__C14 uncle neutral | ... There was soup inside. Hot!\n"}
+,{"stream_name":"stdout","time":118.134428052,"data":"05:11:31   ep01__C16 grandma neutral | Tiny hole. Let it cool. Sip.\n"}
+,{"stream_name":"stdout","time":118.135805426,"data":"05:11:31   ep01__K04 narrator neutral | In eighteen seventy-one, a shop made its bun tiny. Jelly inside!\n"}
+,{"stream_name":"stdout","time":118.136958908,"data":"05:11:31   ep01__C17 uncle neutral | I forgive you, little dumpling.\n"}
+,{"stream_name":"stdout","time":118.138173024,"data":"05:11:31   ep02__C01 grandma neutral | Nobody sits on that stool.\n"}
+,{"stream_name":"stdout","time":118.139347554,"data":"05:11:31   ep02__C04 uncle neutral | I'm not sitting. It's research.\n"}
+,{"stream_name":"stdout","time":118.140319933,"data":"05:11:31   ep02__C06 grandma neutral | The waiting seat. Eighteen folds.\n"}
+,{"stream_name":"stdout","time":118.141399684,"data":"05:11:31   ep02__C07 uncle neutral | Eighteen folds? I'll... perish.\n"}
+,{"stream_name":"stdout","time":118.142448075,"data":"05:11:31   ep02__C11 grandma neutral | A man sat there once. Same hat.\n"}
+,{"stream_name":"stdout","time":118.14349848,"data":"05:11:31   ep02__C12 boy neutral | Dad went away. His book stayed.\n"}
+,{"stream_name":"stdout","time":118.144568987,"data":"05:11:31   ep02__C14 grandma neutral | He waited all afternoon.\n"}
+,{"stream_name":"stdout","time":118.145648238,"data":"05:11:31   ep02__C16 grandma neutral | Tiny hole. Let it cool. Sip.\n"}
+,{"stream_name":"stdout","time":118.14694187,"data":"05:11:31   ep02__C17 uncle neutral | I've been patient for nine seconds.\n"}
+,{"stream_name":"stdout","time":118.14806053,"data":"05:11:31   ep02__C19 grandma neutral | Then he went south. To Gwahng-joh.\n"}
+,{"stream_name":"stdout","time":118.149320896,"data":"05:11:31   ep02__C21 boy neutral | He's already packed. Of course.\n"}
+,{"stream_name":"stdout","time":126.843141489,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stdout","time":126.844354639,"data":"I0000 00:00:1795929100.055662     109 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":129.182496915,"data":"\n"}
+,{"stream_name":"stdout","time":129.182527411,"data":"********\n"}
+,{"stream_name":"stdout","time":129.18354703,"data":"Warning: flash-attn is not installed. Will only run the manual PyTorch version. Please install flash-attn for faster inference.\n"}
+,{"stream_name":"stdout","time":129.184696428,"data":"********\n"}
+,{"stream_name":"stdout","time":129.185758263,"data":"\n"}
+,{"stream_name":"stdout","time":129.186899809,"data":"/bin/sh: 1: sox: not found\n"}
+,{"stream_name":"stdout","time":129.187888025,"data":"WARNING:sox:SoX could not be found!\n"}
+,{"stream_name":"stdout","time":129.189055887,"data":"\n"}
+,{"stream_name":"stdout","time":129.190191729,"data":"    If you do not have SoX, proceed here:\n"}
+,{"stream_name":"stdout","time":129.191160117,"data":"     - - - http://sox.sourceforge.net/ - - -\n"}
+,{"stream_name":"stdout","time":129.192215751,"data":"\n"}
+,{"stream_name":"stdout","time":129.193413575,"data":"    If you do (or think that you should) have SoX, double-check your\n"}
+,{"stream_name":"stdout","time":129.194390163,"data":"    path variables.\n"}
+,{"stream_name":"stdout","time":129.195181545,"data":"\n"}
+,{"stream_name":"stdout","time":155.279340835,"data":"\n"}
+,{"stream_name":"stdout","time":155.504078797,"data":"Fetching 4 files:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":156.932384211,"data":"Fetching 4 files:  25%|██▌       | 1/4 [00:00\u003c00:00,  4.38it/s]\n"}
+,{"stream_name":"stdout","time":156.934507014,"data":"Fetching 4 files:  75%|███████▌  | 3/4 [00:01\u003c00:00,  1.70it/s]\n"}
+,{"stream_name":"stdout","time":156.935693985,"data":"Fetching 4 files: 100%|██████████| 4/4 [00:01\u003c00:00,  2.42it/s]\n"}
+,{"stream_name":"stdout","time":162.290752176,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":179.668950382,"data":"05:12:32 qwen3 loaded Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign torch.float16\n"}
+,{"stream_name":"stdout","time":179.678370057,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":209.169688113,"data":"05:13:02 ok ep01__C01 10.24s in 29.5s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":209.174073697,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":218.422760393,"data":"05:13:11 ok ep01__C01__v2 3.2s in 9.3s\n"}
+,{"stream_name":"stdout","time":218.430854318,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":230.561600981,"data":"05:13:23 ok ep01__C01__v3 4.4s in 12.1s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":230.569438223,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":239.664935527,"data":"05:13:32 ok ep01__C04 3.28s in 9.1s\n"}
+,{"stream_name":"stdout","time":239.669094506,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":249.373134564,"data":"05:13:42 ok ep01__C04__v2 3.36s in 9.7s\n"}
+,{"stream_name":"stdout","time":249.380504179,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":258.649802327,"data":"05:13:51 ok ep01__C04__v3 3.28s in 9.3s\n"}
+,{"stream_name":"stdout","time":258.657863556,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":268.810201926,"data":"05:14:02 ok ep01__C06 3.6s in 10.2s\n"}
+,{"stream_name":"stdout","time":268.818324796,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":277.452073062,"data":"05:14:10 ok ep01__C06__v2 3.04s in 8.6s\n"}
+,{"stream_name":"stdout","time":277.455638718,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":286.996885364,"data":"05:14:20 ok ep01__C06__v3 3.2s in 9.5s\n"}
+,{"stream_name":"stdout","time":287.004958122,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":297.936229397,"data":"05:14:31 ok ep01__C07 3.92s in 10.9s\n"}
+,{"stream_name":"stdout","time":297.944588557,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":307.572124448,"data":"05:14:40 ok ep01__C07__v2 3.44s in 9.6s\n"}
+,{"stream_name":"stdout","time":307.575950521,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":316.246330971,"data":"05:14:49 ok ep01__C07__v3 3.12s in 8.7s\n"}
+,{"stream_name":"stdout","time":316.254104794,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":324.859141659,"data":"05:14:58 ok ep01__C12 3.12s in 8.6s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":324.867254776,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":331.503527211,"data":"05:15:04 ok ep01__C12__v2 2.32s in 6.6s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":331.511886426,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":336.903719051,"data":"05:15:10 ok ep01__C12__v3 1.92s in 5.4s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":336.912413528,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":349.164402417,"data":"05:15:22 ok ep01__C14 4.16s in 12.3s\n"}
+,{"stream_name":"stdout","time":349.167640085,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":361.452606161,"data":"05:15:34 ok ep01__C14__v2 4.48s in 12.3s\n"}
+,{"stream_name":"stdout","time":361.46024474,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":367.674428405,"data":"05:15:40 ok ep01__C14__v3 2.24s in 6.2s\n"}
+,{"stream_name":"stdout","time":367.682384426,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":376.62601782,"data":"05:15:49 ok ep01__C16 3.28s in 9.0s\n"}
+,{"stream_name":"stdout","time":376.633111084,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":387.856873925,"data":"05:16:01 ok ep01__C16__v2 4.16s in 11.2s\n"}
+,{"stream_name":"stdout","time":387.859858254,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":399.271474532,"data":"05:16:12 ok ep01__C16__v3 3.92s in 11.4s\n"}
+,{"stream_name":"stdout","time":399.279257354,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":413.904341138,"data":"05:16:27 ok ep01__K04 5.28s in 14.6s\n"}
+,{"stream_name":"stdout","time":413.911710615,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":430.225987794,"data":"05:16:43 ok ep01__K04__v2 6.0s in 16.3s\n"}
+,{"stream_name":"stdout","time":430.229483568,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":447.265396787,"data":"05:17:00 ok ep01__K04__v3 6.32s in 17.0s\n"}
+,{"stream_name":"stdout","time":447.273081554,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":457.910153343,"data":"05:17:11 ok ep01__C17 4.0s in 10.6s\n"}
+,{"stream_name":"stdout","time":457.917978213,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":466.757764935,"data":"05:17:19 ok ep01__C17__v2 3.36s in 8.8s\n"}
+,{"stream_name":"stdout","time":466.760028973,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":473.992199257,"data":"05:17:27 ok ep01__C17__v3 2.72s in 7.2s\n"}
+,{"stream_name":"stdout","time":473.999613485,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":478.802861326,"data":"05:17:32 ok ep02__C01 1.76s in 4.8s\n"}
+,{"stream_name":"stdout","time":478.810166126,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":487.399347494,"data":"05:17:40 ok ep02__C01__v2 3.28s in 8.6s\n"}
+,{"stream_name":"stdout","time":487.406052655,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":494.123756517,"data":"05:17:47 ok ep02__C01__v3 2.48s in 6.7s\n"}
+,{"stream_name":"stdout","time":494.131077427,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":508.807463373,"data":"05:18:02 ok ep02__C04 5.6s in 14.7s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":508.809079744,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":516.017950245,"data":"05:18:09 ok ep02__C04__v2 2.72s in 7.2s\n"}
+,{"stream_name":"stdout","time":516.025196237,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":525.799023781,"data":"05:18:19 ok ep02__C04__v3 3.76s in 9.8s\n"}
+,{"stream_name":"stdout","time":525.805880033,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":533.478745452,"data":"05:18:26 ok ep02__C06 2.88s in 7.7s\n"}
+,{"stream_name":"stdout","time":533.486685106,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":541.560710485,"data":"05:18:34 ok ep02__C06__v2 3.12s in 8.1s\n"}
+,{"stream_name":"stdout","time":541.562569722,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":549.790013907,"data":"05:18:43 ok ep02__C06__v3 3.2s in 8.2s\n"}
+,{"stream_name":"stdout","time":549.796895674,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":562.064528776,"data":"05:18:55 ok ep02__C07 4.72s in 12.3s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":562.070572464,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":571.697773939,"data":"05:19:04 ok ep02__C07__v2 3.76s in 9.6s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":571.698626428,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":582.370371933,"data":"05:19:15 ok ep02__C07__v3 4.16s in 10.7s ['slow_or_rambling']\n"}
+,{"stream_name":"stdout","time":582.37716729,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":591.645273404,"data":"05:19:24 ok ep02__C11 3.52s in 9.3s\n"}
+,{"stream_name":"stdout","time":591.651176861,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":601.788760335,"data":"05:19:34 ok ep02__C11__v2 3.92s in 10.1s\n"}
+,{"stream_name":"stdout","time":601.789689444,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":612.079111172,"data":"05:19:45 ok ep02__C11__v3 4.0s in 10.3s\n"}
+,{"stream_name":"stdout","time":612.085977499,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":618.51750175,"data":"05:19:51 ok ep02__C12 2.48s in 6.4s\n"}
+,{"stream_name":"stdout","time":618.52437047,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":626.763820499,"data":"05:19:59 ok ep02__C12__v2 3.2s in 8.2s\n"}
+,{"stream_name":"stdout","time":626.770921017,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":632.580237186,"data":"05:20:05 ok ep02__C12__v3 2.24s in 5.8s\n"}
+,{"stream_name":"stdout","time":632.581670717,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":638.190699175,"data":"05:20:11 ok ep02__C14 2.16s in 5.6s\n"}
+,{"stream_name":"stdout","time":638.198863596,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":644.604076599,"data":"05:20:17 ok ep02__C14__v2 2.32s in 6.4s\n"}
+,{"stream_name":"stdout","time":644.611075387,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":650.267370968,"data":"05:20:23 ok ep02__C14__v3 2.16s in 5.7s\n"}
+,{"stream_name":"stdout","time":650.275120597,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":658.954715502,"data":"05:20:32 ok ep02__C16 3.28s in 8.7s\n"}
+,{"stream_name":"stdout","time":658.961921053,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":669.669091995,"data":"05:20:42 ok ep02__C16__v2 4.16s in 10.7s\n"}
+,{"stream_name":"stdout","time":669.66996441,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":679.782179501,"data":"05:20:52 ok ep02__C16__v3 3.92s in 10.1s\n"}
+,{"stream_name":"stdout","time":679.789529289,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":692.628182766,"data":"05:21:05 ok ep02__C17 4.96s in 12.8s\n"}
+,{"stream_name":"stdout","time":692.635665782,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":699.521217378,"data":"05:21:12 ok ep02__C17__v2 2.64s in 6.9s\n"}
+,{"stream_name":"stdout","time":699.528014305,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":707.53550209,"data":"05:21:20 ok ep02__C17__v3 3.04s in 8.0s\n"}
+,{"stream_name":"stdout","time":707.536403533,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":715.52895709,"data":"05:21:28 ok ep02__C19 3.04s in 8.0s\n"}
+,{"stream_name":"stdout","time":715.535571413,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":722.542490096,"data":"05:21:35 ok ep02__C19__v2 2.72s in 7.0s\n"}
+,{"stream_name":"stdout","time":722.54990296,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":731.655481969,"data":"05:21:44 ok ep02__C19__v3 3.52s in 9.1s\n"}
+,{"stream_name":"stdout","time":731.662715981,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":737.953739295,"data":"05:21:51 ok ep02__C21 2.4s in 6.3s\n"}
+,{"stream_name":"stdout","time":737.954676887,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":744.615043419,"data":"05:21:57 ok ep02__C21__v2 2.56s in 6.7s\n"}
+,{"stream_name":"stdout","time":744.622154099,"data":"Setting `pad_token_id` to `eos_token_id`:2150 for open-end generation.\n"}
+,{"stream_name":"stdout","time":751.260356279,"data":"05:22:04 ok ep02__C21__v3 2.48s in 6.6s\n"}
+,{"stream_name":"stdout","time":751.842869701,"data":"05:22:05 done: 60 ok, 0 failed; zip /kaggle/working/dumpling_out/qwen3/dumpling_tts.zip\n"}
+,{"stream_name":"stdout","time":757.571747552,"data":"\n"}
+,{"stream_name":"stdout","time":757.571780947,"data":"SUMMARY {'qwen3': 'ok'}\n"}
+,{"stream_name":"stdout","time":757.6164267,"data":"backend: qwen3 | license: Apache-2.0 | model: Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign 5ecdb67327fd37bb2e042aab12ff7391903235d3\n"}
+,{"stream_name":"stdout","time":757.616452809,"data":"ep01__C01                    ok     10.24s ['slow_or_rambling'] \n"}
+,{"stream_name":"stdout","time":757.644895452,"data":"ep01__C01__v2                ok     3.2s [] \n"}
+,{"stream_name":"stdout","time":757.649634822,"data":"ep01__C01__v3                ok     4.4s ['slow_or_rambling'] \n"}
+,{"stream_name":"stdout","time":757.65524519,"data":"ep01__C04                    ok     3.28s [] \n"}
+,{"stream_name":"stdout","time":757.660171488,"data":"ep01__C04__v2                ok     3.36s [] \n"}
+,{"stream_name":"stdout","time":757.665141228,"data":"ep01__C04__v3                ok     3.28s [] \n"}
+,{"stream_name":"stdout","time":757.66991703,"data":"ep01__C06                    ok     3.6s [] \n"}
+,{"stream_name":"stdout","time":757.675134241,"data":"ep01__C06__v2                ok     3.04s [] \n"}
+,{"stream_name":"stdout","time":757.67927177,"data":"ep01__C06__v3                ok     3.2s [] \n"}
+,{"stream_name":"stdout","time":757.683342857,"data":"ep01__C07                    ok     3.92s [] \n"}
+,{"stream_name":"stdout","time":757.688352361,"data":"ep01__C07__v2                ok     3.44s [] \n"}
+,{"stream_name":"stdout","time":757.692464555,"data":"ep01__C07__v3                ok     3.12s [] \n"}
+,{"stream_name":"stderr","time":760.509950389,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":760.50998106,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":760.73990946,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":760.739934886,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":761.707479712,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":761.866230437,"data":"[NbConvertApp] Writing 3139677 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":764.556194364,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":765.356445598,"data":"[NbConvertApp] Writing 3515464 bytes to __results__.html\n"}
+]

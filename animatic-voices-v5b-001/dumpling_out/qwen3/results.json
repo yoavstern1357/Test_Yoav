@@ -1,0 +1,866 @@
+{
+ "backend": "qwen3",
+ "license": "Apache-2.0",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "model_revision": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+ "results": [
+  {
+   "id": "ep01__C01",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 29.5,
+   "audio_seconds": 10.24,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C01__v2",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 9.3,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C01__v3",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 12.1,
+   "audio_seconds": 4.4,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C04",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 9.1,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C04__v2",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 9.7,
+   "audio_seconds": 3.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C04__v3",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 9.3,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C06",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.2,
+   "audio_seconds": 3.6,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C06__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.6,
+   "audio_seconds": 3.04,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C06__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.5,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C07",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.9,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C07__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.6,
+   "audio_seconds": 3.44,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C07__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.7,
+   "audio_seconds": 3.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C12",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 8.6,
+   "audio_seconds": 3.12,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C12__v2",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 6.6,
+   "audio_seconds": 2.32,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C12__v3",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 5.4,
+   "audio_seconds": 1.92,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C14",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 12.3,
+   "audio_seconds": 4.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C14__v2",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 12.3,
+   "audio_seconds": 4.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C14__v3",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 6.2,
+   "audio_seconds": 2.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C16",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.0,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C16__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 11.2,
+   "audio_seconds": 4.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__C16__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 11.4,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep01__K04",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 14.6,
+   "audio_seconds": 5.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__K04__v2",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 16.3,
+   "audio_seconds": 6.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__K04__v3",
+   "who": "narrator",
+   "status": "ok",
+   "seconds": 17.0,
+   "audio_seconds": 6.32,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Confident, deep movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A deep, regal male voice, slow and measured, like an ancient king reading a scroll aloud, with a hint of amusement."
+   }
+  },
+  {
+   "id": "ep01__C17",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 10.6,
+   "audio_seconds": 4.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C17__v2",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 8.8,
+   "audio_seconds": 3.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep01__C17__v3",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 7.2,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C01",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 4.8,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C01__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.6,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C01__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 6.7,
+   "audio_seconds": 2.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C04",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 14.7,
+   "audio_seconds": 5.6,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C04__v2",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 7.2,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C04__v3",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 9.8,
+   "audio_seconds": 3.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C06",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 7.7,
+   "audio_seconds": 2.88,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C06__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.1,
+   "audio_seconds": 3.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C06__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.2,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C07",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 12.3,
+   "audio_seconds": 4.72,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C07__v2",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 9.6,
+   "audio_seconds": 3.76,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C07__v3",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 10.7,
+   "audio_seconds": 4.16,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C11",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.3,
+   "audio_seconds": 3.52,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C11__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.1,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C11__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.3,
+   "audio_seconds": 4.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C12",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.4,
+   "audio_seconds": 2.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C12__v2",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 8.2,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C12__v3",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 5.8,
+   "audio_seconds": 2.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C14",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 5.6,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C14__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 6.4,
+   "audio_seconds": 2.32,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C14__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 5.7,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C16",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.7,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C16__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.7,
+   "audio_seconds": 4.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C16__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 10.1,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C17",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 12.8,
+   "audio_seconds": 4.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C17__v2",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 6.9,
+   "audio_seconds": 2.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C17__v3",
+   "who": "uncle",
+   "status": "ok",
+   "seconds": 8.0,
+   "audio_seconds": 3.04,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A big, warm bear of a man in his forties, deep rich baritone, jolly and generous, bursts into booming enthusiasm, then turns quiet and tender."
+   }
+  },
+  {
+   "id": "ep02__C19",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 8.0,
+   "audio_seconds": 3.04,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C19__v2",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 7.0,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C19__v3",
+   "who": "grandma",
+   "status": "ok",
+   "seconds": 9.1,
+   "audio_seconds": 3.52,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "An elderly woman, calm and precise, a warm raspy alto, teasing with a smile in her voice, unhurried."
+   }
+  },
+  {
+   "id": "ep02__C21",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.3,
+   "audio_seconds": 2.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C21__v2",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.7,
+   "audio_seconds": 2.56,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "ep02__C21__v3",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.6,
+   "audio_seconds": 2.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, about three words per second, tight comedic timing, no long pauses, no laughing, no breathing sounds, no sing-song.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  }
+ ]
+}
