@@ -1,0 +1,31 @@
+{
+ "id": "e1_C16",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9095,
+ "frames": 57,
+ "size": [
+  480,
+  832
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e1_C16.jpg",
+   0
+  ],
+  [
+   "images/e1_C16_end.jpg",
+   56
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 60.0,
+ "gpu_seconds": 60.0,
+ "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopstick pokes a tiny hole; a thread of steam escapes; the large hands tremble like an earthquake. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e1_C16.jpg",
+ "end": "images/e1_C16_end.jpg",
+ "cropped_from_other_orientation": false
+}

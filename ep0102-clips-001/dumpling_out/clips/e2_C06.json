@@ -1,0 +1,31 @@
+{
+ "id": "e2_C06",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9140,
+ "frames": 57,
+ "size": [
+  480,
+  832
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e2_C06.jpg",
+   0
+  ],
+  [
+   "images/e2_C06_end.jpg",
+   56
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 67.3,
+ "gpu_seconds": 67.3,
+ "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. Her fingers pleat the edge round, one small fold after another, steady and unhurried. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e2_C06.jpg",
+ "end": "images/e2_C06_end.jpg",
+ "cropped_from_other_orientation": false
+}

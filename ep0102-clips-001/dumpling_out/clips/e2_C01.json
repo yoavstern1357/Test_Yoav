@@ -1,0 +1,31 @@
+{
+ "id": "e2_C01",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9115,
+ "frames": 33,
+ "size": [
+  480,
+  832
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e2_C01.jpg",
+   0
+  ],
+  [
+   "images/e2_C01_end.jpg",
+   32
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 42.0,
+ "gpu_seconds": 42.0,
+ "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He freezes bent over the stool; his eyes slide slowly to the spoon pressed against his forehead. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e2_C01.jpg",
+ "end": "images/e2_C01_end.jpg",
+ "cropped_from_other_orientation": false
+}

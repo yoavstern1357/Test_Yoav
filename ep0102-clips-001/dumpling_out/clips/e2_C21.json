@@ -1,0 +1,31 @@
+{
+ "id": "e2_C21",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9215,
+ "frames": 41,
+ "size": [
+  576,
+  1024
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e2_C21.jpg",
+   0
+  ],
+  [
+   "images/e2_C21_end.jpg",
+   40
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 68.7,
+ "gpu_seconds": 68.7,
+ "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy raises one eyebrow at the lens; behind him the blurred Uncle turns to the right. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e2_C21.jpg",
+ "end": "images/e2_C21_end.jpg",
+ "cropped_from_other_orientation": false
+}

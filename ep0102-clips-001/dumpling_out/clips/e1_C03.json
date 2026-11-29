@@ -1,0 +1,31 @@
+{
+ "id": "e1_C03",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9030,
+ "frames": 33,
+ "size": [
+  576,
+  1024
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e1_C03.jpg",
+   0
+  ],
+  [
+   "images/e1_C03_end.jpg",
+   32
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 64.9,
+ "gpu_seconds": 64.9,
+ "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He taps the chopstick-mic once against his palm; on the last word one eyebrow arches, curious. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e1_C03.jpg",
+ "end": "images/e1_C03_end.jpg",
+ "cropped_from_other_orientation": false
+}

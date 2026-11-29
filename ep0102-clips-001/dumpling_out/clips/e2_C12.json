@@ -1,0 +1,31 @@
+{
+ "id": "e2_C12",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9170,
+ "frames": 41,
+ "size": [
+  480,
+  832
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e2_C12.jpg",
+   0
+  ],
+  [
+   "images/e2_C12_end.jpg",
+   40
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 57.3,
+ "gpu_seconds": 57.3,
+ "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The spoon lowers very slowly; steam curls; the lantern flickers once. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e2_C12.jpg",
+ "end": "images/e2_C12_end.jpg",
+ "cropped_from_other_orientation": false
+}

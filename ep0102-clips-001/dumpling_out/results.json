@@ -1,0 +1,1393 @@
+[
+ {
+  "id": "e1_C01",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9005,
+  "frames": 41,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C01.jpg",
+    0
+   ],
+   [
+    "images/e1_C01_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 167.2,
+  "gpu_seconds": 167.2,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He stares, frozen, as his right eye twitches twice and his lower lip starts to tremble. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C01.jpg",
+  "end": "images/e1_C01_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C21",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9010,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C21.jpg",
+    0
+   ],
+   [
+    "images/e1_C21_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 164.5,
+  "gpu_seconds": 164.5,
+  "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. Both bite into their soup dumplings at the same moment; golden soup bursts and their eyes go wide with joy. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C21.jpg",
+  "end": "images/e1_C21_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C22",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9015,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C22.jpg",
+    0
+   ],
+   [
+    "images/e1_C22_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 39.4,
+  "gpu_seconds": 39.4,
+  "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The dumplings roll and bob around them while both laugh with their heads thrown back. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C22.jpg",
+  "end": "images/e1_C22_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C23",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9020,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C23.jpg",
+    0
+   ],
+   [
+    "images/e1_C23_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 47.6,
+  "gpu_seconds": 47.6,
+  "prompt": "Lively, continuous, expressive full-body motion, constantly moving, no still moments. Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. Both run in terror toward the lens while the giant dumpling rolls after them, mouth chomping. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C23.jpg",
+  "end": "images/e1_C23_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C02",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9025,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C02.jpg",
+    0
+   ],
+   [
+    "images/e1_C02_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 67.3,
+  "gpu_seconds": 67.3,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. A warm host smile; his open hand sweeps down as he leans in toward the lens with bright, curious eyes. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C02.jpg",
+  "end": "images/e1_C02_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C03",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9030,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C03.jpg",
+    0
+   ],
+   [
+    "images/e1_C03_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 64.9,
+  "gpu_seconds": 64.9,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He taps the chopstick-mic once against his palm; on the last word one eyebrow arches, curious. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C03.jpg",
+  "end": "images/e1_C03_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C04",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9035,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C04.jpg",
+    0
+   ],
+   [
+    "images/e1_C04_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 40.2,
+  "gpu_seconds": 40.2,
+  "prompt": "Static camera, fixed framing. Exactly two people: the Uncle and Grandma. No other people. The Uncle draws one long, deep breath of steam, his shoulders rising; his eyes pop open in bliss; Grandma keeps kneading, unimpressed. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C04.jpg",
+  "end": "images/e1_C04_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C05",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9040,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C05.jpg",
+    0
+   ],
+   [
+    "images/e1_C05_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 66.5,
+  "gpu_seconds": 66.5,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes slide to the lens and his lids drop, deadpan; nothing else moves. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C05.jpg",
+  "end": "images/e1_C05_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C06",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9045,
+  "frames": 49,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C06.jpg",
+    0
+   ],
+   [
+    "images/e1_C06_end.jpg",
+    48
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 78.8,
+  "gpu_seconds": 78.8,
+  "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She keeps her face perfectly flat; her eyes rise slowly to the lens; one eyebrow lifts a hair. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C06.jpg",
+  "end": "images/e1_C06_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C07",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9050,
+  "frames": 57,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C07.jpg",
+    0
+   ],
+   [
+    "images/e1_C07_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 70.4,
+  "gpu_seconds": 70.4,
+  "prompt": "Lively, continuous, expressive full-body motion, constantly moving, no still moments. Static camera, fixed framing. No faces; only the hands or objects described are visible. The cleaver chops fast, chop-chop-chop; the amber cubes jump and settle like little gems. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C07.jpg",
+  "end": "images/e1_C07_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C08",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9055,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C08.jpg",
+    0
+   ],
+   [
+    "images/e1_C08_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 59.0,
+  "gpu_seconds": 59.0,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen slowly as he understands; his brows rise. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C08.jpg",
+  "end": "images/e1_C08_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C09",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9060,
+  "frames": 49,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C09.jpg",
+    0
+   ],
+   [
+    "images/e1_C09_end.jpg",
+    48
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 64.2,
+  "gpu_seconds": 64.2,
+  "prompt": "Static camera, fixed framing. No people in the picture. Inside the skin the amber cubes slowly melt into golden soup; the skin sags softly with the weight. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C09.jpg",
+  "end": "images/e1_C09_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C10",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9065,
+  "frames": 25,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C10.jpg",
+    0
+   ],
+   [
+    "images/e1_C10_end.jpg",
+    24
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 50.2,
+  "gpu_seconds": 50.2,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He thrusts the dumpling up beside his face, fierce and joyful. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C10.jpg",
+  "end": "images/e1_C10_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C11",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9070,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C11.jpg",
+    0
+   ],
+   [
+    "images/e1_C11_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 77.2,
+  "gpu_seconds": 77.2,
+  "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy holds still, earnest; behind him, blurred, the Uncle pops the whole dumpling into his mouth. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C11.jpg",
+  "end": "images/e1_C11_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C12",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9075,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C12.jpg",
+    0
+   ],
+   [
+    "images/e1_C12_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 42.1,
+  "gpu_seconds": 42.1,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. His cheeks swell and his face flushes from pink to red, eyes bulging. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C12.jpg",
+  "end": "images/e1_C12_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C13",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9080,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C13.jpg",
+    0
+   ],
+   [
+    "images/e1_C13_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 65.5,
+  "gpu_seconds": 65.5,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. The ribbon settles; he blinks once, deadpan. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C13.jpg",
+  "end": "images/e1_C13_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C14",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9085,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C14.jpg",
+    0
+   ],
+   [
+    "images/e1_C14_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 70.1,
+  "gpu_seconds": 70.1,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. The hand presses the ice pack to his cheek; he winces, then goes limp with relief. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C14.jpg",
+  "end": "images/e1_C14_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C15",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9090,
+  "frames": 57,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C15.jpg",
+    0
+   ],
+   [
+    "images/e1_C15_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 65.9,
+  "gpu_seconds": 65.9,
+  "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopsticks lower the dumpling gently into the spoon; it sags and wobbles. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C15.jpg",
+  "end": "images/e1_C15_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C16",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9095,
+  "frames": 57,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C16.jpg",
+    0
+   ],
+   [
+    "images/e1_C16_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 60.0,
+  "gpu_seconds": 60.0,
+  "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopstick pokes a tiny hole; a thread of steam escapes; the large hands tremble like an earthquake. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C16.jpg",
+  "end": "images/e1_C16_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C17",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9100,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C17.jpg",
+    0
+   ],
+   [
+    "images/e1_C17_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 77.2,
+  "gpu_seconds": 77.2,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. His eyes slowly open, shining with happy tears, and his smile trembles. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C17.jpg",
+  "end": "images/e1_C17_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C19",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9105,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C19.jpg",
+    0
+   ],
+   [
+    "images/e1_C19_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 60.5,
+  "gpu_seconds": 60.5,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He starts a small smile, then his eyes drop and widen. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C19.jpg",
+  "end": "images/e1_C19_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e1_C20",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9110,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e1_C20.jpg",
+    0
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 40.2,
+  "gpu_seconds": 40.2,
+  "prompt": "Static camera, fixed framing. No people in the picture. Steam curls slowly across the little carving; nothing else moves. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e1_C20.jpg",
+  "end": null,
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C01",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9115,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C01.jpg",
+    0
+   ],
+   [
+    "images/e2_C01_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 42.0,
+  "gpu_seconds": 42.0,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He freezes bent over the stool; his eyes slide slowly to the spoon pressed against his forehead. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C01.jpg",
+  "end": "images/e2_C01_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C02",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9120,
+  "frames": 49,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C02.jpg",
+    0
+   ],
+   [
+    "images/e2_C02_end.jpg",
+    48
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 92.0,
+  "gpu_seconds": 92.0,
+  "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy gives the lens one calm, deadpan look; behind him, blurred, the Uncle stays frozen mid-bend. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C02.jpg",
+  "end": "images/e2_C02_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C03",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9125,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C03.jpg",
+    0
+   ],
+   [
+    "images/e2_C03_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 57.5,
+  "gpu_seconds": 57.5,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. A warm host smile; he lifts the little book toward the lens, proud and a bit shy. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C03.jpg",
+  "end": "images/e2_C03_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C04",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9130,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C04.jpg",
+    0
+   ],
+   [
+    "images/e2_C04_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 81.9,
+  "gpu_seconds": 81.9,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He keeps the innocent face; his eyes dart sideways to check he is not watched. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C04.jpg",
+  "end": "images/e2_C04_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C05",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9135,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C05.jpg",
+    0
+   ],
+   [
+    "images/e2_C05_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 59.6,
+  "gpu_seconds": 59.6,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He tilts his head and asks, openly curious. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C05.jpg",
+  "end": "images/e2_C05_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C06",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9140,
+  "frames": 57,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C06.jpg",
+    0
+   ],
+   [
+    "images/e2_C06_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 67.3,
+  "gpu_seconds": 67.3,
+  "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. Her fingers pleat the edge round, one small fold after another, steady and unhurried. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C06.jpg",
+  "end": "images/e2_C06_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C07",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9145,
+  "frames": 57,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C07.jpg",
+    0
+   ],
+   [
+    "images/e2_C07_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 90.4,
+  "gpu_seconds": 90.4,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He tips his head back, eyes shut, in slow theatrical agony. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C07.jpg",
+  "end": "images/e2_C07_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C08",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9150,
+  "frames": 25,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C08.jpg",
+    0
+   ],
+   [
+    "images/e2_C08_end.jpg",
+    24
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 56.4,
+  "gpu_seconds": 56.4,
+  "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. Her eyes rise slowly to the lens; one eyebrow lifts a hair. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C08.jpg",
+  "end": "images/e2_C08_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C09",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9155,
+  "frames": 49,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C09.jpg",
+    0
+   ],
+   [
+    "images/e2_C09_end.jpg",
+    48
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 76.3,
+  "gpu_seconds": 76.3,
+  "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She stops; her stern face slowly softens. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C09.jpg",
+  "end": "images/e2_C09_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C10",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9160,
+  "frames": 25,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C10.jpg",
+    0
+   ],
+   [
+    "images/e2_C10_end.jpg",
+    24
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 57.5,
+  "gpu_seconds": 57.5,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen and he draws a small breath, hoping. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C10.jpg",
+  "end": "images/e2_C10_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C11",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9165,
+  "frames": 57,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C11.jpg",
+    0
+   ],
+   [
+    "images/e2_C11_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 88.0,
+  "gpu_seconds": 88.0,
+  "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. Her gaze drifts down toward the stool and her smile deepens. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C11.jpg",
+  "end": "images/e2_C11_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C12",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9170,
+  "frames": 41,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C12.jpg",
+    0
+   ],
+   [
+    "images/e2_C12_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 57.3,
+  "gpu_seconds": 57.3,
+  "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The spoon lowers very slowly; steam curls; the lantern flickers once. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C12.jpg",
+  "end": "images/e2_C12_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C13",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9175,
+  "frames": 41,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C13.jpg",
+    0
+   ],
+   [
+    "images/e2_C13_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 50.0,
+  "gpu_seconds": 50.0,
+  "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The small finger slides slowly along the first line of the page; steam curls across the paper. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C13.jpg",
+  "end": "images/e2_C13_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C14",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9180,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C14.jpg",
+    0
+   ],
+   [
+    "images/e2_C14_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 65.1,
+  "gpu_seconds": 65.1,
+  "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. A small tender smile spreads slowly across her face. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C14.jpg",
+  "end": "images/e2_C14_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C15",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9185,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C15.jpg",
+    0
+   ],
+   [
+    "images/e2_C15_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 56.8,
+  "gpu_seconds": 56.8,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He lifts his eyes to the lens, quietly certain. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C15.jpg",
+  "end": "images/e2_C15_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C16",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9190,
+  "frames": 57,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C16.jpg",
+    0
+   ],
+   [
+    "images/e2_C16_end.jpg",
+    56
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 68.2,
+  "gpu_seconds": 68.2,
+  "prompt": "Static camera, fixed framing. No faces; only the hands or objects described are visible. The hand sets the spoon down gently; a thread of steam rises from the dumpling. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C16.jpg",
+  "end": "images/e2_C16_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C17",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9195,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C17.jpg",
+    0
+   ],
+   [
+    "images/e2_C17_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 68.9,
+  "gpu_seconds": 68.9,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He trembles with effort, nose an inch from the dumpling, lips pressed tight. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C17.jpg",
+  "end": "images/e2_C17_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C18",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9200,
+  "frames": 33,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C18.jpg",
+    0
+   ],
+   [
+    "images/e2_C18_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 69.9,
+  "gpu_seconds": 69.9,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He turns his eyes to the lens, lids dropping, deadpan. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C18.jpg",
+  "end": "images/e2_C18_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C19",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9205,
+  "frames": 49,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C19.jpg",
+    0
+   ],
+   [
+    "images/e2_C19_end.jpg",
+    48
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 79.9,
+  "gpu_seconds": 79.9,
+  "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She holds the point; her secret smile slowly grows. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C19.jpg",
+  "end": "images/e2_C19_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C20",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9210,
+  "frames": 25,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C20.jpg",
+    0
+   ],
+   [
+    "images/e2_C20_end.jpg",
+    24
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 58.8,
+  "gpu_seconds": 58.8,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. He pumps his fist once, fierce and joyful. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C20.jpg",
+  "end": "images/e2_C20_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C21",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9215,
+  "frames": 41,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C21.jpg",
+    0
+   ],
+   [
+    "images/e2_C21_end.jpg",
+    40
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 68.7,
+  "gpu_seconds": 68.7,
+  "prompt": "Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy raises one eyebrow at the lens; behind him the blurred Uncle turns to the right. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C21.jpg",
+  "end": "images/e2_C21_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C22",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9220,
+  "frames": 25,
+  "size": [
+   576,
+   1024
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C22.jpg",
+    0
+   ],
+   [
+    "images/e2_C22_end.jpg",
+    24
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 60.6,
+  "gpu_seconds": 60.6,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He takes a quiet breath and lifts his eyes to the lens; the ribbon stirs. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C22.jpg",
+  "end": "images/e2_C22_end.jpg",
+  "cropped_from_other_orientation": false
+ },
+ {
+  "id": "e2_C23",
+  "orientation": "portrait",
+  "backend": "ltx98d",
+  "seed": 9225,
+  "frames": 33,
+  "size": [
+   480,
+   832
+  ],
+  "steps": 8,
+  "keyframes": [
+   [
+    "images/e2_C23.jpg",
+    0
+   ],
+   [
+    "images/e2_C23_end.jpg",
+    32
+   ]
+  ],
+  "gen_fps": 12.0,
+  "status": "ok",
+  "seconds": 43.4,
+  "gpu_seconds": 43.4,
+  "prompt": "Static camera, fixed framing. Exactly one person: the Uncle. No other people. One tiny puff of steam from the Uncle's ear; the camel blinks slowly. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+  "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+  "start": "images/e2_C23.jpg",
+  "end": "images/e2_C23_end.jpg",
+  "cropped_from_other_orientation": false
+ }
+]

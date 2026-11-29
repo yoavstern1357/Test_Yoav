@@ -1,0 +1,27 @@
+{
+ "id": "e1_C20",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9110,
+ "frames": 33,
+ "size": [
+  480,
+  832
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e1_C20.jpg",
+   0
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 40.2,
+ "gpu_seconds": 40.2,
+ "prompt": "Static camera, fixed framing. No people in the picture. Steam curls slowly across the little carving; nothing else moves. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e1_C20.jpg",
+ "end": null,
+ "cropped_from_other_orientation": false
+}

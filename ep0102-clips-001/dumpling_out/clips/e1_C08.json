@@ -1,0 +1,31 @@
+{
+ "id": "e1_C08",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9055,
+ "frames": 33,
+ "size": [
+  576,
+  1024
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e1_C08.jpg",
+   0
+  ],
+  [
+   "images/e1_C08_end.jpg",
+   32
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 59.0,
+ "gpu_seconds": 59.0,
+ "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen slowly as he understands; his brows rise. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e1_C08.jpg",
+ "end": "images/e1_C08_end.jpg",
+ "cropped_from_other_orientation": false
+}

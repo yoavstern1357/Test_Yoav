@@ -1,0 +1,1133 @@
+[{"stream_name":"stderr","time":8.952104092999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.952150632,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.952154658,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.952157146,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.592483278,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.592518908,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.592522614,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.592526006,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.873906358,"data":"Kaggle\n"}
+,{"stream_name":"stdout","time":10.873939087,"data":"GPU 0: Tesla T4 (UUID: GPU-14ebac94-6be4-fb19-0217-32af71264eb8)\n"}
+,{"stream_name":"stdout","time":10.873943858,"data":"GPU 1: Tesla T4 (UUID: GPU-530a7d79-f115-13e3-8710-cd9493a05e3b)\n"}
+,{"stream_name":"stdout","time":10.873947533,"data":"\n"}
+,{"stream_name":"stdout","time":43.346240912,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":43.346294994,"data":"bigframes 2.51.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":43.346301371,"data":"ydata-profiling 4.18.4 requires numpy\u003c2.4,\u003e=1.22, but you have numpy 2.5.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.346306674,"data":"dopamine-rl 4.1.2 requires gym\u003c=0.25.2, but you have gym 0.26.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.346311558,"data":"moviepy 1.0.3 requires decorator\u003c5.0,\u003e=4.0.2, but you have decorator 5.3.1 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.346322193,"data":"ydf 0.15.0 requires protobuf\u003c7.0.0,\u003e=5.29.1, but you have protobuf 7.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.346325896,"data":"numba 0.61.2 requires numpy\u003c2.3,\u003e=1.24, but you have numpy 2.5.5 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":43.34632915,"data":"gradio 6.30.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":43.747044141,"data":"\u001b[0mFilesystem      Size  Used Avail Use% Mounted on\r\n"}
+,{"stream_name":"stdout","time":43.747080159,"data":"overlay         8.0T  5.6T  2.5T  70% /\r\n"}
+,{"stream_name":"stdout","time":43.747086846,"data":"/dev/loop2       20G  244K   20G   1% /kaggle/working\r\n"}
+,{"stream_name":"stderr","time":64.440481458,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stderr","time":64.440537652,"data":"\n"}
+,{"stream_name":"stderr","time":64.440544314,"data":"Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\n"}
+,{"stream_name":"stdout","time":72.446899476,"data":"diffusers 0.43.0 | torch 2.11.0+cu130 | cuda True | gpus 2\n"}
+,{"stream_name":"stdout","time":72.481533617,"data":"Writing generate_clips.py\n"}
+,{"stream_name":"stdout","time":72.497433818,"data":"Writing postprocess.py\n"}
+,{"stream_name":"stdout","time":73.043790565,"data":"inputs: /kaggle/input/datasets/thedumplingboy/dumpling-input-ep0102-clips-001\n"}
+,{"stream_name":"stdout","time":73.696390059,"data":"09:11:57 45 clips (0 already done)\r\n"}
+,{"stream_name":"stdout","time":73.696436937,"data":"  e1_C01                       ltx98d  480x832 41f steps=8 seed=9005 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696442818,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He stares, frozen, as his right eye twitches twice and his low\r\n"}
+,{"stream_name":"stdout","time":73.696447032,"data":"  e1_C21                       ltx98d  480x832 33f steps=8 seed=9010 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696451054,"data":"      Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. Both bite into their soup dumplings at the same mo\r\n"}
+,{"stream_name":"stdout","time":73.696455298,"data":"  e1_C22                       ltx98d  480x832 33f steps=8 seed=9015 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696459114,"data":"      Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The dumplings roll and bob around them while both \r\n"}
+,{"stream_name":"stdout","time":73.696462984,"data":"  e1_C23                       ltx98d  480x832 33f steps=8 seed=9020 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696466716,"data":"      Lively, continuous, expressive full-body motion, constantly moving, no still moments. Static camera, fixed framing. Exactly two people: the \r\n"}
+,{"stream_name":"stdout","time":73.696470584,"data":"  e1_C02                       ltx98d  576x1024 41f steps=8 seed=9025 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696474212,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. A warm host smile; his open hand sweeps down as he leans in towa\r\n"}
+,{"stream_name":"stdout","time":73.696478196,"data":"  e1_C03                       ltx98d  576x1024 33f steps=8 seed=9030 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696481924,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. He taps the chopstick-mic once against his palm; on the last wor\r\n"}
+,{"stream_name":"stdout","time":73.696486017,"data":"  e1_C04                       ltx98d  480x832 33f steps=8 seed=9035 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696489939,"data":"      Static camera, fixed framing. Exactly two people: the Uncle and Grandma. No other people. The Uncle draws one long, deep breath of steam, hi\r\n"}
+,{"stream_name":"stdout","time":73.696494033,"data":"  e1_C05                       ltx98d  576x1024 33f steps=8 seed=9040 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69649784,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes slide to the lens and his lids drop, deadpan; nothing e\r\n"}
+,{"stream_name":"stdout","time":73.696503729,"data":"  e1_C06                       ltx98d  576x1024 49f steps=8 seed=9045 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696507502,"data":"      Static camera, fixed framing. Exactly one person: Grandma. No other people. She keeps her face perfectly flat; her eyes rise slowly to the l\r\n"}
+,{"stream_name":"stdout","time":73.696511454,"data":"  e1_C07                       ltx98d  480x832 57f steps=8 seed=9050 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69651533,"data":"      Lively, continuous, expressive full-body motion, constantly moving, no still moments. Static camera, fixed framing. No faces; only the hands\r\n"}
+,{"stream_name":"stdout","time":73.696531211,"data":"  e1_C08                       ltx98d  576x1024 33f steps=8 seed=9055 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696535309,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen slowly as he understands; his brows rise. Mouth g\r\n"}
+,{"stream_name":"stdout","time":73.696539266,"data":"  e1_C09                       ltx98d  480x832 49f steps=8 seed=9060 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69654283,"data":"      Static camera, fixed framing. No people in the picture. Inside the skin the amber cubes slowly melt into golden soup; the skin sags softly w\r\n"}
+,{"stream_name":"stdout","time":73.696546799,"data":"  e1_C10                       ltx98d  576x1024 25f steps=8 seed=9065 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696550558,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He thrusts the dumpling up beside his face, fierce and joyful.\r\n"}
+,{"stream_name":"stdout","time":73.69655444200001,"data":"  e1_C11                       ltx98d  576x1024 41f steps=8 seed=9070 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696558148,"data":"      Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy holds still, earnest; behind him, blurred,\r\n"}
+,{"stream_name":"stdout","time":73.696562068,"data":"  e1_C12                       ltx98d  480x832 33f steps=8 seed=9075 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696565744,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. His cheeks swell and his face flushes from pink to red, eyes b\r\n"}
+,{"stream_name":"stdout","time":73.69656964,"data":"  e1_C13                       ltx98d  576x1024 33f steps=8 seed=9080 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696573289,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. The ribbon settles; he blinks once, deadpan. Mouth gently closed\r\n"}
+,{"stream_name":"stdout","time":73.696577194,"data":"  e1_C14                       ltx98d  576x1024 41f steps=8 seed=9085 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696581502,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. The hand presses the ice pack to his cheek; he winces, then go\r\n"}
+,{"stream_name":"stdout","time":73.696585526,"data":"  e1_C15                       ltx98d  480x832 57f steps=8 seed=9090 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69658916,"data":"      Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopsticks lower the dumpling gently into the s\r\n"}
+,{"stream_name":"stdout","time":73.696593257,"data":"  e1_C16                       ltx98d  480x832 57f steps=8 seed=9095 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696596839,"data":"      Static camera, fixed framing. No faces; only the hands or objects described are visible. The chopstick pokes a tiny hole; a thread of steam \r\n"}
+,{"stream_name":"stdout","time":73.696600756,"data":"  e1_C17                       ltx98d  576x1024 41f steps=8 seed=9100 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696604478,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. His eyes slowly open, shining with happy tears, and his smile \r\n"}
+,{"stream_name":"stdout","time":73.696608436,"data":"  e1_C19                       ltx98d  576x1024 33f steps=8 seed=9105 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69661639,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. He starts a small smile, then his eyes drop and widen. Mouth gen\r\n"}
+,{"stream_name":"stdout","time":73.69662042,"data":"  e1_C20                       ltx98d  480x832 33f steps=8 seed=9110 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696624548,"data":"      Static camera, fixed framing. No people in the picture. Steam curls slowly across the little carving; nothing else moves. soft watercolor an\r\n"}
+,{"stream_name":"stdout","time":73.696628438,"data":"  e2_C01                       ltx98d  480x832 33f steps=8 seed=9115 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69663211,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He freezes bent over the stool; his eyes slide slowly to the s\r\n"}
+,{"stream_name":"stdout","time":73.696635963,"data":"  e2_C02                       ltx98d  576x1024 49f steps=8 seed=9120 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696639947,"data":"      Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy gives the lens one calm, deadpan look; beh\r\n"}
+,{"stream_name":"stdout","time":73.69664375,"data":"  e2_C03                       ltx98d  576x1024 33f steps=8 seed=9125 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696648935,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. A warm host smile; he lifts the little book toward the lens, pro\r\n"}
+,{"stream_name":"stdout","time":73.696653044,"data":"  e2_C04                       ltx98d  576x1024 41f steps=8 seed=9130 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696656538,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He keeps the innocent face; his eyes dart sideways to check he\r\n"}
+,{"stream_name":"stdout","time":73.696660534,"data":"  e2_C05                       ltx98d  576x1024 33f steps=8 seed=9135 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696664242,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. He tilts his head and asks, openly curious. Mouth gently closed,\r\n"}
+,{"stream_name":"stdout","time":73.696667991,"data":"  e2_C06                       ltx98d  480x832 57f steps=8 seed=9140 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696671714,"data":"      Static camera, fixed framing. No faces; only the hands or objects described are visible. Her fingers pleat the edge round, one small fold af\r\n"}
+,{"stream_name":"stdout","time":73.6966756,"data":"  e2_C07                       ltx98d  576x1024 57f steps=8 seed=9145 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696679304,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He tips his head back, eyes shut, in slow theatrical agony. Mo\r\n"}
+,{"stream_name":"stdout","time":73.696683194,"data":"  e2_C08                       ltx98d  576x1024 25f steps=8 seed=9150 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696687006,"data":"      Static camera, fixed framing. Exactly one person: Grandma. No other people. Her eyes rise slowly to the lens; one eyebrow lifts a hair. Mout\r\n"}
+,{"stream_name":"stdout","time":73.696690984,"data":"  e2_C09                       ltx98d  576x1024 49f steps=8 seed=9155 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696694662,"data":"      Static camera, fixed framing. Exactly one person: Grandma. No other people. She stops; her stern face slowly softens. Mouth gently closed, n\r\n"}
+,{"stream_name":"stdout","time":73.69670299,"data":"  e2_C10                       ltx98d  576x1024 25f steps=8 seed=9160 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696707194,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. His eyes widen and he draws a small breath, hoping. Mouth gently\r\n"}
+,{"stream_name":"stdout","time":73.696711057,"data":"  e2_C11                       ltx98d  576x1024 57f steps=8 seed=9165 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69671463,"data":"      Static camera, fixed framing. Exactly one person: Grandma. No other people. Her gaze drifts down toward the stool and her smile deepens. Mou\r\n"}
+,{"stream_name":"stdout","time":73.696719113,"data":"  e2_C12                       ltx98d  480x832 41f steps=8 seed=9170 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696722896,"data":"      Static camera, fixed framing. No faces; only the hands or objects described are visible. The spoon lowers very slowly; steam curls; the lant\r\n"}
+,{"stream_name":"stdout","time":73.696726585,"data":"  e2_C13                       ltx98d  480x832 41f steps=8 seed=9175 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696730018,"data":"      Static camera, fixed framing. No faces; only the hands or objects described are visible. The small finger slides slowly along the first line\r\n"}
+,{"stream_name":"stdout","time":73.696733756,"data":"  e2_C14                       ltx98d  576x1024 33f steps=8 seed=9180 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.69673731,"data":"      Static camera, fixed framing. Exactly one person: Grandma. No other people. A small tender smile spreads slowly across her face. Mouth gentl\r\n"}
+,{"stream_name":"stdout","time":73.696741244,"data":"  e2_C15                       ltx98d  576x1024 33f steps=8 seed=9185 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696744894,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. He lifts his eyes to the lens, quietly certain. Mouth gently clo\r\n"}
+,{"stream_name":"stdout","time":73.696748831,"data":"  e2_C16                       ltx98d  480x832 57f steps=8 seed=9190 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696752346,"data":"      Static camera, fixed framing. No faces; only the hands or objects described are visible. The hand sets the spoon down gently; a thread of st\r\n"}
+,{"stream_name":"stdout","time":73.696756257,"data":"  e2_C17                       ltx98d  576x1024 41f steps=8 seed=9195 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696759606,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He trembles with effort, nose an inch from the dumpling, lips \r\n"}
+,{"stream_name":"stdout","time":73.696763542,"data":"  e2_C18                       ltx98d  576x1024 33f steps=8 seed=9200 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696767314,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. He turns his eyes to the lens, lids dropping, deadpan. Mouth gen\r\n"}
+,{"stream_name":"stdout","time":73.696771278,"data":"  e2_C19                       ltx98d  576x1024 49f steps=8 seed=9205 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696774956,"data":"      Static camera, fixed framing. Exactly one person: Grandma. No other people. She holds the point; her secret smile slowly grows. Mouth gently\r\n"}
+,{"stream_name":"stdout","time":73.696779092,"data":"  e2_C20                       ltx98d  576x1024 25f steps=8 seed=9210 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696787448,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. He pumps his fist once, fierce and joyful. Mouth gently closed\r\n"}
+,{"stream_name":"stdout","time":73.696791438,"data":"  e2_C21                       ltx98d  576x1024 41f steps=8 seed=9215 ~1 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696794821,"data":"      Static camera, fixed framing. Exactly two people: the Boy and the Uncle. No other people. The Boy raises one eyebrow at the lens; behind him\r\n"}
+,{"stream_name":"stdout","time":73.696798954,"data":"  e2_C22                       ltx98d  576x1024 25f steps=8 seed=9220 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696802219,"data":"      Static camera, fixed framing. Exactly one person: the Boy. No other people. He takes a quiet breath and lifts his eyes to the lens; the ribb\r\n"}
+,{"stream_name":"stdout","time":73.696805803,"data":"  e2_C23                       ltx98d  480x832 33f steps=8 seed=9225 ~0 min on a T4 (estimate)\r\n"}
+,{"stream_name":"stdout","time":73.696809411,"data":"      Static camera, fixed framing. Exactly one person: the Uncle. No other people. One tiny puff of steam from the Uncle's ear; the camel blinks \r\n"}
+,{"stream_name":"stdout","time":73.696813244,"data":"09:11:57 estimated remaining GPU time: 28 min (one T4; halve it with 2 GPUs). Measured on a Kaggle T4 (97 frames 480x832): ltx 105 s, ltx98d 71 s, fastwan about 300 s; model load 1.5-3 min per session.\r\n"}
+,{"stream_name":"stdout","time":74.077391566,"data":"09:11:57 2 GPUs: starting 2 workers\r\n"}
+,{"stream_name":"stdout","time":74.230330178,"data":"[gpu1] 09:11:57 worker 2/2: 22 clips to do\r\n"}
+,{"stream_name":"stdout","time":74.230363582,"data":"[gpu0] 09:11:57 worker 1/2: 23 clips to do\r\n"}
+,{"stream_name":"stdout","time":76.116125594,"data":"[gpu1] 09:11:59 backend ltx model=Lightricks/LTX-Video-0.9.8-13B-distilled dtype=torch.float16 gpu=Tesla T4\r\n"}
+,{"stream_name":"stdout","time":76.116158499,"data":"[gpu0] 09:11:59 backend ltx model=Lightricks/LTX-Video-0.9.8-13B-distilled dtype=torch.float16 gpu=Tesla T4\r\n"}
+,{"stream_name":"stdout","time":78.549840507,"data":"[gpu1] Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\r\n"}
+,{"stream_name":"stdout","time":78.600659204,"data":"[gpu0] Disabling torchao because diffusers requires `torchao\u003e=0.15.0` but found version 0.10.0. Upgrade it with `pip install -U 'torchao\u003e=0.15.0'`.\r\n"}
+,{"stream_name":"stdout","time":89.380755623,"data":"[gpu1] /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\r\n"}
+,{"stream_name":"stdout","time":89.380796621,"data":"[gpu1]   deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\r\n"}
+,{"stream_name":"stdout","time":89.380803647,"data":"[gpu0] /usr/local/lib/python3.13/dist-packages/diffusers/utils/deprecation_utils.py:23: FutureWarning: `torch_dtype` is deprecated and will be removed in version 1.0.0. Please use `dtype` instead.\r\n"}
+,{"stream_name":"stdout","time":89.380809609,"data":"[gpu0]   deprecate(\"torch_dtype\", \"1.0.0\", _TORCH_DTYPE_DEPRECATION_MESSAGE)\r\n"}
+,{"stream_name":"stdout","time":89.785464961,"data":"[gpu0] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":89.785492639,"data":"[gpu1] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\r\n"}
+,{"stream_name":"stdout","time":89.887471944,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":89.939510656,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":90.040663228,"data":"[gpu0] Fetching 24 files:   0%|          | 0/24 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":90.091730045,"data":"[gpu1] Fetching 24 files:   0%|          | 0/24 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":90.142581338,"data":"[gpu0] Fetching 24 files:   8%|▊         | 2/24 [00:00\u003c00:01, 14.70it/s]\r\n"}
+,{"stream_name":"stdout","time":90.244497039,"data":"[gpu1] Fetching 24 files:  12%|█▎        | 3/24 [00:00\u003c00:00, 21.62it/s]\r\n"}
+,{"stream_name":"stdout","time":109.795023845,"data":"[gpu0] Fetching 24 files:  25%|██▌       | 6/24 [00:00\u003c00:00, 27.33it/s]\r\n"}
+,{"stream_name":"stdout","time":109.943200753,"data":"[gpu1] Fetching 24 files:  29%|██▉       | 7/24 [00:00\u003c00:00, 24.61it/s]\r\n"}
+,{"stream_name":"stdout","time":128.673025381,"data":"[gpu1] Fetching 24 files:  29%|██▉       | 7/24 [00:19\u003c00:00, 24.61it/s]\r\n"}
+,{"stream_name":"stdout","time":128.738580348,"data":"[gpu0] Fetching 24 files:  29%|██▉       | 7/24 [00:19\u003c00:00, 27.33it/s]\r\n"}
+,{"stream_name":"stdout","time":176.742025551,"data":"[gpu0] Fetching 24 files:  33%|███▎      | 8/24 [00:38\u003c01:47,  6.70s/it]\r\n"}
+,{"stream_name":"stdout","time":176.742105269,"data":"[gpu1] Fetching 24 files:  33%|███▎      | 8/24 [00:38\u003c01:57,  7.33s/it]\r\n"}
+,{"stream_name":"stdout","time":176.893078339,"data":"[gpu0] Fetching 24 files:  38%|███▊      | 9/24 [01:26\u003c03:43, 14.89s/it]\r\n"}
+,{"stream_name":"stdout","time":176.893106569,"data":"[gpu1] Fetching 24 files:  38%|███▊      | 9/24 [01:26\u003c04:00, 16.01s/it]\r\n"}
+,{"stream_name":"stdout","time":189.854662621,"data":"[gpu0] Fetching 24 files:  71%|███████   | 17/24 [01:26\u003c00:32,  4.57s/it]\r\n"}
+,{"stream_name":"stdout","time":189.961645863,"data":"[gpu1] Fetching 24 files:  71%|███████   | 17/24 [01:26\u003c00:32,  4.67s/it]\r\n"}
+,{"stream_name":"stdout","time":225.550655731,"data":"[gpu1] Fetching 24 files:  75%|███████▌  | 18/24 [01:40\u003c00:28,  4.67s/it]\r\n"}
+,{"stream_name":"stdout","time":225.576824809,"data":"[gpu0] Fetching 24 files:  75%|███████▌  | 18/24 [01:39\u003c00:27,  4.57s/it]\r\n"}
+,{"stream_name":"stdout","time":233.269961145,"data":"[gpu0] Fetching 24 files:  79%|███████▉  | 19/24 [02:15\u003c00:42,  8.50s/it]\r\n"}
+,{"stream_name":"stdout","time":233.269997383,"data":"[gpu1] Fetching 24 files:  79%|███████▉  | 19/24 [02:15\u003c00:43,  8.64s/it]\r\n"}
+,{"stream_name":"stdout","time":249.903832817,"data":"[gpu0] Fetching 24 files:  83%|████████▎ | 20/24 [02:23\u003c00:33,  8.40s/it]\r\n"}
+,{"stream_name":"stdout","time":249.968508441,"data":"[gpu1] Fetching 24 files:  83%|████████▎ | 20/24 [02:23\u003c00:34,  8.53s/it]\r\n"}
+,{"stream_name":"stdout","time":299.737479075,"data":"[gpu0] Fetching 24 files:  83%|████████▎ | 20/24 [02:39\u003c00:33,  8.40s/it]\r\n"}
+,{"stream_name":"stdout","time":299.737633359,"data":"[gpu0] Fetching 24 files:  88%|████████▊ | 21/24 [03:29\u003c00:51, 17.15s/it]\r\n"}
+,{"stream_name":"stdout","time":299.737645817,"data":"[gpu0] Fetching 24 files: 100%|██████████| 24/24 [03:29\u003c00:00,  8.74s/it]\r\n"}
+,{"stream_name":"stdout","time":299.73765098,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":299.737655192,"data":"[gpu1] Fetching 24 files:  83%|████████▎ | 20/24 [02:40\u003c00:34,  8.53s/it]\r\n"}
+,{"stream_name":"stdout","time":299.784552933,"data":"[gpu1] Fetching 24 files:  88%|████████▊ | 21/24 [03:29\u003c00:52, 17.38s/it]\r\n"}
+,{"stream_name":"stdout","time":299.784578291,"data":"[gpu1] Fetching 24 files: 100%|██████████| 24/24 [03:29\u003c00:00,  8.74s/it]\r\n"}
+,{"stream_name":"stdout","time":299.784583901,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":300.086314816,"data":"[gpu0] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":300.086343418,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":300.137257667,"data":"[gpu1] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":300.137297436,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":301.6630598,"data":"[gpu1] Loading weights:   0%|          | 0/219 [00:00\u003c?, ?it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":301.663091698,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":301.663100343,"data":"[gpu0] Loading weights:   0%|          | 0/219 [00:00\u003c?, ?it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":301.663104623,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":304.254606471,"data":"[gpu0] Loading weights:   0%|          | 1/219 [00:01\u003c05:37,  1.55s/it]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":304.254641259,"data":"[gpu1] Loading weights:   0%|          | 1/219 [00:01\u003c05:34,  1.54s/it]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":304.254648602,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":304.254654276,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":306.445023635,"data":"[gpu0] Loading weights:   3%|▎         | 7/219 [00:04\u003c01:56,  1.82it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":306.445055262,"data":"[gpu1] Loading weights:   3%|▎         | 7/219 [00:04\u003c01:56,  1.82it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":306.445060138,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":306.445063693,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":308.989265702,"data":"[gpu0] Loading weights:   7%|▋         | 16/219 [00:06\u003c01:11,  2.86it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":308.989332324,"data":"[gpu1] Loading weights:   7%|▋         | 16/219 [00:06\u003c01:10,  2.86it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":308.989341495,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":308.989357759,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":309.141900227,"data":"[gpu1] Loading weights:  11%|█▏        | 25/219 [00:08\u003c01:01,  3.15it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":309.141931352,"data":"[gpu0] Loading weights:  11%|█▏        | 25/219 [00:08\u003c01:01,  3.15it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":309.141936335,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":309.141940631,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":311.175730848,"data":"[gpu1] Loading weights:  12%|█▏        | 26/219 [00:09\u003c00:58,  3.27it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":311.175765583,"data":"[gpu0] Loading weights:  12%|█▏        | 26/219 [00:09\u003c00:59,  3.27it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":311.175771859,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":311.17577632,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":313.157214285,"data":"[gpu0] Loading weights:  16%|█▌        | 34/219 [00:11\u003c00:51,  3.57it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":313.157247247,"data":"[gpu1] Loading weights:  16%|█▌        | 34/219 [00:11\u003c00:51,  3.57it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":313.157266153,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":313.157269149,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":314.326029329,"data":"[gpu1] Loading weights:  20%|█▉        | 43/219 [00:13\u003c00:45,  3.90it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":314.326062932,"data":"[gpu0] Loading weights:  20%|█▉        | 43/219 [00:13\u003c00:45,  3.90it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":314.326068567,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":314.32607265,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":314.987193018,"data":"[gpu1] Loading weights:  24%|██▎       | 52/219 [00:14\u003c00:34,  4.82it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":315.038314008,"data":"[gpu0] Loading weights:  24%|██▎       | 52/219 [00:14\u003c00:34,  4.82it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":315.038353094,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":315.03835748,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":316.869600284,"data":"[gpu0] Loading weights:  26%|██▋       | 58/219 [00:14\u003c00:29,  5.43it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":316.869635304,"data":"[gpu1] Loading weights:  26%|██▋       | 58/219 [00:14\u003c00:29,  5.43it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":316.8696429,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":316.86964868,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":317.021951825,"data":"[gpu1] Loading weights:  28%|██▊       | 61/219 [00:16\u003c00:40,  3.95it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":317.021985134,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":317.021992471,"data":"[gpu0] Loading weights:  28%|██▊       | 61/219 [00:16\u003c00:40,  3.95it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":317.021999922,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":317.226044199,"data":"[gpu1] Loading weights:  28%|██▊       | 62/219 [00:16\u003c00:38,  4.06it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":317.226078493,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":317.226085398,"data":"[gpu0] Loading weights:  28%|██▊       | 62/219 [00:16\u003c00:38,  4.06it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":317.226091819,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":319.461961967,"data":"[gpu1] Loading weights:  31%|███       | 68/219 [00:17\u003c00:24,  6.06it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":319.462004746,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":319.462010962,"data":"[gpu0] Loading weights:  31%|███       | 68/219 [00:17\u003c00:24,  6.06it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":319.462016392,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":319.613955574,"data":"[gpu1] Loading weights:  32%|███▏      | 70/219 [00:19\u003c00:46,  3.21it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":319.613989799,"data":"[gpu0] Loading weights:  32%|███▏      | 70/219 [00:19\u003c00:46,  3.21it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":319.613997266,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":319.614003038,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":321.797799154,"data":"[gpu0] Loading weights:  33%|███▎      | 72/219 [00:19\u003c00:39,  3.70it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":321.797828484,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":321.797834259,"data":"[gpu1] Loading weights:  33%|███▎      | 72/219 [00:19\u003c00:39,  3.70it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":321.797839326,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":321.95083941,"data":"[gpu0] Loading weights:  36%|███▌      | 79/219 [00:21\u003c00:40,  3.45it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":321.95089033,"data":"[gpu1] Loading weights:  36%|███▌      | 79/219 [00:21\u003c00:40,  3.45it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":321.950920821,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":321.950927051,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":324.243420691,"data":"[gpu1] Loading weights:  37%|███▋      | 80/219 [00:21\u003c00:38,  3.59it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":324.243449045,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":324.243453428,"data":"[gpu0] Loading weights:  37%|███▋      | 80/219 [00:21\u003c00:38,  3.59it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":324.243457536,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":324.549495395,"data":"[gpu1] Loading weights:  40%|████      | 88/219 [00:24\u003c00:36,  3.56it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":324.549550998,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":324.549557228,"data":"[gpu0] Loading weights:  40%|████      | 88/219 [00:24\u003c00:36,  3.56it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":324.549561956,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":326.584905492,"data":"[gpu1] Loading weights:  41%|████      | 89/219 [00:24\u003c00:36,  3.54it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":326.584961745,"data":"[gpu0] Loading weights:  41%|████      | 89/219 [00:24\u003c00:36,  3.54it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":326.584969199,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":326.584974801,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":326.738230894,"data":"[gpu0] Loading weights:  44%|████▍     | 97/219 [00:26\u003c00:32,  3.73it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":326.738263053,"data":"[gpu1] Loading weights:  44%|████▍     | 97/219 [00:26\u003c00:32,  3.73it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":326.73826856,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":326.738272355,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":329.025841129,"data":"[gpu0] Loading weights:  45%|████▍     | 98/219 [00:26\u003c00:31,  3.86it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":329.025876409,"data":"[gpu1] Loading weights:  45%|████▍     | 98/219 [00:26\u003c00:31,  3.86it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":329.025883546,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":329.025888701,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":329.229725914,"data":"[gpu1] Loading weights:  48%|████▊     | 106/219 [00:28\u003c00:30,  3.68it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":329.229757664,"data":"[gpu0] Loading weights:  48%|████▊     | 106/219 [00:28\u003c00:30,  3.68it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":329.229763132,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":329.229766902,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":331.712935257,"data":"[gpu1] Loading weights:  49%|████▉     | 107/219 [00:29\u003c00:29,  3.74it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":331.712991616,"data":"[gpu0] Loading weights:  49%|████▉     | 107/219 [00:29\u003c00:29,  3.74it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":331.713016169,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":331.713021418,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":333.756314375,"data":"[gpu1] Loading weights:  53%|█████▎    | 115/219 [00:31\u003c00:29,  3.58it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":333.75636662,"data":"[gpu0] Loading weights:  53%|█████▎    | 115/219 [00:31\u003c00:29,  3.58it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":333.756386106,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":333.756392257,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":334.061580569,"data":"[gpu1] Loading weights:  57%|█████▋    | 124/219 [00:33\u003c00:25,  3.78it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":334.061634073,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":334.061641633,"data":"[gpu0] Loading weights:  57%|█████▋    | 124/219 [00:33\u003c00:25,  3.78it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":334.061648665,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":336.399052993,"data":"[gpu0] Loading weights:  57%|█████▋    | 125/219 [00:33\u003c00:24,  3.76it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":336.399105494,"data":"[gpu1] Loading weights:  57%|█████▋    | 125/219 [00:33\u003c00:24,  3.76it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":336.39910946,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":336.399111799,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":338.73598990200003,"data":"[gpu1] Loading weights:  61%|██████    | 133/219 [00:36\u003c00:23,  3.61it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":338.736022161,"data":"[gpu0] Loading weights:  61%|██████    | 133/219 [00:36\u003c00:23,  3.61it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":338.736028012,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":338.736032194,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":341.073503441,"data":"[gpu1] Loading weights:  65%|██████▍   | 142/219 [00:38\u003c00:20,  3.69it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":341.073551052,"data":"[gpu0] Loading weights:  65%|██████▍   | 142/219 [00:38\u003c00:20,  3.69it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":341.073556687,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":341.073560179,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":343.559665375,"data":"[gpu1] Loading weights:  69%|██████▉   | 151/219 [00:40\u003c00:18,  3.75it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":343.559701236,"data":"[gpu0] Loading weights:  69%|██████▉   | 151/219 [00:40\u003c00:18,  3.75it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":343.559707645,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":343.55971211,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":345.288131794,"data":"[gpu1] Loading weights:  73%|███████▎  | 160/219 [00:43\u003c00:15,  3.71it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":345.288162329,"data":"[gpu0] Loading weights:  73%|███████▎  | 160/219 [00:43\u003c00:15,  3.71it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":345.288167781,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":345.288171331,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":346.253083962,"data":"[gpu1] Loading weights:  77%|███████▋  | 169/219 [00:45\u003c00:12,  4.11it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":346.253122161,"data":"[gpu0] Loading weights:  77%|███████▋  | 169/219 [00:45\u003c00:12,  4.11it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":346.253129025,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":346.25313423,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":347.984163215,"data":"[gpu1] Loading weights:  78%|███████▊  | 170/219 [00:46\u003c00:13,  3.58it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":347.984288874,"data":"[gpu0] Loading weights:  78%|███████▊  | 170/219 [00:46\u003c00:13,  3.58it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":347.984318418,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":347.98432599,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":348.545700351,"data":"[gpu1] Loading weights:  81%|████████▏ | 178/219 [00:47\u003c00:10,  3.87it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":348.54573325,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":348.545738466,"data":"[gpu0] Loading weights:  81%|████████▏ | 178/219 [00:47\u003c00:10,  3.87it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":348.545743582,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":350.631006463,"data":"[gpu0] Loading weights:  82%|████████▏ | 179/219 [00:48\u003c00:10,  3.65it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":350.631048726,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":350.631055798,"data":"[gpu1] Loading weights:  82%|████████▏ | 179/219 [00:48\u003c00:10,  3.65it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":350.631062897,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":350.78371088,"data":"[gpu0] Loading weights:  85%|████████▌ | 187/219 [00:50\u003c00:08,  3.71it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":350.783758448,"data":"[gpu1] Loading weights:  85%|████████▌ | 187/219 [00:50\u003c00:08,  3.71it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":350.783763994,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":350.78376763,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":353.224956984,"data":"[gpu1] Loading weights:  86%|████████▌ | 188/219 [00:50\u003c00:08,  3.81it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":353.225016133,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":353.225021709,"data":"[gpu0] Loading weights:  86%|████████▌ | 188/219 [00:50\u003c00:08,  3.81it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":353.225026668,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":355.515827118,"data":"[gpu1] Loading weights:  89%|████████▉ | 196/219 [00:53\u003c00:06,  3.57it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":355.515871358,"data":"[gpu0] Loading weights:  89%|████████▉ | 196/219 [00:53\u003c00:06,  3.57it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":355.515875897,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":355.515878757,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":355.766776518,"data":"[gpu0] Loading weights:  94%|█████████▎| 205/219 [00:55\u003c00:03,  3.70it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":355.766811564,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":355.766817947,"data":"[gpu1] Loading weights:  94%|█████████▎| 205/219 [00:55\u003c00:03,  3.70it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":355.766824116,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":357.694784117,"data":"[gpu1] Loading weights:  94%|█████████▍| 206/219 [00:55\u003c00:03,  3.74it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":357.694827805,"data":"[gpu0] Loading weights:  94%|█████████▍| 206/219 [00:55\u003c00:03,  3.74it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":357.694833122,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":357.694836543,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":357.999447123,"data":"[gpu0] Loading weights:  98%|█████████▊| 214/219 [00:57\u003c00:01,  3.88it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":357.999477571,"data":"[gpu1] Loading weights:  98%|█████████▊| 214/219 [00:57\u003c00:01,  3.87it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":357.999499954,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":357.999502875,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":358.965297865,"data":"[gpu1] Loading weights:  98%|█████████▊| 215/219 [00:57\u003c00:01,  3.85it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":358.96532377,"data":"[gpu0] Loading weights:  98%|█████████▊| 215/219 [00:57\u003c00:01,  3.86it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":358.965328432,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":358.965332061,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":358.965335373,"data":"[gpu0] Loading weights: 100%|██████████| 219/219 [00:58\u003c00:00,  3.92it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":358.965339598,"data":"[gpu0] Loading weights: 100%|██████████| 219/219 [00:58\u003c00:00,  3.72it/s]\r\n"}
+,{"stream_name":"stdout","time":358.965343176,"data":"[gpu1] Loading weights: 100%|██████████| 219/219 [00:58\u003c00:00,  3.92it/s]\u001b[A\r\n"}
+,{"stream_name":"stdout","time":358.96534661,"data":"[gpu1] Loading weights: 100%|██████████| 219/219 [00:58\u003c00:00,  3.72it/s]\r\n"}
+,{"stream_name":"stdout","time":358.965350266,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":358.965353416,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":361.298876142,"data":"[gpu0] Loading pipeline components...:  33%|███▎      | 1/3 [00:59\u003c01:58, 59.24s/it]\r\n"}
+,{"stream_name":"stdout","time":361.298905022,"data":"[gpu1] Loading pipeline components...:  33%|███▎      | 1/3 [00:59\u003c01:58, 59.21s/it]\r\n"}
+,{"stream_name":"stdout","time":361.605277629,"data":"[gpu0] Loading pipeline components...:  67%|██████▋   | 2/3 [01:01\u003c00:25, 25.75s/it]\r\n"}
+,{"stream_name":"stdout","time":361.605316149,"data":"[gpu1] Loading pipeline components...:  67%|██████▋   | 2/3 [01:01\u003c00:25, 25.74s/it]\r\n"}
+,{"stream_name":"stdout","time":361.60532763,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [01:01\u003c00:00, 14.14s/it]\r\n"}
+,{"stream_name":"stdout","time":361.605331275,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [01:01\u003c00:00, 14.13s/it]\r\n"}
+,{"stream_name":"stdout","time":361.605334143,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [01:01\u003c00:00, 20.63s/it]\r\n"}
+,{"stream_name":"stdout","time":361.605337239,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [01:01\u003c00:00, 20.61s/it]\r\n"}
+,{"stream_name":"stdout","time":393.021343103,"data":"[gpu1] 09:17:16 prompts encoded for 22 clips (text encoder released)\r\n"}
+,{"stream_name":"stdout","time":393.115064493,"data":"[gpu0] 09:17:16 prompts encoded for 23 clips (text encoder released)\r\n"}
+,{"stream_name":"stdout","time":394.431791558,"data":"[gpu0] 09:17:17 [e1_C01] 41 frames 480x832 steps=8 seed=9005 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":394.481912819,"data":"[gpu1] 09:17:18 [e1_C21] 33 frames 480x832 steps=8 seed=9010 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":394.583089687,"data":"[gpu0] /usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\r\n"}
+,{"stream_name":"stdout","time":394.583116194,"data":"[gpu1] /usr/local/lib/python3.13/dist-packages/huggingface_hub/utils/_validators.py:206: UserWarning: The `local_dir_use_symlinks` argument is deprecated and ignored in `hf_hub_download`. Downloading to a local directory does not use symlinks anymore.\r\n"}
+,{"stream_name":"stdout","time":394.583142757,"data":"[gpu0]   warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":394.583146906,"data":"[gpu1]   warnings.warn(\r\n"}
+,{"stream_name":"stdout","time":394.835867587,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":394.83589145,"data":"[gpu1] Fetching 6 files:   0%|          | 0/6 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":394.835896695,"data":"[gpu1] Fetching 6 files: 100%|██████████| 6/6 [00:00\u003c00:00, 392.41it/s]\r\n"}
+,{"stream_name":"stdout","time":394.886676585,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":394.886697336,"data":"[gpu0] Fetching 6 files:   0%|          | 0/6 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":394.886702649,"data":"[gpu0] Fetching 6 files: 100%|██████████| 6/6 [00:00\u003c00:00, 1039.78it/s]\r\n"}
+,{"stream_name":"stdout","time":395.39364832,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":395.393676633,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":414.995249559,"data":"[gpu1] Loading checkpoint shards:   0%|          | 0/6 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":415.045576488,"data":"[gpu0] Loading checkpoint shards:   0%|          | 0/6 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":435.0829187,"data":"[gpu0] Loading checkpoint shards:  17%|█▋        | 1/6 [00:19\u003c01:38, 19.63s/it]\r\n"}
+,{"stream_name":"stdout","time":435.127144634,"data":"[gpu1] Loading checkpoint shards:  17%|█▋        | 1/6 [00:19\u003c01:38, 19.61s/it]\r\n"}
+,{"stream_name":"stdout","time":455.244101808,"data":"[gpu1] Loading checkpoint shards:  33%|███▎      | 2/6 [00:39\u003c01:19, 19.91s/it]\r\n"}
+,{"stream_name":"stdout","time":455.2945997,"data":"[gpu0] Loading checkpoint shards:  33%|███▎      | 2/6 [00:39\u003c01:19, 19.87s/it]\r\n"}
+,{"stream_name":"stdout","time":475.366489648,"data":"[gpu1] Loading checkpoint shards:  50%|█████     | 3/6 [00:59\u003c01:00, 20.02s/it]\r\n"}
+,{"stream_name":"stdout","time":475.366522735,"data":"[gpu0] Loading checkpoint shards:  50%|█████     | 3/6 [00:59\u003c01:00, 20.03s/it]\r\n"}
+,{"stream_name":"stdout","time":495.478201716,"data":"[gpu1] Loading checkpoint shards:  67%|██████▋   | 4/6 [01:19\u003c00:40, 20.04s/it]\r\n"}
+,{"stream_name":"stdout","time":495.478299776,"data":"[gpu0] Loading checkpoint shards:  67%|██████▋   | 4/6 [01:19\u003c00:40, 20.04s/it]\r\n"}
+,{"stream_name":"stdout","time":500.885338738,"data":"[gpu0] Loading checkpoint shards:  83%|████████▎ | 5/6 [01:40\u003c00:20, 20.07s/it]\r\n"}
+,{"stream_name":"stdout","time":500.885472444,"data":"[gpu0] Loading checkpoint shards: 100%|██████████| 6/6 [01:45\u003c00:00, 15.09s/it]\r\n"}
+,{"stream_name":"stdout","time":500.887506239,"data":"[gpu0] Loading checkpoint shards: 100%|██████████| 6/6 [01:45\u003c00:00, 17.58s/it]\r\n"}
+,{"stream_name":"stdout","time":500.935350432,"data":"[gpu1] Loading checkpoint shards:  83%|████████▎ | 5/6 [01:40\u003c00:20, 20.07s/it]\r\n"}
+,{"stream_name":"stdout","time":500.93537125,"data":"[gpu1] Loading checkpoint shards: 100%|██████████| 6/6 [01:45\u003c00:00, 15.10s/it]\r\n"}
+,{"stream_name":"stdout","time":500.93537706,"data":"[gpu1] Loading checkpoint shards: 100%|██████████| 6/6 [01:45\u003c00:00, 17.59s/it]\r\n"}
+,{"stream_name":"stdout","time":501.03638267,"data":"[gpu1] 09:19:04 transformer loaded in nf4\r\n"}
+,{"stream_name":"stdout","time":501.03644874,"data":"[gpu0] 09:19:04 transformer loaded in nf4\r\n"}
+,{"stream_name":"stdout","time":501.239097432,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":501.239119945,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":501.340241478,"data":"[gpu1] Fetching 16 files:   0%|          | 0/16 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":501.391547587,"data":"[gpu0] Fetching 16 files:   0%|          | 0/16 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":518.412261597,"data":"[gpu0] Fetching 16 files:  94%|█████████▍| 15/16 [00:00\u003c00:00, 100.65it/s]\r\n"}
+,{"stream_name":"stdout","time":518.412363706,"data":"[gpu0] Fetching 16 files: 100%|██████████| 16/16 [00:17\u003c00:00,  1.07s/it] \r\n"}
+,{"stream_name":"stdout","time":518.412372143,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":518.455798528,"data":"[gpu1] Fetching 16 files:  94%|█████████▍| 15/16 [00:00\u003c00:00, 133.53it/s]\r\n"}
+,{"stream_name":"stdout","time":518.455826347,"data":"[gpu1] Fetching 16 files: 100%|██████████| 16/16 [00:17\u003c00:00,  1.08s/it] \r\n"}
+,{"stream_name":"stdout","time":518.455832541,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":520.867695287,"data":"[gpu1] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":520.867770143,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.25it/s]\r\n"}
+,{"stream_name":"stdout","time":520.867779206,"data":"[gpu1] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.25it/s]\r\n"}
+,{"stream_name":"stdout","time":521.075163936,"data":"[gpu0] Loading pipeline components...:   0%|          | 0/3 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":521.07519891,"data":"[gpu0] Loading pipeline components...:  33%|███▎      | 1/3 [00:02\u003c00:05,  2.65s/it]\r\n"}
+,{"stream_name":"stdout","time":521.075207194,"data":"[gpu0] Loading pipeline components...: 100%|██████████| 3/3 [00:02\u003c00:00,  1.13it/s]\r\n"}
+,{"stream_name":"stdout","time":521.636905039,"data":"[gpu1] 09:19:25 pipeline loaded\r\n"}
+,{"stream_name":"stdout","time":521.738366006,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":521.943108721,"data":"[gpu0] 09:19:25 pipeline loaded\r\n"}
+,{"stream_name":"stdout","time":521.943161648,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":525.894810191,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":525.894847472,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":529.543546925,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":529.896957945,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":531.978833787,"data":"[gpu1]  12%|█▎        | 1/8 [00:03\u003c00:25,  3.62s/it]\r\n"}
+,{"stream_name":"stdout","time":532.637227709,"data":"[gpu0]  12%|█▎        | 1/8 [00:03\u003c00:27,  4.00s/it]\r\n"}
+,{"stream_name":"stdout","time":535.581368753,"data":"[gpu1]  25%|██▌       | 2/8 [00:06\u003c00:17,  2.95s/it]\r\n"}
+,{"stream_name":"stdout","time":536.546097128,"data":"[gpu0]  25%|██▌       | 2/8 [00:06\u003c00:19,  3.26s/it]\r\n"}
+,{"stream_name":"stdout","time":539.235385312,"data":"[gpu1]  38%|███▊      | 3/8 [00:09\u003c00:16,  3.24s/it]\r\n"}
+,{"stream_name":"stdout","time":540.448175224,"data":"[gpu0]  38%|███▊      | 3/8 [00:10\u003c00:17,  3.56s/it]\r\n"}
+,{"stream_name":"stdout","time":542.876687091,"data":"[gpu1]  50%|█████     | 4/8 [00:13\u003c00:13,  3.39s/it]\r\n"}
+,{"stream_name":"stdout","time":544.342133207,"data":"[gpu0]  50%|█████     | 4/8 [00:14\u003c00:14,  3.70s/it]\r\n"}
+,{"stream_name":"stdout","time":546.578049536,"data":"[gpu1]  62%|██████▎   | 5/8 [00:16\u003c00:10,  3.49s/it]\r\n"}
+,{"stream_name":"stdout","time":548.303970359,"data":"[gpu0]  62%|██████▎   | 5/8 [00:18\u003c00:11,  3.77s/it]\r\n"}
+,{"stream_name":"stdout","time":550.394570778,"data":"[gpu1]  75%|███████▌  | 6/8 [00:20\u003c00:07,  3.56s/it]\r\n"}
+,{"stream_name":"stdout","time":552.257287107,"data":"[gpu0]  75%|███████▌  | 6/8 [00:22\u003c00:07,  3.83s/it]\r\n"}
+,{"stream_name":"stdout","time":554.186250918,"data":"[gpu1]  88%|████████▊ | 7/8 [00:24\u003c00:03,  3.64s/it]\r\n"}
+,{"stream_name":"stdout","time":554.18632401,"data":"[gpu1] 100%|██████████| 8/8 [00:28\u003c00:00,  3.69s/it]\r\n"}
+,{"stream_name":"stdout","time":554.186329818,"data":"[gpu1] 100%|██████████| 8/8 [00:28\u003c00:00,  3.53s/it]\r\n"}
+,{"stream_name":"stdout","time":556.263442074,"data":"[gpu0]  88%|████████▊ | 7/8 [00:26\u003c00:03,  3.88s/it]\r\n"}
+,{"stream_name":"stdout","time":556.263478552,"data":"[gpu0] 100%|██████████| 8/8 [00:30\u003c00:00,  3.92s/it]\r\n"}
+,{"stream_name":"stdout","time":556.263483978,"data":"[gpu0] 100%|██████████| 8/8 [00:30\u003c00:00,  3.80s/it]\r\n"}
+,{"stream_name":"stdout","time":559.366800836,"data":"[gpu1] 09:20:02 [e1_C21] done in 164.5 s -\u003e /kaggle/working/dumpling_out/clips/e1_C21.mp4\r\n"}
+,{"stream_name":"stdout","time":560.646116431,"data":"[gpu1] 09:20:04 downloading https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesr-animevideov3.pth\r\n"}
+,{"stream_name":"stdout","time":561.131018609,"data":"[gpu1] 09:20:04 Real-ESRGAN anime on cuda\r\n"}
+,{"stream_name":"stdout","time":561.230989382,"data":"[gpu1] 09:20:04 [e1_C23] 33 frames 480x832 steps=8 seed=9020 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":561.281035541,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":561.383997034,"data":"[gpu0] 09:20:04 [e1_C01] done in 167.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C01.mp4\r\n"}
+,{"stream_name":"stdout","time":562.414798227,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":562.718589677,"data":"[gpu0] 09:20:06 [e1_C22] 33 frames 480x832 steps=8 seed=9015 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":562.771024204,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":563.328661017,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":566.826962603,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]09:20:10 Real-ESRGAN anime on cuda\r\n"}
+,{"stream_name":"stdout","time":566.827041207,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":567.022545919,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":570.766492462,"data":"[gpu0]  12%|█▎        | 1/8 [00:03\u003c00:24,  3.48s/it]\r\n"}
+,{"stream_name":"stdout","time":571.122201923,"data":"[gpu1]  12%|█▎        | 1/8 [00:04\u003c00:32,  4.61s/it]\r\n"}
+,{"stream_name":"stdout","time":574.461986463,"data":"[gpu0]  25%|██▌       | 2/8 [00:07\u003c00:22,  3.75s/it]\r\n"}
+,{"stream_name":"stdout","time":575.324502162,"data":"[gpu1]  25%|██▌       | 2/8 [00:08\u003c00:25,  4.32s/it]\r\n"}
+,{"stream_name":"stdout","time":578.458607662,"data":"[gpu0]  38%|███▊      | 3/8 [00:11\u003c00:18,  3.72s/it]\r\n"}
+,{"stream_name":"stdout","time":580.22959055,"data":"[gpu1]  38%|███▊      | 3/8 [00:12\u003c00:21,  4.26s/it]\r\n"}
+,{"stream_name":"stdout","time":584.099114773,"data":"[gpu0]  50%|█████     | 4/8 [00:15\u003c00:15,  3.82s/it]\r\n"}
+,{"stream_name":"stdout","time":586.403322702,"data":"[gpu1]  50%|█████     | 4/8 [00:17\u003c00:18,  4.51s/it]\r\n"}
+,{"stream_name":"stdout","time":588.124667961,"data":"[gpu0]  62%|██████▎   | 5/8 [00:20\u003c00:13,  4.48s/it]\r\n"}
+,{"stream_name":"stdout","time":591.107366059,"data":"[gpu1]  62%|██████▎   | 5/8 [00:23\u003c00:15,  5.11s/it]\r\n"}
+,{"stream_name":"stdout","time":591.870948098,"data":"[gpu0]  75%|███████▌  | 6/8 [00:24\u003c00:08,  4.34s/it]\r\n"}
+,{"stream_name":"stdout","time":596.263959957,"data":"[gpu0]  88%|████████▊ | 7/8 [00:28\u003c00:04,  4.15s/it]\r\n"}
+,{"stream_name":"stdout","time":596.26403048,"data":"[gpu0] 100%|██████████| 8/8 [00:32\u003c00:00,  4.22s/it]\r\n"}
+,{"stream_name":"stdout","time":596.264037606,"data":"[gpu0] 100%|██████████| 8/8 [00:32\u003c00:00,  4.12s/it]\r\n"}
+,{"stream_name":"stdout","time":597.681639782,"data":"[gpu1]  75%|███████▌  | 6/8 [00:28\u003c00:09,  4.99s/it]\r\n"}
+,{"stream_name":"stdout","time":602.013806616,"data":"[gpu0] 09:20:45 [e1_C22] done in 39.4 s -\u003e /kaggle/working/dumpling_out/clips/e1_C22.mp4\r\n"}
+,{"stream_name":"stdout","time":602.622664589,"data":"[gpu1]  88%|████████▊ | 7/8 [00:35\u003c00:05,  5.50s/it]\r\n"}
+,{"stream_name":"stdout","time":602.622697608,"data":"[gpu1] 100%|██████████| 8/8 [00:40\u003c00:00,  5.32s/it]\r\n"}
+,{"stream_name":"stdout","time":602.622703119,"data":"[gpu1] 100%|██████████| 8/8 [00:40\u003c00:00,  5.03s/it]\r\n"}
+,{"stream_name":"stdout","time":603.740474618,"data":"[gpu0] 09:20:47 [e1_C02] 41 frames 576x1024 steps=8 seed=9025 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":603.79131936,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":605.514620853,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":609.035541883,"data":"[gpu1] 09:20:52 [e1_C23] done in 47.6 s -\u003e /kaggle/working/dumpling_out/clips/e1_C23.mp4\r\n"}
+,{"stream_name":"stdout","time":610.149048927,"data":"[gpu1] 09:20:53 [e1_C03] 33 frames 576x1024 steps=8 seed=9030 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":610.60484164,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":611.935198232,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":612.846586636,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":618.976695623,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":619.217767038,"data":"[gpu0]  12%|█▎        | 1/8 [00:07\u003c00:51,  7.32s/it]\r\n"}
+,{"stream_name":"stdout","time":624.886118324,"data":"[gpu1]  12%|█▎        | 1/8 [00:06\u003c00:48,  7.00s/it]\r\n"}
+,{"stream_name":"stdout","time":627.513275544,"data":"[gpu0]  25%|██▌       | 2/8 [00:13\u003c00:40,  6.76s/it]\r\n"}
+,{"stream_name":"stdout","time":630.876898494,"data":"[gpu1]  25%|██▌       | 2/8 [00:12\u003c00:38,  6.37s/it]\r\n"}
+,{"stream_name":"stdout","time":630.930007966,"data":"[gpu1]  38%|███▊      | 3/8 [00:18\u003c00:31,  6.21s/it]09:21:14 [e1_C21] post-processed on CPU in 72 s -\u003e /kaggle/working/dumpling_out/clips/e1_C21.mp4\r\n"}
+,{"stream_name":"stdout","time":633.520351937,"data":"[gpu0]  38%|███▊      | 3/8 [00:21\u003c00:37,  7.45s/it]\r\n"}
+,{"stream_name":"stdout","time":639.579132561,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":642.050972021,"data":"[gpu0]  50%|█████     | 4/8 [00:27\u003c00:27,  6.88s/it]\r\n"}
+,{"stream_name":"stdout","time":645.746791481,"data":"[gpu1]  50%|█████     | 4/8 [00:27\u003c00:28,  7.19s/it]\r\n"}
+,{"stream_name":"stdout","time":648.071550461,"data":"[gpu0]  62%|██████▎   | 5/8 [00:36\u003c00:22,  7.49s/it]\r\n"}
+,{"stream_name":"stdout","time":653.93492681,"data":"[gpu1]  62%|██████▎   | 5/8 [00:33\u003c00:20,  6.82s/it]\r\n"}
+,{"stream_name":"stdout","time":654.678218704,"data":"[gpu0]  75%|███████▌  | 6/8 [00:42\u003c00:13,  6.98s/it]\r\n"}
+,{"stream_name":"stdout","time":656.66986125,"data":"[gpu0]  88%|████████▊ | 7/8 [00:49\u003c00:06,  6.86s/it]09:21:40 [e1_C01] post-processed on CPU in 95 s -\u003e /kaggle/working/dumpling_out/clips/e1_C01.mp4\r\n"}
+,{"stream_name":"stdout","time":660.223284457,"data":"[gpu1]  75%|███████▌  | 6/8 [00:41\u003c00:14,  7.26s/it]\r\n"}
+,{"stream_name":"stdout","time":663.160271332,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":663.16032186,"data":"[gpu0] 100%|██████████| 8/8 [00:57\u003c00:00,  7.38s/it]\r\n"}
+,{"stream_name":"stdout","time":663.160327917,"data":"[gpu0] 100%|██████████| 8/8 [00:57\u003c00:00,  7.20s/it]\r\n"}
+,{"stream_name":"stdout","time":668.625174029,"data":"[gpu1]  88%|████████▊ | 7/8 [00:48\u003c00:06,  6.97s/it]\r\n"}
+,{"stream_name":"stdout","time":668.625215387,"data":"[gpu1] 100%|██████████| 8/8 [00:56\u003c00:00,  7.43s/it]\r\n"}
+,{"stream_name":"stdout","time":668.625220957,"data":"[gpu1] 100%|██████████| 8/8 [00:56\u003c00:00,  7.09s/it]\r\n"}
+,{"stream_name":"stdout","time":671.302043436,"data":"[gpu0] 09:21:54 [e1_C02] done in 67.3 s -\u003e /kaggle/working/dumpling_out/clips/e1_C02.mp4\r\n"}
+,{"stream_name":"stdout","time":672.272820276,"data":"[gpu0] 09:21:55 [e1_C04] 33 frames 480x832 steps=8 seed=9035 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":672.323179798,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":673.18839574,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":675.647531357,"data":"[gpu1] 09:21:59 [e1_C03] done in 64.9 s -\u003e /kaggle/working/dumpling_out/clips/e1_C03.mp4\r\n"}
+,{"stream_name":"stdout","time":676.762161157,"data":"[gpu1] 09:22:00 [e1_C05] 33 frames 576x1024 steps=8 seed=9040 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":677.019196797,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":677.525111844,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":678.288117623,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":681.723555086,"data":"[gpu0]  12%|█▎        | 1/8 [00:04\u003c00:30,  4.36s/it]\r\n"}
+,{"stream_name":"stdout","time":685.375360545,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":685.974743275,"data":"[gpu0]  25%|██▌       | 2/8 [00:08\u003c00:25,  4.26s/it]\r\n"}
+,{"stream_name":"stdout","time":690.2252361,"data":"[gpu0]  38%|███▊      | 3/8 [00:12\u003c00:21,  4.25s/it]\r\n"}
+,{"stream_name":"stdout","time":691.642814642,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:49,  7.07s/it]\r\n"}
+,{"stream_name":"stdout","time":694.425924964,"data":"[gpu0]  50%|█████     | 4/8 [00:17\u003c00:16,  4.24s/it]\r\n"}
+,{"stream_name":"stdout","time":698.568031781,"data":"[gpu0]  62%|██████▎   | 5/8 [00:21\u003c00:12,  4.23s/it]\r\n"}
+,{"stream_name":"stdout","time":699.983194519,"data":"[gpu1]  25%|██▌       | 2/8 [00:13\u003c00:39,  6.59s/it]\r\n"}
+,{"stream_name":"stdout","time":702.615039502,"data":"[gpu0]  75%|███████▌  | 6/8 [00:25\u003c00:08,  4.20s/it]\r\n"}
+,{"stream_name":"stdout","time":705.445376197,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:36,  7.38s/it]\r\n"}
+,{"stream_name":"stdout","time":708.432732516,"data":"[gpu0]  88%|████████▊ | 7/8 [00:29\u003c00:04,  4.16s/it]\r\n"}
+,{"stream_name":"stdout","time":708.432778974,"data":"[gpu0] 100%|██████████| 8/8 [00:35\u003c00:00,  4.68s/it]\r\n"}
+,{"stream_name":"stdout","time":708.43278549,"data":"[gpu0] 100%|██████████| 8/8 [00:35\u003c00:00,  4.40s/it]\r\n"}
+,{"stream_name":"stdout","time":712.500682699,"data":"[gpu1]  50%|█████     | 4/8 [00:27\u003c00:26,  6.64s/it]\r\n"}
+,{"stream_name":"stdout","time":713.848378104,"data":"[gpu0] 09:22:37 [e1_C04] done in 40.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C04.mp4\r\n"}
+,{"stream_name":"stdout","time":715.554828493,"data":"[gpu0] 09:22:39 [e1_C06] 49 frames 576x1024 steps=8 seed=9045 keyframes=[0, 48]\r\n"}
+,{"stream_name":"stdout","time":715.597422803,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":715.85368761,"data":"[gpu1]  62%|██████▎   | 5/8 [00:34\u003c00:20,  6.79s/it]09:22:39 [e1_C23] post-processed on CPU in 85 s -\u003e /kaggle/working/dumpling_out/clips/e1_C23.mp4\r\n"}
+,{"stream_name":"stdout","time":716.434007874,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":718.885083996,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]09:22:42 [e1_C22] post-processed on CPU in 62 s -\u003e /kaggle/working/dumpling_out/clips/e1_C22.mp4\r\n"}
+,{"stream_name":"stdout","time":720.718206325,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":724.424291922,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":727.25357659,"data":"[gpu1]  75%|███████▌  | 6/8 [00:42\u003c00:14,  7.27s/it]\r\n"}
+,{"stream_name":"stdout","time":731.09985874,"data":"[gpu0]  12%|█▎        | 1/8 [00:08\u003c00:56,  8.01s/it]\r\n"}
+,{"stream_name":"stdout","time":736.558561538,"data":"[gpu1]  88%|████████▊ | 7/8 [00:48\u003c00:07,  7.03s/it]\r\n"}
+,{"stream_name":"stdout","time":736.558617924,"data":"[gpu1] 100%|██████████| 8/8 [00:58\u003c00:00,  7.75s/it]\r\n"}
+,{"stream_name":"stdout","time":736.558624783,"data":"[gpu1] 100%|██████████| 8/8 [00:58\u003c00:00,  7.28s/it]\r\n"}
+,{"stream_name":"stdout","time":741.847843067,"data":"[gpu0]  25%|██▌       | 2/8 [00:14\u003c00:43,  7.21s/it]\r\n"}
+,{"stream_name":"stdout","time":743.476782349,"data":"[gpu1] 09:23:07 [e1_C05] done in 66.5 s -\u003e /kaggle/working/dumpling_out/clips/e1_C05.mp4\r\n"}
+,{"stream_name":"stdout","time":744.74201257,"data":"[gpu1] 09:23:08 [e1_C07] 57 frames 480x832 steps=8 seed=9050 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":745.149484495,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":746.386046412,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":749.402226837,"data":"[gpu0]  38%|███▊      | 3/8 [00:25\u003c00:44,  8.83s/it]\r\n"}
+,{"stream_name":"stdout","time":753.902903651,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":759.959891343,"data":"[gpu0]  50%|█████     | 4/8 [00:32\u003c00:33,  8.33s/it]\r\n"}
+,{"stream_name":"stdout","time":761.382236819,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:52,  7.57s/it]\r\n"}
+,{"stream_name":"stdout","time":766.681673375,"data":"[gpu0]  62%|██████▎   | 5/8 [00:43\u003c00:27,  9.13s/it]\r\n"}
+,{"stream_name":"stdout","time":768.196835785,"data":"[gpu1]  25%|██▌       | 2/8 [00:15\u003c00:44,  7.49s/it]\r\n"}
+,{"stream_name":"stdout","time":775.331110596,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:35,  7.20s/it]\r\n"}
+,{"stream_name":"stdout","time":776.66328273,"data":"[gpu0]  75%|███████▌  | 6/8 [00:50\u003c00:16,  8.32s/it]\r\n"}
+,{"stream_name":"stdout","time":784.233904745,"data":"[gpu0]  88%|████████▊ | 7/8 [01:00\u003c00:08,  8.85s/it]\r\n"}
+,{"stream_name":"stdout","time":784.233963629,"data":"[gpu0] 100%|██████████| 8/8 [01:07\u003c00:00,  8.44s/it]\r\n"}
+,{"stream_name":"stdout","time":784.233969815,"data":"[gpu0] 100%|██████████| 8/8 [01:07\u003c00:00,  8.47s/it]\r\n"}
+,{"stream_name":"stdout","time":784.388390023,"data":"[gpu1]  50%|█████     | 4/8 [00:28\u003c00:28,  7.17s/it]\r\n"}
+,{"stream_name":"stdout","time":791.115766894,"data":"[gpu1]  62%|██████▎   | 5/8 [00:38\u003c00:23,  7.84s/it]\r\n"}
+,{"stream_name":"stdout","time":794.550230098,"data":"[gpu0] 09:23:58 [e1_C06] done in 78.8 s -\u003e /kaggle/working/dumpling_out/clips/e1_C06.mp4\r\n"}
+,{"stream_name":"stdout","time":795.614425517,"data":"[gpu0] 09:23:59 [e1_C08] 33 frames 576x1024 steps=8 seed=9055 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":796.223515286,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":797.587107644,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":801.230579342,"data":"[gpu1]  75%|███████▌  | 6/8 [00:44\u003c00:14,  7.48s/it]\r\n"}
+,{"stream_name":"stdout","time":803.96217075,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":807.837445276,"data":"[gpu1]  88%|████████▊ | 7/8 [00:54\u003c00:08,  8.33s/it]\r\n"}
+,{"stream_name":"stdout","time":807.837481667,"data":"[gpu1] 100%|██████████| 8/8 [01:01\u003c00:00,  7.78s/it]\r\n"}
+,{"stream_name":"stdout","time":807.837488332,"data":"[gpu1] 100%|██████████| 8/8 [01:01\u003c00:00,  7.68s/it]\r\n"}
+,{"stream_name":"stdout","time":809.069669851,"data":"[gpu0]  12%|█▎        | 1/8 [00:06\u003c00:44,  6.38s/it]\r\n"}
+,{"stream_name":"stdout","time":812.888950424,"data":"[gpu1] 09:24:16 [e1_C03] post-processed on CPU in 97 s -\u003e /kaggle/working/dumpling_out/clips/e1_C03.mp4\r\n"}
+,{"stream_name":"stdout","time":815.418661563,"data":"[gpu0]  25%|██▌       | 2/8 [00:11\u003c00:33,  5.65s/it]\r\n"}
+,{"stream_name":"stdout","time":816.397783859,"data":"[gpu1] 09:24:19 [e1_C07] done in 70.4 s -\u003e /kaggle/working/dumpling_out/clips/e1_C07.mp4\r\n"}
+,{"stream_name":"stdout","time":817.511258635,"data":"[gpu1] 09:24:21 [e1_C09] 49 frames 480x832 steps=8 seed=9060 keyframes=[0, 48]\r\n"}
+,{"stream_name":"stdout","time":817.511288624,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":818.678573802,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":823.439907413,"data":"[gpu0]  38%|███▊      | 3/8 [00:17\u003c00:29,  5.95s/it]\r\n"}
+,{"stream_name":"stdout","time":825.567534896,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":830.018104439,"data":"[gpu0]  50%|█████     | 4/8 [00:25\u003c00:27,  6.79s/it]\r\n"}
+,{"stream_name":"stdout","time":832.49603247,"data":"[gpu1]  12%|█▎        | 1/8 [00:06\u003c00:48,  6.87s/it]\r\n"}
+,{"stream_name":"stdout","time":836.088783382,"data":"[gpu0]  62%|██████▎   | 5/8 [00:32\u003c00:20,  6.70s/it]\r\n"}
+,{"stream_name":"stdout","time":838.895339903,"data":"[gpu1]  25%|██▌       | 2/8 [00:13\u003c00:41,  6.93s/it]\r\n"}
+,{"stream_name":"stdout","time":842.02283873,"data":"[gpu0]  75%|███████▌  | 6/8 [00:38\u003c00:12,  6.49s/it]\r\n"}
+,{"stream_name":"stdout","time":845.408656404,"data":"[gpu1]  38%|███▊      | 3/8 [00:20\u003c00:33,  6.67s/it]\r\n"}
+,{"stream_name":"stdout","time":845.927869392,"data":"[gpu0]  88%|████████▊ | 7/8 [00:44\u003c00:06,  6.30s/it]09:24:49 [e1_C02] post-processed on CPU in 127 s -\u003e /kaggle/working/dumpling_out/clips/e1_C02.mp4\r\n"}
+,{"stream_name":"stdout","time":847.101822073,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":847.101859456,"data":"[gpu0] 100%|██████████| 8/8 [00:49\u003c00:00,  5.93s/it]\r\n"}
+,{"stream_name":"stdout","time":847.101866664,"data":"[gpu0] 100%|██████████| 8/8 [00:49\u003c00:00,  6.19s/it]\r\n"}
+,{"stream_name":"stdout","time":854.492918583,"data":"[gpu1]  50%|█████     | 4/8 [00:26\u003c00:26,  6.61s/it]\r\n"}
+,{"stream_name":"stdout","time":854.854562718,"data":"[gpu0] 09:24:58 [e1_C08] done in 59.0 s -\u003e /kaggle/working/dumpling_out/clips/e1_C08.mp4\r\n"}
+,{"stream_name":"stdout","time":855.869511119,"data":"[gpu0] 09:24:59 [e1_C10] 25 frames 576x1024 steps=8 seed=9065 keyframes=[0, 24]\r\n"}
+,{"stream_name":"stdout","time":856.226031826,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":857.341085325,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":860.735825549,"data":"[gpu1]  62%|██████▎   | 5/8 [00:35\u003c00:22,  7.51s/it]\r\n"}
+,{"stream_name":"stdout","time":862.957084732,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":867.099510171,"data":"[gpu1]  75%|███████▌  | 6/8 [00:42\u003c00:14,  7.07s/it]\r\n"}
+,{"stream_name":"stdout","time":867.607610276,"data":"[gpu0]  12%|█▎        | 1/8 [00:05\u003c00:39,  5.61s/it]\r\n"}
+,{"stream_name":"stdout","time":872.428508976,"data":"[gpu0]  25%|██▌       | 2/8 [00:10\u003c00:30,  5.07s/it]\r\n"}
+,{"stream_name":"stdout","time":873.471078267,"data":"[gpu1]  88%|████████▊ | 7/8 [00:48\u003c00:06,  6.84s/it]\r\n"}
+,{"stream_name":"stdout","time":873.471109539,"data":"[gpu1] 100%|██████████| 8/8 [00:54\u003c00:00,  6.69s/it]\r\n"}
+,{"stream_name":"stdout","time":873.471114363,"data":"[gpu1] 100%|██████████| 8/8 [00:54\u003c00:00,  6.85s/it]\r\n"}
+,{"stream_name":"stdout","time":879.23456886,"data":"[gpu0]  38%|███▊      | 3/8 [00:15\u003c00:24,  4.94s/it]\r\n"}
+,{"stream_name":"stdout","time":882.265107493,"data":"[gpu1] 09:25:25 [e1_C09] done in 64.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C09.mp4\r\n"}
+,{"stream_name":"stdout","time":883.582478562,"data":"[gpu1] 09:25:27 [e1_C11] 41 frames 576x1024 steps=8 seed=9070 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":883.785792449,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":884.193148146,"data":"[gpu0]  50%|█████     | 4/8 [00:21\u003c00:22,  5.67s/it]\r\n"}
+,{"stream_name":"stdout","time":885.264079072,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":889.004870965,"data":"[gpu0]  62%|██████▎   | 5/8 [00:26\u003c00:16,  5.41s/it]\r\n"}
+,{"stream_name":"stdout","time":893.811308429,"data":"[gpu0]  75%|███████▌  | 6/8 [00:31\u003c00:10,  5.22s/it]\r\n"}
+,{"stream_name":"stdout","time":893.862673185,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":900.488393009,"data":"[gpu0]  88%|████████▊ | 7/8 [00:36\u003c00:05,  5.08s/it]\r\n"}
+,{"stream_name":"stdout","time":900.488813363,"data":"[gpu0] 100%|██████████| 8/8 [00:43\u003c00:00,  5.59s/it]\r\n"}
+,{"stream_name":"stdout","time":900.49035932,"data":"[gpu0] 100%|██████████| 8/8 [00:43\u003c00:00,  5.39s/it]\r\n"}
+,{"stream_name":"stdout","time":901.357851719,"data":"[gpu1]  12%|█▎        | 1/8 [00:08\u003c01:00,  8.59s/it]\r\n"}
+,{"stream_name":"stdout","time":904.576801868,"data":"[gpu1]  25%|██▌       | 2/8 [00:16\u003c00:47,  7.92s/it]09:25:48 [e1_C05] post-processed on CPU in 92 s -\u003e /kaggle/working/dumpling_out/clips/e1_C05.mp4\r\n"}
+,{"stream_name":"stdout","time":906.692075535,"data":"[gpu0] 09:25:50 [e1_C10] done in 50.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C10.mp4\r\n"}
+,{"stream_name":"stdout","time":907.664469812,"data":"[gpu0] 09:25:51 [e1_C12] 33 frames 480x832 steps=8 seed=9075 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":907.715721045,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":908.278170118,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":909.654916375,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]09:25:53 [e1_C04] post-processed on CPU in 64 s -\u003e /kaggle/working/dumpling_out/clips/e1_C04.mp4\r\n"}
+,{"stream_name":"stdout","time":909.654981292,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":911.899564559,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":915.789882718,"data":"[gpu0]  12%|█▎        | 1/8 [00:03\u003c00:25,  3.59s/it]\r\n"}
+,{"stream_name":"stdout","time":919.478592404,"data":"[gpu1]  38%|███▊      | 3/8 [00:24\u003c00:40,  8.12s/it]\r\n"}
+,{"stream_name":"stdout","time":920.186535244,"data":"[gpu0]  25%|██▌       | 2/8 [00:07\u003c00:22,  3.78s/it]\r\n"}
+,{"stream_name":"stdout","time":925.597859314,"data":"[gpu1]  50%|█████     | 4/8 [00:34\u003c00:35,  8.79s/it]\r\n"}
+,{"stream_name":"stdout","time":926.306988375,"data":"[gpu0]  38%|███▊      | 3/8 [00:11\u003c00:20,  4.07s/it]\r\n"}
+,{"stream_name":"stdout","time":930.805483566,"data":"[gpu0]  50%|█████     | 4/8 [00:18\u003c00:19,  4.88s/it]\r\n"}
+,{"stream_name":"stdout","time":935.073808742,"data":"[gpu0]  62%|██████▎   | 5/8 [00:22\u003c00:14,  4.73s/it]\r\n"}
+,{"stream_name":"stdout","time":935.256072456,"data":"[gpu1]  62%|██████▎   | 5/8 [00:40\u003c00:23,  7.83s/it]\r\n"}
+,{"stream_name":"stdout","time":939.707947861,"data":"[gpu0]  75%|███████▌  | 6/8 [00:26\u003c00:09,  4.57s/it]\r\n"}
+,{"stream_name":"stdout","time":944.432282742,"data":"[gpu0]  88%|████████▊ | 7/8 [00:31\u003c00:04,  4.60s/it]\r\n"}
+,{"stream_name":"stdout","time":944.432364389,"data":"[gpu0] 100%|██████████| 8/8 [00:36\u003c00:00,  4.63s/it]\r\n"}
+,{"stream_name":"stdout","time":944.432370601,"data":"[gpu0] 100%|██████████| 8/8 [00:36\u003c00:00,  4.52s/it]\r\n"}
+,{"stream_name":"stdout","time":944.688556123,"data":"[gpu1]  75%|███████▌  | 6/8 [00:49\u003c00:16,  8.44s/it]\r\n"}
+,{"stream_name":"stdout","time":949.821922636,"data":"[gpu0] 09:26:33 [e1_C12] done in 42.1 s -\u003e /kaggle/working/dumpling_out/clips/e1_C12.mp4\r\n"}
+,{"stream_name":"stdout","time":950.834000123,"data":"[gpu0] 09:26:34 [e1_C14] 41 frames 576x1024 steps=8 seed=9085 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":951.241116911,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":951.341960696,"data":"[gpu1]  88%|████████▊ | 7/8 [00:59\u003c00:08,  8.76s/it]\r\n"}
+,{"stream_name":"stdout","time":951.342032208,"data":"[gpu1] 100%|██████████| 8/8 [01:06\u003c00:00,  8.10s/it]\r\n"}
+,{"stream_name":"stdout","time":951.342037483,"data":"[gpu1] 100%|██████████| 8/8 [01:06\u003c00:00,  8.26s/it]\r\n"}
+,{"stream_name":"stdout","time":952.556607093,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":960.788791992,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":961.76916347,"data":"[gpu1] 09:26:45 [e1_C11] done in 77.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C11.mp4\r\n"}
+,{"stream_name":"stdout","time":962.683573028,"data":"[gpu1] 09:26:46 [e1_C13] 33 frames 576x1024 steps=8 seed=9080 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":962.735254,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":964.403915285,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":967.911175291,"data":"[gpu0]  12%|█▎        | 1/8 [00:08\u003c00:57,  8.24s/it]\r\n"}
+,{"stream_name":"stdout","time":971.781255691,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":974.518070473,"data":"[gpu0]  25%|██▌       | 2/8 [00:15\u003c00:45,  7.54s/it]\r\n"}
+,{"stream_name":"stdout","time":977.401499989,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:51,  7.37s/it]\r\n"}
+,{"stream_name":"stdout","time":983.622053602,"data":"[gpu0]  38%|███▊      | 3/8 [00:21\u003c00:35,  7.13s/it]\r\n"}
+,{"stream_name":"stdout","time":985.69145683,"data":"[gpu1]  25%|██▌       | 2/8 [00:13\u003c00:38,  6.36s/it]\r\n"}
+,{"stream_name":"stdout","time":990.442029206,"data":"[gpu0]  50%|█████     | 4/8 [00:31\u003c00:31,  7.91s/it]\r\n"}
+,{"stream_name":"stdout","time":991.555171928,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:36,  7.24s/it]\r\n"}
+,{"stream_name":"stdout","time":996.913808591,"data":"[gpu0]  62%|██████▎   | 5/8 [00:37\u003c00:22,  7.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1000.179569215,"data":"[gpu1]  50%|█████     | 4/8 [00:27\u003c00:26,  6.69s/it]\r\n"}
+,{"stream_name":"stdout","time":1006.065444285,"data":"[gpu1]  62%|██████▎   | 5/8 [00:35\u003c00:22,  7.37s/it]\r\n"}
+,{"stream_name":"stdout","time":1006.419184546,"data":"[gpu0]  75%|███████▌  | 6/8 [00:44\u003c00:14,  7.16s/it]\r\n"}
+,{"stream_name":"stdout","time":1013.14278012,"data":"[gpu0]  88%|████████▊ | 7/8 [00:53\u003c00:07,  7.93s/it]\r\n"}
+,{"stream_name":"stdout","time":1013.142864503,"data":"[gpu0] 100%|██████████| 8/8 [01:00\u003c00:00,  7.55s/it]\r\n"}
+,{"stream_name":"stdout","time":1013.142871903,"data":"[gpu0] 100%|██████████| 8/8 [01:00\u003c00:00,  7.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1014.50916344,"data":"[gpu1]  75%|███████▌  | 6/8 [00:41\u003c00:13,  6.88s/it]\r\n"}
+,{"stream_name":"stdout","time":1020.543226452,"data":"[gpu1]  88%|████████▊ | 7/8 [00:50\u003c00:07,  7.40s/it]\r\n"}
+,{"stream_name":"stdout","time":1020.543267648,"data":"[gpu1] 100%|██████████| 8/8 [00:56\u003c00:00,  6.97s/it]\r\n"}
+,{"stream_name":"stdout","time":1020.543274431,"data":"[gpu1] 100%|██████████| 8/8 [00:56\u003c00:00,  7.02s/it]\r\n"}
+,{"stream_name":"stdout","time":1021.933518936,"data":"[gpu0] 09:27:45 [e1_C14] done in 70.1 s -\u003e /kaggle/working/dumpling_out/clips/e1_C14.mp4\r\n"}
+,{"stream_name":"stdout","time":1022.85164444,"data":"[gpu0] 09:27:46 [e1_C16] 57 frames 480x832 steps=8 seed=9095 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":1022.901926507,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1023.411023295,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1028.543199381,"data":"[gpu1] 09:27:52 [e1_C13] done in 65.5 s -\u003e /kaggle/working/dumpling_out/clips/e1_C13.mp4\r\n"}
+,{"stream_name":"stdout","time":1029.609398308,"data":"[gpu1] 09:27:53 [e1_C15] 57 frames 480x832 steps=8 seed=9090 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":1029.660144571,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1029.965833779,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1031.142578474,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1034.41975994,"data":"[gpu0]  12%|█▎        | 1/8 [00:06\u003c00:46,  6.59s/it]\r\n"}
+,{"stream_name":"stdout","time":1034.524116186,"data":"[gpu0]  25%|██▌       | 2/8 [00:11\u003c00:31,  5.31s/it]09:27:58 [e1_C06] post-processed on CPU in 125 s -\u003e /kaggle/working/dumpling_out/clips/e1_C06.mp4\r\n"}
+,{"stream_name":"stdout","time":1038.370090313,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1041.354842062,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1044.851553769,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:50,  7.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1047.775844552,"data":"[gpu0]  38%|███▊      | 3/8 [00:17\u003c00:30,  6.05s/it]\r\n"}
+,{"stream_name":"stdout","time":1050.131043821,"data":"[gpu1]  25%|██▌       | 2/8 [00:13\u003c00:40,  6.83s/it]09:28:13 [e1_C07] post-processed on CPU in 146 s -\u003e /kaggle/working/dumpling_out/clips/e1_C07.mp4\r\n"}
+,{"stream_name":"stdout","time":1050.440591176,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1056.559797209,"data":"[gpu0]  50%|█████     | 4/8 [00:24\u003c00:24,  6.21s/it]\r\n"}
+,{"stream_name":"stdout","time":1057.620359122,"data":"[gpu1]  38%|███▊      | 3/8 [00:19\u003c00:31,  6.26s/it]\r\n"}
+,{"stream_name":"stdout","time":1062.744723822,"data":"[gpu0]  62%|██████▎   | 5/8 [00:33\u003c00:21,  7.14s/it]\r\n"}
+,{"stream_name":"stdout","time":1066.5631664,"data":"[gpu1]  50%|█████     | 4/8 [00:26\u003c00:26,  6.62s/it]\r\n"}
+,{"stream_name":"stdout","time":1068.887921508,"data":"[gpu0]  75%|███████▌  | 6/8 [00:39\u003c00:13,  6.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1072.530482339,"data":"[gpu1]  62%|██████▎   | 5/8 [00:35\u003c00:22,  7.45s/it]\r\n"}
+,{"stream_name":"stdout","time":1074.906446188,"data":"[gpu0]  88%|████████▊ | 7/8 [00:45\u003c00:06,  6.59s/it]\r\n"}
+,{"stream_name":"stdout","time":1074.906505856,"data":"[gpu0] 100%|██████████| 8/8 [00:51\u003c00:00,  6.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1074.906512057,"data":"[gpu0] 100%|██████████| 8/8 [00:51\u003c00:00,  6.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1081.491016262,"data":"[gpu1]  75%|███████▌  | 6/8 [00:41\u003c00:13,  6.95s/it]\r\n"}
+,{"stream_name":"stdout","time":1083.532384435,"data":"[gpu0] 09:28:47 [e1_C16] done in 60.0 s -\u003e /kaggle/working/dumpling_out/clips/e1_C16.mp4\r\n"}
+,{"stream_name":"stdout","time":1084.952560663,"data":"[gpu0] 09:28:48 [e1_C19] 33 frames 576x1024 steps=8 seed=9105 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1085.004836934,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1086.879605796,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1087.280238908,"data":"[gpu1]  88%|████████▊ | 7/8 [00:50\u003c00:07,  7.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1087.280265191,"data":"[gpu1] 100%|██████████| 8/8 [00:56\u003c00:00,  7.03s/it]\r\n"}
+,{"stream_name":"stdout","time":1087.28027003,"data":"[gpu1] 100%|██████████| 8/8 [00:56\u003c00:00,  7.02s/it]\r\n"}
+,{"stream_name":"stdout","time":1093.263195941,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1096.210497446,"data":"[gpu1] 09:28:59 [e1_C15] done in 65.9 s -\u003e /kaggle/working/dumpling_out/clips/e1_C15.mp4\r\n"}
+,{"stream_name":"stdout","time":1097.430763529,"data":"[gpu1] 09:29:01 [e1_C17] 41 frames 576x1024 steps=8 seed=9100 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":1097.4791154,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1098.740722803,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1099.809640117,"data":"[gpu0]  12%|█▎        | 1/8 [00:06\u003c00:44,  6.39s/it]\r\n"}
+,{"stream_name":"stdout","time":1105.672555143,"data":"[gpu0]  25%|██▌       | 2/8 [00:12\u003c00:38,  6.48s/it]\r\n"}
+,{"stream_name":"stdout","time":1107.348440776,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1111.607028326,"data":"[gpu0]  38%|███▊      | 3/8 [00:18\u003c00:30,  6.20s/it]\r\n"}
+,{"stream_name":"stdout","time":1114.586985364,"data":"[gpu1]  12%|█▎        | 1/8 [00:08\u003c01:00,  8.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1120.044520191,"data":"[gpu0]  50%|█████     | 4/8 [00:24\u003c00:24,  6.10s/it]\r\n"}
+,{"stream_name":"stdout","time":1122.966575314,"data":"[gpu0]  62%|██████▎   | 5/8 [00:33\u003c00:20,  6.94s/it]09:29:26 [e1_C08] post-processed on CPU in 88 s -\u003e /kaggle/working/dumpling_out/clips/e1_C08.mp4\r\n"}
+,{"stream_name":"stdout","time":1124.040621018,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1124.544057745,"data":"[gpu1]  25%|██▌       | 2/8 [00:15\u003c00:46,  7.81s/it]\r\n"}
+,{"stream_name":"stdout","time":1131.265437199,"data":"[gpu1]  38%|███▊      | 3/8 [00:25\u003c00:43,  8.79s/it]\r\n"}
+,{"stream_name":"stdout","time":1132.032888492,"data":"[gpu0]  75%|███████▌  | 6/8 [00:37\u003c00:11,  5.92s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.489952049,"data":"[gpu0]  88%|████████▊ | 7/8 [00:45\u003c00:06,  6.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.490009193,"data":"[gpu0] 100%|██████████| 8/8 [00:50\u003c00:00,  6.24s/it]\r\n"}
+,{"stream_name":"stdout","time":1137.4900197,"data":"[gpu0] 100%|██████████| 8/8 [00:50\u003c00:00,  6.32s/it]\r\n"}
+,{"stream_name":"stdout","time":1140.672611618,"data":"[gpu1]  50%|█████     | 4/8 [00:32\u003c00:31,  7.97s/it]\r\n"}
+,{"stream_name":"stdout","time":1145.549015848,"data":"[gpu0] 09:29:49 [e1_C19] done in 60.5 s -\u003e /kaggle/working/dumpling_out/clips/e1_C19.mp4\r\n"}
+,{"stream_name":"stdout","time":1146.917732154,"data":"[gpu0] 09:29:50 [e2_C01] 33 frames 480x832 steps=8 seed=9115 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1146.970724656,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1148.040796632,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1150.210859681,"data":"[gpu1]  62%|██████▎   | 5/8 [00:41\u003c00:25,  8.49s/it]\r\n"}
+,{"stream_name":"stdout","time":1152.684987807,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1156.706311343,"data":"[gpu1]  75%|███████▌  | 6/8 [00:51\u003c00:17,  8.84s/it]\r\n"}
+,{"stream_name":"stdout","time":1157.744647666,"data":"[gpu0]  12%|█▎        | 1/8 [00:04\u003c00:32,  4.66s/it]\r\n"}
+,{"stream_name":"stdout","time":1162.450349611,"data":"[gpu0]  25%|██▌       | 2/8 [00:09\u003c00:29,  4.90s/it]\r\n"}
+,{"stream_name":"stdout","time":1165.988321029,"data":"[gpu1]  88%|████████▊ | 7/8 [00:57\u003c00:08,  8.07s/it]\r\n"}
+,{"stream_name":"stdout","time":1165.988380935,"data":"[gpu1] 100%|██████████| 8/8 [01:07\u003c00:00,  8.46s/it]\r\n"}
+,{"stream_name":"stdout","time":1165.988386997,"data":"[gpu1] 100%|██████████| 8/8 [01:07\u003c00:00,  8.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1167.298958687,"data":"[gpu0]  38%|███▊      | 3/8 [00:14\u003c00:23,  4.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1170.483517346,"data":"[gpu0]  50%|█████     | 4/8 [00:19\u003c00:19,  4.82s/it]\r\n"}
+,{"stream_name":"stdout","time":1175.063142447,"data":"[gpu1] 09:30:18 [e1_C17] done in 77.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C17.mp4\r\n"}
+,{"stream_name":"stdout","time":1175.323879355,"data":"[gpu0]  62%|██████▎   | 5/8 [00:22\u003c00:12,  4.23s/it]\r\n"}
+,{"stream_name":"stdout","time":1175.526247969,"data":"[gpu1] 09:30:19 [e1_C20] 33 frames 480x832 steps=8 seed=9110 keyframes=[0]\r\n"}
+,{"stream_name":"stdout","time":1175.577441829,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1175.83205488,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1179.386198942,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1179.541920795,"data":"[gpu0]  75%|███████▌  | 6/8 [00:27\u003c00:08,  4.43s/it]\r\n"}
+,{"stream_name":"stdout","time":1179.592640316,"data":"[gpu1]  12%|█▎        | 1/8 [00:03\u003c00:24,  3.50s/it]09:30:23 [e1_C09] post-processed on CPU in 129 s -\u003e /kaggle/working/dumpling_out/clips/e1_C09.mp4\r\n"}
+,{"stream_name":"stdout","time":1181.493654776,"data":"[gpu0]  88%|████████▊ | 7/8 [00:31\u003c00:04,  4.36s/it]09:30:25 [e1_C10] post-processed on CPU in 59 s -\u003e /kaggle/working/dumpling_out/clips/e1_C10.mp4\r\n"}
+,{"stream_name":"stdout","time":1181.8024265,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1184.595681855,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1184.59576089,"data":"[gpu0] 100%|██████████| 8/8 [00:36\u003c00:00,  4.58s/it]\r\n"}
+,{"stream_name":"stdout","time":1184.595770521,"data":"[gpu0] 100%|██████████| 8/8 [00:36\u003c00:00,  4.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1186.664795898,"data":"[gpu1]  25%|██▌       | 2/8 [00:05\u003c00:17,  2.87s/it]\r\n"}
+,{"stream_name":"stdout","time":1188.624599899,"data":"[gpu0] 09:30:32 [e2_C01] done in 42.0 s -\u003e /kaggle/working/dumpling_out/clips/e2_C01.mp4\r\n"}
+,{"stream_name":"stdout","time":1189.723628463,"data":"[gpu0] 09:30:33 [e2_C03] 33 frames 576x1024 steps=8 seed=9125 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1189.771315923,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1191.288886372,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1191.397679541,"data":"[gpu1]  38%|███▊      | 3/8 [00:10\u003c00:18,  3.79s/it]\r\n"}
+,{"stream_name":"stdout","time":1195.991504679,"data":"[gpu1]  50%|█████     | 4/8 [00:15\u003c00:16,  4.16s/it]\r\n"}
+,{"stream_name":"stdout","time":1197.353995298,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1200.595358339,"data":"[gpu1]  62%|██████▎   | 5/8 [00:20\u003c00:12,  4.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1202.872641517,"data":"[gpu0]  12%|█▎        | 1/8 [00:06\u003c00:42,  6.09s/it]\r\n"}
+,{"stream_name":"stdout","time":1205.351570513,"data":"[gpu1]  75%|███████▌  | 6/8 [00:24\u003c00:08,  4.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1208.332501492,"data":"[gpu0]  25%|██▌       | 2/8 [00:11\u003c00:34,  5.74s/it]\r\n"}
+,{"stream_name":"stdout","time":1210.201002246,"data":"[gpu1]  88%|████████▊ | 7/8 [00:29\u003c00:04,  4.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1210.201038814,"data":"[gpu1] 100%|██████████| 8/8 [00:34\u003c00:00,  4.63s/it]\r\n"}
+,{"stream_name":"stdout","time":1210.201043254,"data":"[gpu1] 100%|██████████| 8/8 [00:34\u003c00:00,  4.29s/it]\r\n"}
+,{"stream_name":"stdout","time":1216.127380639,"data":"[gpu0]  38%|███▊      | 3/8 [00:17\u003c00:28,  5.62s/it]\r\n"}
+,{"stream_name":"stdout","time":1216.276089643,"data":"[gpu1] 09:30:59 [e1_C20] done in 40.2 s -\u003e /kaggle/working/dumpling_out/clips/e1_C20.mp4\r\n"}
+,{"stream_name":"stdout","time":1217.344823579,"data":"[gpu1] 09:31:00 [e2_C02] 49 frames 576x1024 steps=8 seed=9120 keyframes=[0, 48]\r\n"}
+,{"stream_name":"stdout","time":1217.446728562,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1219.038599539,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1221.149852612,"data":"[gpu0]  50%|█████     | 4/8 [00:24\u003c00:25,  6.47s/it]\r\n"}
+,{"stream_name":"stdout","time":1228.776880613,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1228.929088573,"data":"[gpu0]  62%|██████▎   | 5/8 [00:29\u003c00:17,  5.96s/it]\r\n"}
+,{"stream_name":"stdout","time":1234.288490633,"data":"[gpu0]  75%|███████▌  | 6/8 [00:37\u003c00:13,  6.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1237.567755866,"data":"[gpu1]  12%|█▎        | 1/8 [00:09\u003c01:08,  9.82s/it]\r\n"}
+,{"stream_name":"stdout","time":1239.536796695,"data":"[gpu0]  88%|████████▊ | 7/8 [00:43\u003c00:06,  6.18s/it]\r\n"}
+,{"stream_name":"stdout","time":1239.53684115,"data":"[gpu0] 100%|██████████| 8/8 [00:48\u003c00:00,  5.89s/it]\r\n"}
+,{"stream_name":"stdout","time":1239.53684571,"data":"[gpu0] 100%|██████████| 8/8 [00:48\u003c00:00,  6.04s/it]\r\n"}
+,{"stream_name":"stdout","time":1247.356476418,"data":"[gpu0] 09:31:30 [e2_C03] done in 57.5 s -\u003e /kaggle/working/dumpling_out/clips/e2_C03.mp4\r\n"}
+,{"stream_name":"stdout","time":1248.579535985,"data":"[gpu0] 09:31:32 [e2_C05] 33 frames 576x1024 steps=8 seed=9135 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1248.63409747,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1249.460244483,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1249.666291014,"data":"[gpu1]  25%|██▌       | 2/8 [00:18\u003c00:55,  9.23s/it]\r\n"}
+,{"stream_name":"stdout","time":1249.973044218,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]09:31:33 [e1_C12] post-processed on CPU in 68 s -\u003e /kaggle/working/dumpling_out/clips/e1_C12.mp4\r\n"}
+,{"stream_name":"stdout","time":1255.345438637,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1257.975565654,"data":"[gpu1]  38%|███▊      | 3/8 [00:30\u003c00:52, 10.53s/it]\r\n"}
+,{"stream_name":"stdout","time":1261.560678903,"data":"[gpu0]  12%|█▎        | 1/8 [00:05\u003c00:41,  5.91s/it]\r\n"}
+,{"stream_name":"stdout","time":1267.527254444,"data":"[gpu0]  25%|██▌       | 2/8 [00:12\u003c00:36,  6.10s/it]\r\n"}
+,{"stream_name":"stdout","time":1269.74731795,"data":"[gpu1]  50%|█████     | 4/8 [00:39\u003c00:38,  9.66s/it]\r\n"}
+,{"stream_name":"stdout","time":1275.212919317,"data":"[gpu0]  38%|███▊      | 3/8 [00:18\u003c00:30,  6.02s/it]\r\n"}
+,{"stream_name":"stdout","time":1278.097354523,"data":"[gpu1]  62%|██████▎   | 5/8 [00:50\u003c00:31, 10.42s/it]\r\n"}
+,{"stream_name":"stdout","time":1281.627566397,"data":"[gpu0]  50%|█████     | 4/8 [00:25\u003c00:26,  6.69s/it]\r\n"}
+,{"stream_name":"stdout","time":1287.112942754,"data":"[gpu0]  62%|██████▎   | 5/8 [00:32\u003c00:19,  6.57s/it]\r\n"}
+,{"stream_name":"stdout","time":1290.054124621,"data":"[gpu1]  75%|███████▌  | 6/8 [00:59\u003c00:19,  9.71s/it]\r\n"}
+,{"stream_name":"stdout","time":1295.519799332,"data":"[gpu0]  75%|███████▌  | 6/8 [00:37\u003c00:12,  6.21s/it]\r\n"}
+,{"stream_name":"stdout","time":1298.145700844,"data":"[gpu1]  88%|████████▊ | 7/8 [01:11\u003c00:10, 10.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1298.145738812,"data":"[gpu1] 100%|██████████| 8/8 [01:19\u003c00:00,  9.70s/it]\r\n"}
+,{"stream_name":"stdout","time":1298.145744145,"data":"[gpu1] 100%|██████████| 8/8 [01:19\u003c00:00,  9.90s/it]\r\n"}
+,{"stream_name":"stdout","time":1301.598506422,"data":"[gpu0]  88%|████████▊ | 7/8 [00:46\u003c00:06,  6.93s/it]\r\n"}
+,{"stream_name":"stdout","time":1301.598556624,"data":"[gpu0] 100%|██████████| 8/8 [00:52\u003c00:00,  6.66s/it]\r\n"}
+,{"stream_name":"stdout","time":1301.598564227,"data":"[gpu0] 100%|██████████| 8/8 [00:52\u003c00:00,  6.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1309.378928024,"data":"[gpu0] 09:32:32 [e2_C05] done in 59.6 s -\u003e /kaggle/working/dumpling_out/clips/e2_C05.mp4\r\n"}
+,{"stream_name":"stdout","time":1311.029343332,"data":"[gpu0] 09:32:34 [e2_C07] 57 frames 576x1024 steps=8 seed=9145 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":1311.086477512,"data":"[gpu1] 09:32:34 [e1_C11] post-processed on CPU in 131 s -\u003e /kaggle/working/dumpling_out/clips/e1_C11.mp4\r\n"}
+,{"stream_name":"stdout","time":1311.492732624,"data":"[gpu1] 09:32:35 [e2_C02] done in 92.0 s -\u003e /kaggle/working/dumpling_out/clips/e2_C02.mp4\r\n"}
+,{"stream_name":"stdout","time":1311.813998283,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1312.516072428,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1312.769020894,"data":"[gpu1] 09:32:36 [e2_C04] 41 frames 576x1024 steps=8 seed=9130 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":1312.819625638,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1314.845451199,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1322.373126373,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1323.236230781,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1330.870553866,"data":"[gpu1]  12%|█▎        | 1/8 [00:08\u003c00:58,  8.40s/it]\r\n"}
+,{"stream_name":"stdout","time":1330.967858471,"data":"[gpu0]  12%|█▎        | 1/8 [00:09\u003c01:08,  9.82s/it]\r\n"}
+,{"stream_name":"stdout","time":1342.191934294,"data":"[gpu1]  25%|██▌       | 2/8 [00:16\u003c00:47,  7.94s/it]\r\n"}
+,{"stream_name":"stdout","time":1342.6994924,"data":"[gpu0]  25%|██▌       | 2/8 [00:18\u003c00:54,  9.11s/it]\r\n"}
+,{"stream_name":"stdout","time":1349.117387987,"data":"[gpu1]  38%|███▊      | 3/8 [00:27\u003c00:47,  9.47s/it]\r\n"}
+,{"stream_name":"stdout","time":1353.059625151,"data":"[gpu0]  38%|███▊      | 3/8 [00:30\u003c00:51, 10.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1359.732624855,"data":"[gpu1]  50%|█████     | 4/8 [00:34\u003c00:33,  8.47s/it]\r\n"}
+,{"stream_name":"stdout","time":1361.804857828,"data":"[gpu0]  50%|█████     | 4/8 [00:40\u003c00:41, 10.32s/it]\r\n"}
+,{"stream_name":"stdout","time":1366.956144204,"data":"[gpu1]  62%|██████▎   | 5/8 [00:44\u003c00:27,  9.25s/it]\r\n"}
+,{"stream_name":"stdout","time":1373.774012975,"data":"[gpu0]  62%|██████▎   | 5/8 [00:49\u003c00:29,  9.76s/it]\r\n"}
+,{"stream_name":"stdout","time":1377.473438721,"data":"[gpu1]  75%|███████▌  | 6/8 [00:52\u003c00:17,  8.55s/it]\r\n"}
+,{"stream_name":"stdout","time":1381.520206981,"data":"[gpu0]  75%|███████▌  | 6/8 [01:01\u003c00:20, 10.49s/it]\r\n"}
+,{"stream_name":"stdout","time":1384.528277831,"data":"[gpu1]  88%|████████▊ | 7/8 [01:02\u003c00:09,  9.20s/it]\r\n"}
+,{"stream_name":"stdout","time":1384.528320982,"data":"[gpu1] 100%|██████████| 8/8 [01:09\u003c00:00,  8.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1384.528327766,"data":"[gpu1] 100%|██████████| 8/8 [01:09\u003c00:00,  8.71s/it]\r\n"}
+,{"stream_name":"stdout","time":1385.501813901,"data":"[gpu0]  88%|████████▊ | 7/8 [01:08\u003c00:09,  9.61s/it]09:33:49 [e1_C14] post-processed on CPU in 136 s -\u003e /kaggle/working/dumpling_out/clips/e1_C14.mp4\r\n"}
+,{"stream_name":"stdout","time":1390.733282936,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1390.733345644,"data":"[gpu0] 100%|██████████| 8/8 [01:18\u003c00:00,  9.48s/it]\r\n"}
+,{"stream_name":"stdout","time":1390.733351632,"data":"[gpu0] 100%|██████████| 8/8 [01:18\u003c00:00,  9.77s/it]\r\n"}
+,{"stream_name":"stdout","time":1395.162565846,"data":"[gpu1] 09:33:58 [e2_C04] done in 81.9 s -\u003e /kaggle/working/dumpling_out/clips/e2_C04.mp4\r\n"}
+,{"stream_name":"stdout","time":1396.074137634,"data":"[gpu1] 09:33:59 [e2_C06] 57 frames 480x832 steps=8 seed=9140 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":1396.381587151,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1397.54768128,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1401.889683373,"data":"[gpu0] 09:34:05 [e2_C07] done in 90.4 s -\u003e /kaggle/working/dumpling_out/clips/e2_C07.mp4\r\n"}
+,{"stream_name":"stdout","time":1402.954434418,"data":"[gpu0] 09:34:06 [e2_C09] 49 frames 576x1024 steps=8 seed=9155 keyframes=[0, 48]\r\n"}
+,{"stream_name":"stdout","time":1402.954469289,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1404.507125382,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1405.231875175,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1408.758933313,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:53,  7.70s/it]09:34:12 [e1_C13] post-processed on CPU in 98 s -\u003e /kaggle/working/dumpling_out/clips/e1_C13.mp4\r\n"}
+,{"stream_name":"stdout","time":1410.345891238,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1412.767385841,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1419.135985453,"data":"[gpu1]  25%|██▌       | 2/8 [00:12\u003c00:36,  6.17s/it]\r\n"}
+,{"stream_name":"stdout","time":1419.842822361,"data":"[gpu0]  12%|█▎        | 1/8 [00:08\u003c00:57,  8.26s/it]\r\n"}
+,{"stream_name":"stdout","time":1427.622897729,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:36,  7.35s/it]\r\n"}
+,{"stream_name":"stdout","time":1429.437192866,"data":"[gpu0]  25%|██▌       | 2/8 [00:15\u003c00:45,  7.56s/it]\r\n"}
+,{"stream_name":"stdout","time":1433.433018477,"data":"[gpu1]  50%|█████     | 4/8 [00:30\u003c00:31,  7.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1435.984518767,"data":"[gpu0]  38%|███▊      | 3/8 [00:24\u003c00:42,  8.50s/it]\r\n"}
+,{"stream_name":"stdout","time":1442.324992873,"data":"[gpu1]  62%|██████▎   | 5/8 [00:35\u003c00:21,  7.09s/it]\r\n"}
+,{"stream_name":"stdout","time":1445.661890084,"data":"[gpu0]  50%|█████     | 4/8 [00:31\u003c00:30,  7.72s/it]\r\n"}
+,{"stream_name":"stdout","time":1447.983986919,"data":"[gpu1]  75%|███████▌  | 6/8 [00:44\u003c00:15,  7.70s/it]\r\n"}
+,{"stream_name":"stdout","time":1455.104220277,"data":"[gpu0]  62%|██████▎   | 5/8 [00:41\u003c00:25,  8.43s/it]\r\n"}
+,{"stream_name":"stdout","time":1456.316712325,"data":"[gpu1]  88%|████████▊ | 7/8 [00:50\u003c00:07,  7.04s/it]\r\n"}
+,{"stream_name":"stdout","time":1456.316744503,"data":"[gpu1] 100%|██████████| 8/8 [00:58\u003c00:00,  7.45s/it]\r\n"}
+,{"stream_name":"stdout","time":1456.316756812,"data":"[gpu1] 100%|██████████| 8/8 [00:58\u003c00:00,  7.35s/it]\r\n"}
+,{"stream_name":"stdout","time":1461.371671405,"data":"[gpu0]  75%|███████▌  | 6/8 [00:50\u003c00:17,  8.77s/it]\r\n"}
+,{"stream_name":"stdout","time":1464.48635889,"data":"[gpu1] 09:35:08 [e2_C06] done in 67.3 s -\u003e /kaggle/working/dumpling_out/clips/e2_C06.mp4\r\n"}
+,{"stream_name":"stdout","time":1465.554428907,"data":"[gpu1] 09:35:09 [e2_C08] 25 frames 576x1024 steps=8 seed=9150 keyframes=[0, 24]\r\n"}
+,{"stream_name":"stdout","time":1465.605543058,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1467.303664635,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1471.974362819,"data":"[gpu0]  88%|████████▊ | 7/8 [00:56\u003c00:07,  7.96s/it]\r\n"}
+,{"stream_name":"stdout","time":1471.97442324,"data":"[gpu0] 100%|██████████| 8/8 [01:07\u003c00:00,  8.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1471.974433228,"data":"[gpu0] 100%|██████████| 8/8 [01:07\u003c00:00,  8.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1473.191641646,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1479.045432653,"data":"[gpu1]  12%|█▎        | 1/8 [00:05\u003c00:41,  5.94s/it]\r\n"}
+,{"stream_name":"stdout","time":1481.301379647,"data":"[gpu0] 09:35:24 [e2_C09] done in 76.3 s -\u003e /kaggle/working/dumpling_out/clips/e2_C09.mp4\r\n"}
+,{"stream_name":"stdout","time":1482.419381642,"data":"[gpu0] 09:35:25 [e2_C11] 57 frames 576x1024 steps=8 seed=9165 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":1482.726460522,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1483.891193898,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1484.598212915,"data":"[gpu1]  25%|██▌       | 2/8 [00:11\u003c00:35,  5.88s/it]\r\n"}
+,{"stream_name":"stdout","time":1491.978396836,"data":"[gpu1]  38%|███▊      | 3/8 [00:17\u003c00:28,  5.73s/it]\r\n"}
+,{"stream_name":"stdout","time":1493.290369581,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1497.287913885,"data":"[gpu1]  50%|█████     | 4/8 [00:24\u003c00:25,  6.38s/it]\r\n"}
+,{"stream_name":"stdout","time":1500.857574895,"data":"[gpu0]  12%|█▎        | 1/8 [00:09\u003c01:05,  9.43s/it]\r\n"}
+,{"stream_name":"stdout","time":1502.754642611,"data":"[gpu1]  62%|██████▎   | 5/8 [00:30\u003c00:17,  6.00s/it]\r\n"}
+,{"stream_name":"stdout","time":1510.192447004,"data":"[gpu1]  75%|███████▌  | 6/8 [00:35\u003c00:11,  5.82s/it]\r\n"}
+,{"stream_name":"stdout","time":1511.557479326,"data":"[gpu0]  25%|██▌       | 2/8 [00:16\u003c00:49,  8.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1515.354006016,"data":"[gpu1]  88%|████████▊ | 7/8 [00:42\u003c00:06,  6.34s/it]\r\n"}
+,{"stream_name":"stdout","time":1515.354062284,"data":"[gpu1] 100%|██████████| 8/8 [00:48\u003c00:00,  5.96s/it]\r\n"}
+,{"stream_name":"stdout","time":1515.354067736,"data":"[gpu1] 100%|██████████| 8/8 [00:48\u003c00:00,  6.01s/it]\r\n"}
+,{"stream_name":"stdout","time":1522.101703654,"data":"[gpu1] 09:36:05 [e2_C08] done in 56.4 s -\u003e /kaggle/working/dumpling_out/clips/e2_C08.mp4\r\n"}
+,{"stream_name":"stdout","time":1522.558649042,"data":"[gpu0]  38%|███▊      | 3/8 [00:27\u003c00:47,  9.42s/it]\r\n"}
+,{"stream_name":"stdout","time":1523.06504531,"data":"[gpu1] 09:36:06 [e2_C10] 25 frames 576x1024 steps=8 seed=9160 keyframes=[0, 24]\r\n"}
+,{"stream_name":"stdout","time":1523.116550191,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1524.78575742,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1530.750670921,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1532.827903944,"data":"[gpu0]  50%|█████     | 4/8 [00:38\u003c00:40, 10.03s/it]\r\n"}
+,{"stream_name":"stdout","time":1536.976643999,"data":"[gpu1]  12%|█▎        | 1/8 [00:05\u003c00:41,  5.97s/it]\r\n"}
+,{"stream_name":"stdout","time":1537.076177044,"data":"[gpu0]  62%|██████▎   | 5/8 [00:48\u003c00:30, 10.11s/it]09:36:20 [e1_C16] post-processed on CPU in 152 s -\u003e /kaggle/working/dumpling_out/clips/e1_C16.mp4\r\n"}
+,{"stream_name":"stdout","time":1538.966303563,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1540.960599552,"data":"[gpu1]  25%|██▌       | 2/8 [00:12\u003c00:36,  6.13s/it]\r\n"}
+,{"stream_name":"stdout","time":1542.553859104,"data":"[gpu1]  38%|███▊      | 3/8 [00:16\u003c00:25,  5.14s/it]09:36:26 [e1_C15] post-processed on CPU in 134 s -\u003e /kaggle/working/dumpling_out/clips/e1_C15.mp4\r\n"}
+,{"stream_name":"stdout","time":1546.872919335,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1551.180580505,"data":"[gpu0]  75%|███████▌  | 6/8 [00:55\u003c00:17,  8.76s/it]\r\n"}
+,{"stream_name":"stdout","time":1553.204458288,"data":"[gpu1]  50%|█████     | 4/8 [00:22\u003c00:21,  5.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1559.177422759,"data":"[gpu0]  88%|████████▊ | 7/8 [01:07\u003c00:09,  9.89s/it]\r\n"}
+,{"stream_name":"stdout","time":1559.17745828,"data":"[gpu0] 100%|██████████| 8/8 [01:15\u003c00:00,  9.29s/it]\r\n"}
+,{"stream_name":"stdout","time":1559.177487989,"data":"[gpu0] 100%|██████████| 8/8 [01:15\u003c00:00,  9.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1561.560125597,"data":"[gpu1]  62%|██████▎   | 5/8 [00:28\u003c00:17,  5.76s/it]\r\n"}
+,{"stream_name":"stdout","time":1567.416793305,"data":"[gpu1]  75%|███████▌  | 6/8 [00:36\u003c00:13,  6.64s/it]\r\n"}
+,{"stream_name":"stdout","time":1572.103205919,"data":"[gpu0] 09:36:55 [e2_C11] done in 88.0 s -\u003e /kaggle/working/dumpling_out/clips/e2_C11.mp4\r\n"}
+,{"stream_name":"stdout","time":1573.014580758,"data":"[gpu0] 09:36:56 [e2_C13] 41 frames 480x832 steps=8 seed=9175 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":1573.571899997,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1574.077617604,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1574.231491589,"data":"[gpu1]  88%|████████▊ | 7/8 [00:42\u003c00:06,  6.38s/it]\r\n"}
+,{"stream_name":"stdout","time":1574.231530535,"data":"[gpu1] 100%|██████████| 8/8 [00:49\u003c00:00,  6.53s/it]\r\n"}
+,{"stream_name":"stdout","time":1574.23153481,"data":"[gpu1] 100%|██████████| 8/8 [00:49\u003c00:00,  6.18s/it]\r\n"}
+,{"stream_name":"stdout","time":1579.402885221,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1580.830637774,"data":"[gpu1] 09:37:04 [e2_C10] done in 57.5 s -\u003e /kaggle/working/dumpling_out/clips/e2_C10.mp4\r\n"}
+,{"stream_name":"stdout","time":1581.842531538,"data":"[gpu1] 09:37:05 [e2_C12] 41 frames 480x832 steps=8 seed=9170 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":1581.842563803,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1583.06202275,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1583.517316812,"data":"[gpu0]  12%|█▎        | 1/8 [00:05\u003c00:37,  5.30s/it]\r\n"}
+,{"stream_name":"stdout","time":1589.237066668,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1590.757146021,"data":"[gpu0]  25%|██▌       | 2/8 [00:09\u003c00:27,  4.60s/it]\r\n"}
+,{"stream_name":"stdout","time":1595.209477622,"data":"[gpu1]  12%|█▎        | 1/8 [00:06\u003c00:43,  6.17s/it]\r\n"}
+,{"stream_name":"stdout","time":1596.071611381,"data":"[gpu0]  38%|███▊      | 3/8 [00:16\u003c00:29,  5.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1600.869271676,"data":"[gpu1]  25%|██▌       | 2/8 [00:12\u003c00:36,  6.08s/it]\r\n"}
+,{"stream_name":"stdout","time":1600.869301344,"data":"[gpu0]  50%|█████     | 4/8 [00:22\u003c00:22,  5.63s/it]\r\n"}
+,{"stream_name":"stdout","time":1606.287169909,"data":"[gpu0]  62%|██████▎   | 5/8 [00:26\u003c00:15,  5.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1606.796107539,"data":"[gpu1]  38%|███▊      | 3/8 [00:17\u003c00:29,  5.85s/it]\r\n"}
+,{"stream_name":"stdout","time":1611.597271048,"data":"[gpu0]  75%|███████▌  | 6/8 [00:32\u003c00:10,  5.35s/it]\r\n"}
+,{"stream_name":"stdout","time":1612.963227474,"data":"[gpu1]  50%|█████     | 4/8 [00:23\u003c00:23,  5.91s/it]\r\n"}
+,{"stream_name":"stdout","time":1616.85292173,"data":"[gpu0]  88%|████████▊ | 7/8 [00:37\u003c00:05,  5.35s/it]\r\n"}
+,{"stream_name":"stdout","time":1616.852987588,"data":"[gpu0] 100%|██████████| 8/8 [00:42\u003c00:00,  5.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1616.852993706,"data":"[gpu0] 100%|██████████| 8/8 [00:42\u003c00:00,  5.34s/it]\r\n"}
+,{"stream_name":"stdout","time":1621.051325592,"data":"[gpu1]  62%|██████▎   | 5/8 [00:29\u003c00:17,  6.00s/it]\r\n"}
+,{"stream_name":"stdout","time":1624.03089664,"data":"[gpu0] 09:37:47 [e2_C13] done in 50.0 s -\u003e /kaggle/working/dumpling_out/clips/e2_C13.mp4\r\n"}
+,{"stream_name":"stdout","time":1624.959127232,"data":"[gpu0] 09:37:48 [e1_C19] post-processed on CPU in 88 s -\u003e /kaggle/working/dumpling_out/clips/e1_C19.mp4\r\n"}
+,{"stream_name":"stdout","time":1625.163618695,"data":"[gpu0] 09:37:48 [e2_C15] 33 frames 576x1024 steps=8 seed=9185 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1625.219094838,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1626.034273956,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1627.146699677,"data":"[gpu1]  75%|███████▌  | 6/8 [00:37\u003c00:13,  6.70s/it]\r\n"}
+,{"stream_name":"stdout","time":1632.034239495,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1632.3588133,"data":"[gpu1]  88%|████████▊ | 7/8 [00:44\u003c00:06,  6.51s/it]\r\n"}
+,{"stream_name":"stdout","time":1632.35884831,"data":"[gpu1] 100%|██████████| 8/8 [00:49\u003c00:00,  6.09s/it]\r\n"}
+,{"stream_name":"stdout","time":1632.358853203,"data":"[gpu1] 100%|██████████| 8/8 [00:49\u003c00:00,  6.16s/it]\r\n"}
+,{"stream_name":"stdout","time":1637.430479031,"data":"[gpu0]  12%|█▎        | 1/8 [00:05\u003c00:41,  5.98s/it]\r\n"}
+,{"stream_name":"stdout","time":1639.125325768,"data":"[gpu1] 09:38:02 [e2_C12] done in 57.3 s -\u003e /kaggle/working/dumpling_out/clips/e2_C12.mp4\r\n"}
+,{"stream_name":"stdout","time":1640.246898655,"data":"[gpu1] 09:38:03 [e2_C14] 33 frames 576x1024 steps=8 seed=9180 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1640.294321382,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1641.762450463,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1642.878030121,"data":"[gpu0]  25%|██▌       | 2/8 [00:11\u003c00:33,  5.65s/it]\r\n"}
+,{"stream_name":"stdout","time":1648.134631815,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]09:38:11 [e1_C17] post-processed on CPU in 106 s -\u003e /kaggle/working/dumpling_out/clips/e1_C17.mp4\r\n"}
+,{"stream_name":"stdout","time":1648.596497854,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1650.67974011,"data":"[gpu0]  38%|███▊      | 3/8 [00:16\u003c00:27,  5.56s/it]\r\n"}
+,{"stream_name":"stdout","time":1654.632234327,"data":"[gpu1]  12%|█▎        | 1/8 [00:06\u003c00:47,  6.81s/it]\r\n"}
+,{"stream_name":"stdout","time":1656.151393395,"data":"[gpu0]  50%|█████     | 4/8 [00:24\u003c00:25,  6.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1663.022553971,"data":"[gpu1]  25%|██▌       | 2/8 [00:12\u003c00:38,  6.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1663.753598362,"data":"[gpu0]  62%|██████▎   | 5/8 [00:30\u003c00:18,  6.08s/it]\r\n"}
+,{"stream_name":"stdout","time":1668.875113428,"data":"[gpu0]  75%|███████▌  | 6/8 [00:37\u003c00:13,  6.61s/it]\r\n"}
+,{"stream_name":"stdout","time":1669.032135574,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:36,  7.27s/it]\r\n"}
+,{"stream_name":"stdout","time":1676.161666802,"data":"[gpu0]  88%|████████▊ | 7/8 [00:42\u003c00:06,  6.12s/it]\r\n"}
+,{"stream_name":"stdout","time":1676.16171598,"data":"[gpu0] 100%|██████████| 8/8 [00:50\u003c00:00,  6.50s/it]\r\n"}
+,{"stream_name":"stdout","time":1676.161724201,"data":"[gpu0] 100%|██████████| 8/8 [00:50\u003c00:00,  6.27s/it]\r\n"}
+,{"stream_name":"stdout","time":1677.377079483,"data":"[gpu1]  50%|█████     | 4/8 [00:27\u003c00:27,  6.77s/it]\r\n"}
+,{"stream_name":"stdout","time":1682.232487929,"data":"[gpu0] 09:38:45 [e2_C15] done in 56.8 s -\u003e /kaggle/working/dumpling_out/clips/e2_C15.mp4\r\n"}
+,{"stream_name":"stdout","time":1683.100506709,"data":"[gpu1]  62%|██████▎   | 5/8 [00:35\u003c00:22,  7.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1683.30010306,"data":"[gpu0] 09:38:46 [e2_C17] 41 frames 576x1024 steps=8 seed=9195 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":1683.655285037,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1685.176301377,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1691.204078242,"data":"[gpu1]  75%|███████▌  | 6/8 [00:41\u003c00:13,  6.80s/it]\r\n"}
+,{"stream_name":"stdout","time":1692.22464608,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1697.416739121,"data":"[gpu1]  88%|████████▊ | 7/8 [00:49\u003c00:07,  7.23s/it]\r\n"}
+,{"stream_name":"stdout","time":1697.416772674,"data":"[gpu1] 100%|██████████| 8/8 [00:55\u003c00:00,  6.86s/it]\r\n"}
+,{"stream_name":"stdout","time":1697.416777873,"data":"[gpu1] 100%|██████████| 8/8 [00:55\u003c00:00,  6.94s/it]\r\n"}
+,{"stream_name":"stdout","time":1697.424014176,"data":"[gpu0]  12%|█▎        | 1/8 [00:07\u003c00:49,  7.06s/it]\r\n"}
+,{"stream_name":"stdout","time":1698.393786044,"data":"[gpu0]  25%|██▌       | 2/8 [00:12\u003c00:35,  5.95s/it]09:39:01 [e2_C01] post-processed on CPU in 73 s -\u003e /kaggle/working/dumpling_out/clips/e2_C01.mp4\r\n"}
+,{"stream_name":"stdout","time":1705.481350208,"data":"[gpu1] 09:39:09 [e2_C14] done in 65.1 s -\u003e /kaggle/working/dumpling_out/clips/e2_C14.mp4\r\n"}
+,{"stream_name":"stdout","time":1705.988595841,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1706.346379567,"data":"[gpu1] 09:39:09 [e2_C16] 57 frames 480x832 steps=8 seed=9190 keyframes=[0, 56]\r\n"}
+,{"stream_name":"stdout","time":1706.34642002,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1707.359163763,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1712.620278066,"data":"[gpu0]  38%|███▊      | 3/8 [00:20\u003c00:35,  7.16s/it]\r\n"}
+,{"stream_name":"stdout","time":1714.641371337,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1720.602798355,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:50,  7.24s/it]\r\n"}
+,{"stream_name":"stdout","time":1722.169840201,"data":"[gpu0]  50%|█████     | 4/8 [00:27\u003c00:27,  6.95s/it]\r\n"}
+,{"stream_name":"stdout","time":1728.881118213,"data":"[gpu0]  62%|██████▎   | 5/8 [00:37\u003c00:23,  7.90s/it]\r\n"}
+,{"stream_name":"stdout","time":1728.994745964,"data":"[gpu1]  25%|██▌       | 2/8 [00:13\u003c00:38,  6.49s/it]\r\n"}
+,{"stream_name":"stdout","time":1734.580440047,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:36,  7.37s/it]09:39:38 [e1_C20] post-processed on CPU in 86 s -\u003e /kaggle/working/dumpling_out/clips/e1_C20.mp4\r\n"}
+,{"stream_name":"stdout","time":1734.733087625,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1735.545233391,"data":"[gpu0]  75%|███████▌  | 6/8 [00:43\u003c00:14,  7.47s/it]\r\n"}
+,{"stream_name":"stdout","time":1742.938269122,"data":"[gpu1]  50%|█████     | 4/8 [00:27\u003c00:26,  6.73s/it]\r\n"}
+,{"stream_name":"stdout","time":1745.309758619,"data":"[gpu0]  88%|████████▊ | 7/8 [00:50\u003c00:07,  7.22s/it]\r\n"}
+,{"stream_name":"stdout","time":1745.309820203,"data":"[gpu0] 100%|██████████| 8/8 [01:00\u003c00:00,  8.04s/it]\r\n"}
+,{"stream_name":"stdout","time":1745.309825446,"data":"[gpu0] 100%|██████████| 8/8 [01:00\u003c00:00,  7.52s/it]\r\n"}
+,{"stream_name":"stdout","time":1750.006293261,"data":"[gpu1]  62%|██████▎   | 5/8 [00:35\u003c00:21,  7.26s/it]\r\n"}
+,{"stream_name":"stdout","time":1752.666851141,"data":"[gpu0] 09:39:56 [e2_C17] done in 68.9 s -\u003e /kaggle/working/dumpling_out/clips/e2_C17.mp4\r\n"}
+,{"stream_name":"stdout","time":1754.087218438,"data":"[gpu0] 09:39:57 [e2_C19] 49 frames 576x1024 steps=8 seed=9205 keyframes=[0, 48]\r\n"}
+,{"stream_name":"stdout","time":1754.087273327,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1755.395133149,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1759.137088814,"data":"[gpu1]  75%|███████▌  | 6/8 [00:42\u003c00:14,  7.19s/it]\r\n"}
+,{"stream_name":"stdout","time":1763.942283583,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1765.814340158,"data":"[gpu1]  88%|████████▊ | 7/8 [00:51\u003c00:07,  7.81s/it]\r\n"}
+,{"stream_name":"stdout","time":1765.814366888,"data":"[gpu1] 100%|██████████| 8/8 [00:58\u003c00:00,  7.46s/it]\r\n"}
+,{"stream_name":"stdout","time":1765.814371243,"data":"[gpu1] 100%|██████████| 8/8 [00:58\u003c00:00,  7.31s/it]\r\n"}
+,{"stream_name":"stdout","time":1771.328106514,"data":"[gpu0]  12%|█▎        | 1/8 [00:08\u003c00:59,  8.55s/it]\r\n"}
+,{"stream_name":"stdout","time":1775.2546532,"data":"[gpu1] 09:40:18 [e2_C16] done in 68.2 s -\u003e /kaggle/working/dumpling_out/clips/e2_C16.mp4\r\n"}
+,{"stream_name":"stdout","time":1776.268169404,"data":"[gpu1] 09:40:19 [e2_C18] 33 frames 576x1024 steps=8 seed=9200 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1776.625291796,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1778.137319349,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1782.24197413,"data":"[gpu0]  25%|██▌       | 2/8 [00:15\u003c00:47,  7.86s/it]\r\n"}
+,{"stream_name":"stdout","time":1785.523773736,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1789.063547326,"data":"[gpu0]  38%|███▊      | 3/8 [00:26\u003c00:46,  9.25s/it]\r\n"}
+,{"stream_name":"stdout","time":1792.489856398,"data":"[gpu1]  12%|█▎        | 1/8 [00:07\u003c00:51,  7.41s/it]\r\n"}
+,{"stream_name":"stdout","time":1797.460617042,"data":"[gpu0]  50%|█████     | 4/8 [00:33\u003c00:33,  8.29s/it]\r\n"}
+,{"stream_name":"stdout","time":1798.432813888,"data":"[gpu0]  62%|██████▎   | 5/8 [00:42\u003c00:24,  8.33s/it]09:40:42 [e2_C03] post-processed on CPU in 100 s -\u003e /kaggle/working/dumpling_out/clips/e2_C03.mp4\r\n"}
+,{"stream_name":"stdout","time":1799.250429991,"data":"[gpu1]  25%|██▌       | 2/8 [00:14\u003c00:42,  7.12s/it]\r\n"}
+,{"stream_name":"stdout","time":1806.729851808,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1808.448454985,"data":"[gpu1]  38%|███▊      | 3/8 [00:21\u003c00:34,  6.96s/it]\r\n"}
+,{"stream_name":"stdout","time":1814.5606211,"data":"[gpu0]  75%|███████▌  | 6/8 [00:51\u003c00:17,  8.66s/it]\r\n"}
+,{"stream_name":"stdout","time":1814.865957795,"data":"[gpu1]  50%|█████     | 4/8 [00:30\u003c00:31,  7.85s/it]\r\n"}
+,{"stream_name":"stdout","time":1824.529088882,"data":"[gpu1]  62%|██████▎   | 5/8 [00:36\u003c00:22,  7.34s/it]\r\n"}
+,{"stream_name":"stdout","time":1824.824875655,"data":"[gpu0]  88%|████████▊ | 7/8 [00:59\u003c00:08,  8.39s/it]\r\n"}
+,{"stream_name":"stdout","time":1824.824905143,"data":"[gpu0] 100%|██████████| 8/8 [01:09\u003c00:00,  8.97s/it]\r\n"}
+,{"stream_name":"stdout","time":1824.824909826,"data":"[gpu0] 100%|██████████| 8/8 [01:09\u003c00:00,  8.68s/it]\r\n"}
+,{"stream_name":"stdout","time":1830.598559624,"data":"[gpu1]  75%|███████▌  | 6/8 [00:46\u003c00:16,  8.11s/it]\r\n"}
+,{"stream_name":"stdout","time":1834.451921378,"data":"[gpu0] 09:41:18 [e2_C19] done in 79.9 s -\u003e /kaggle/working/dumpling_out/clips/e2_C19.mp4\r\n"}
+,{"stream_name":"stdout","time":1835.417995556,"data":"[gpu0] 09:41:18 [e2_C21] 41 frames 576x1024 steps=8 seed=9215 keyframes=[0, 40]\r\n"}
+,{"stream_name":"stdout","time":1835.926506757,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1837.23975387,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1837.745341909,"data":"[gpu1]  88%|████████▊ | 7/8 [00:52\u003c00:07,  7.46s/it]\r\n"}
+,{"stream_name":"stdout","time":1837.745378614,"data":"[gpu1] 100%|██████████| 8/8 [00:59\u003c00:00,  7.35s/it]\r\n"}
+,{"stream_name":"stdout","time":1837.745384572,"data":"[gpu1] 100%|██████████| 8/8 [00:59\u003c00:00,  7.45s/it]\r\n"}
+,{"stream_name":"stdout","time":1844.687372843,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1846.837022264,"data":"[gpu1] 09:41:30 [e2_C18] done in 69.9 s -\u003e /kaggle/working/dumpling_out/clips/e2_C18.mp4\r\n"}
+,{"stream_name":"stdout","time":1847.897843934,"data":"[gpu1] 09:41:31 [e2_C20] 25 frames 576x1024 steps=8 seed=9210 keyframes=[0, 24]\r\n"}
+,{"stream_name":"stdout","time":1847.897879613,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1849.366450853,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1852.30244664,"data":"[gpu0]  12%|█▎        | 1/8 [00:07\u003c00:52,  7.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1855.824058917,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1858.616095694,"data":"[gpu0]  25%|██▌       | 2/8 [00:15\u003c00:45,  7.55s/it]\r\n"}
+,{"stream_name":"stdout","time":1862.566127904,"data":"[gpu1]  12%|█▎        | 1/8 [00:06\u003c00:45,  6.44s/it]\r\n"}
+,{"stream_name":"stdout","time":1868.226228156,"data":"[gpu0]  38%|███▊      | 3/8 [00:21\u003c00:34,  6.98s/it]\r\n"}
+,{"stream_name":"stdout","time":1868.588576925,"data":"[gpu1]  25%|██▌       | 2/8 [00:13\u003c00:39,  6.62s/it]\r\n"}
+,{"stream_name":"stdout","time":1872.618072065,"data":"[gpu1]  38%|███▊      | 3/8 [00:19\u003c00:31,  6.35s/it]09:41:56 [e2_C02] post-processed on CPU in 138 s -\u003e /kaggle/working/dumpling_out/clips/e2_C02.mp4\r\n"}
+,{"stream_name":"stdout","time":1872.924022067,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1875.112095452,"data":"[gpu0]  50%|█████     | 4/8 [00:30\u003c00:32,  8.01s/it]\r\n"}
+,{"stream_name":"stdout","time":1879.362507608,"data":"[gpu1]  50%|█████     | 4/8 [00:23\u003c00:22,  5.56s/it]\r\n"}
+,{"stream_name":"stdout","time":1881.745327063,"data":"[gpu0]  62%|██████▎   | 5/8 [00:37\u003c00:22,  7.62s/it]\r\n"}
+,{"stream_name":"stdout","time":1887.868888648,"data":"[gpu1]  62%|██████▎   | 5/8 [00:29\u003c00:17,  5.87s/it]\r\n"}
+,{"stream_name":"stdout","time":1891.536280804,"data":"[gpu0]  75%|███████▌  | 6/8 [00:44\u003c00:14,  7.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1893.557106474,"data":"[gpu1]  75%|███████▌  | 6/8 [00:38\u003c00:13,  6.76s/it]\r\n"}
+,{"stream_name":"stdout","time":1896.605445145,"data":"[gpu0]  88%|████████▊ | 7/8 [00:54\u003c00:08,  8.10s/it]\r\n"}
+,{"stream_name":"stdout","time":1896.605492545,"data":"[gpu0] 100%|██████████| 8/8 [00:59\u003c00:00,  7.13s/it]\r\n"}
+,{"stream_name":"stdout","time":1896.60550002,"data":"[gpu0] 100%|██████████| 8/8 [00:59\u003c00:00,  7.42s/it]\r\n"}
+,{"stream_name":"stdout","time":1898.151828112,"data":"[gpu0] 09:42:21 [e2_C05] post-processed on CPU in 100 s -\u003e /kaggle/working/dumpling_out/clips/e2_C05.mp4\r\n"}
+,{"stream_name":"stdout","time":1899.829904819,"data":"[gpu1]  88%|████████▊ | 7/8 [00:44\u003c00:06,  6.42s/it]\r\n"}
+,{"stream_name":"stdout","time":1899.829965333,"data":"[gpu1] 100%|██████████| 8/8 [00:50\u003c00:00,  6.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1899.829972674,"data":"[gpu1] 100%|██████████| 8/8 [00:50\u003c00:00,  6.30s/it]\r\n"}
+,{"stream_name":"stdout","time":1905.136311167,"data":"[gpu0] 09:42:28 [e2_C21] done in 68.7 s -\u003e /kaggle/working/dumpling_out/clips/e2_C21.mp4\r\n"}
+,{"stream_name":"stdout","time":1906.319340714,"data":"[gpu0] 09:42:29 [e2_C23] 33 frames 480x832 steps=8 seed=9225 keyframes=[0, 32]\r\n"}
+,{"stream_name":"stdout","time":1906.429124126,"data":"[gpu0] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1906.989958607,"data":"[gpu1] 09:42:30 [e2_C20] done in 58.8 s -\u003e /kaggle/working/dumpling_out/clips/e2_C20.mp4\r\n"}
+,{"stream_name":"stdout","time":1907.499024228,"data":"[gpu0] \r\n"}
+,{"stream_name":"stdout","time":1908.061645062,"data":"[gpu1] 09:42:31 [e2_C22] 25 frames 576x1024 steps=8 seed=9220 keyframes=[0, 24]\r\n"}
+,{"stream_name":"stdout","time":1908.110077545,"data":"[gpu1] `timesteps` were passed without `sigmas`. The timesteps are used as given, while the sigmas derived from them go through the scheduler's shifting, so the two may not be consistent. Pass `sigmas` to get a shifted schedule, or pass both `sigmas` and `timesteps` to control them separately.\r\n"}
+,{"stream_name":"stdout","time":1910.196541052,"data":"[gpu1] \r\n"}
+,{"stream_name":"stdout","time":1911.565212001,"data":"[gpu0]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1916.522161293,"data":"[gpu1]   0%|          | 0/8 [00:00\u003c?, ?it/s]\r\n"}
+,{"stream_name":"stdout","time":1916.727391438,"data":"[gpu0]  12%|█▎        | 1/8 [00:04\u003c00:28,  4.10s/it]\r\n"}
+,{"stream_name":"stdout","time":1919.897246822,"data":"[gpu0]  25%|██▌       | 2/8 [00:09\u003c00:28,  4.73s/it]\r\n"}
+,{"stream_name":"stdout","time":1922.141730819,"data":"[gpu1]  12%|█▎        | 1/8 [00:06\u003c00:44,  6.36s/it]\r\n"}
+,{"stream_name":"stdout","time":1924.566159108,"data":"[gpu0]  38%|███▊      | 3/8 [00:12\u003c00:19,  3.99s/it]\r\n"}
+,{"stream_name":"stdout","time":1927.955434821,"data":"[gpu1]  25%|██▌       | 2/8 [00:11\u003c00:35,  5.91s/it]\r\n"}
+,{"stream_name":"stdout","time":1930.735359977,"data":"[gpu0]  50%|█████     | 4/8 [00:17\u003c00:17,  4.28s/it]\r\n"}
+,{"stream_name":"stdout","time":1934.325459867,"data":"[gpu1]  38%|███▊      | 3/8 [00:17\u003c00:29,  5.88s/it]\r\n"}
+,{"stream_name":"stdout","time":1935.33784502,"data":"[gpu0]  62%|██████▎   | 5/8 [00:23\u003c00:14,  4.96s/it]\r\n"}
+,{"stream_name":"stdout","time":1940.145405766,"data":"[gpu0]  75%|███████▌  | 6/8 [00:27\u003c00:09,  4.84s/it]\r\n"}
+,{"stream_name":"stdout","time":1942.014630333,"data":"[gpu1]  50%|█████     | 4/8 [00:24\u003c00:24,  6.07s/it]\r\n"}
+,{"stream_name":"stdout","time":1944.651669888,"data":"[gpu0]  88%|████████▊ | 7/8 [00:32\u003c00:04,  4.83s/it]\r\n"}
+,{"stream_name":"stdout","time":1944.651707,"data":"[gpu0] 100%|██████████| 8/8 [00:37\u003c00:00,  4.71s/it]\r\n"}
+,{"stream_name":"stdout","time":1944.651712396,"data":"[gpu0] 100%|██████████| 8/8 [00:37\u003c00:00,  4.64s/it]\r\n"}
+,{"stream_name":"stdout","time":1947.89273381,"data":"[gpu1]  62%|██████▎   | 5/8 [00:31\u003c00:19,  6.65s/it]\r\n"}
+,{"stream_name":"stdout","time":1949.578551513,"data":"[gpu0] 09:43:13 [e2_C23] done in 43.4 s -\u003e /kaggle/working/dumpling_out/clips/e2_C23.mp4\r\n"}
+,{"stream_name":"stdout","time":1956.274827613,"data":"[gpu1]  75%|███████▌  | 6/8 [00:37\u003c00:12,  6.39s/it]\r\n"}
+,{"stream_name":"stdout","time":1961.625747925,"data":"[gpu1]  88%|████████▊ | 7/8 [00:46\u003c00:07,  7.02s/it]\r\n"}
+,{"stream_name":"stdout","time":1961.625799443,"data":"[gpu1] 100%|██████████| 8/8 [00:51\u003c00:00,  6.50s/it]\r\n"}
+,{"stream_name":"stdout","time":1961.625812377,"data":"[gpu1] 100%|██████████| 8/8 [00:51\u003c00:00,  6.43s/it]\r\n"}
+,{"stream_name":"stdout","time":1968.716673571,"data":"[gpu1] 09:43:32 [e2_C22] done in 60.6 s -\u003e /kaggle/working/dumpling_out/clips/e2_C22.mp4\r\n"}
+,{"stream_name":"stdout","time":1974.843598317,"data":"[gpu1] 09:43:38 [e2_C04] post-processed on CPU in 102 s -\u003e /kaggle/working/dumpling_out/clips/e2_C04.mp4\r\n"}
+,{"stream_name":"stdout","time":1987.95189962,"data":"[gpu0] 09:43:51 [e2_C07] post-processed on CPU in 90 s -\u003e /kaggle/working/dumpling_out/clips/e2_C07.mp4\r\n"}
+,{"stream_name":"stdout","time":2023.906751327,"data":"[gpu1] 09:44:27 [e2_C06] post-processed on CPU in 49 s -\u003e /kaggle/working/dumpling_out/clips/e2_C06.mp4\r\n"}
+,{"stream_name":"stdout","time":2043.49233925,"data":"[gpu0] 09:44:47 [e2_C09] post-processed on CPU in 56 s -\u003e /kaggle/working/dumpling_out/clips/e2_C09.mp4\r\n"}
+,{"stream_name":"stdout","time":2054.10604942,"data":"[gpu1] 09:44:57 [e2_C08] post-processed on CPU in 30 s -\u003e /kaggle/working/dumpling_out/clips/e2_C08.mp4\r\n"}
+,{"stream_name":"stdout","time":2082.319767524,"data":"[gpu1] 09:45:25 [e2_C10] post-processed on CPU in 28 s -\u003e /kaggle/working/dumpling_out/clips/e2_C10.mp4\r\n"}
+,{"stream_name":"stdout","time":2106.824286068,"data":"[gpu0] 09:45:50 [e2_C11] post-processed on CPU in 63 s -\u003e /kaggle/working/dumpling_out/clips/e2_C11.mp4\r\n"}
+,{"stream_name":"stdout","time":2117.525386563,"data":"[gpu1] 09:46:01 [e2_C12] post-processed on CPU in 35 s -\u003e /kaggle/working/dumpling_out/clips/e2_C12.mp4\r\n"}
+,{"stream_name":"stdout","time":2139.845097982,"data":"[gpu0] 09:46:23 [e2_C13] post-processed on CPU in 33 s -\u003e /kaggle/working/dumpling_out/clips/e2_C13.mp4\r\n"}
+,{"stream_name":"stdout","time":2155.693359327,"data":"[gpu1] 09:46:39 [e2_C14] post-processed on CPU in 38 s -\u003e /kaggle/working/dumpling_out/clips/e2_C14.mp4\r\n"}
+,{"stream_name":"stdout","time":2176.161242043,"data":"[gpu0] 09:46:59 [e2_C15] post-processed on CPU in 36 s -\u003e /kaggle/working/dumpling_out/clips/e2_C15.mp4\r\n"}
+,{"stream_name":"stdout","time":2202.881124413,"data":"[gpu1] 09:47:26 [e2_C16] post-processed on CPU in 47 s -\u003e /kaggle/working/dumpling_out/clips/e2_C16.mp4\r\n"}
+,{"stream_name":"stdout","time":2221.99625335,"data":"[gpu0] 09:47:45 [e2_C17] post-processed on CPU in 46 s -\u003e /kaggle/working/dumpling_out/clips/e2_C17.mp4\r\n"}
+,{"stream_name":"stdout","time":2241.553387059,"data":"[gpu1] 09:48:05 [e2_C18] post-processed on CPU in 39 s -\u003e /kaggle/working/dumpling_out/clips/e2_C18.mp4\r\n"}
+,{"stream_name":"stdout","time":2270.145945611,"data":"[gpu1] 09:48:33 [e2_C20] post-processed on CPU in 29 s -\u003e /kaggle/working/dumpling_out/clips/e2_C20.mp4\r\n"}
+,{"stream_name":"stdout","time":2276.179082871,"data":"[gpu0] 09:48:39 [e2_C19] post-processed on CPU in 54 s -\u003e /kaggle/working/dumpling_out/clips/e2_C19.mp4\r\n"}
+,{"stream_name":"stdout","time":2299.615938081,"data":"[gpu1] 09:49:03 [e2_C22] post-processed on CPU in 30 s -\u003e /kaggle/working/dumpling_out/clips/e2_C22.mp4\r\n"}
+,{"stream_name":"stdout","time":2320.843930846,"data":"[gpu0] 09:49:24 [e2_C21] post-processed on CPU in 45 s -\u003e /kaggle/working/dumpling_out/clips/e2_C21.mp4\r\n"}
+,{"stream_name":"stdout","time":2346.592958707,"data":"[gpu0] 09:49:50 [e2_C23] post-processed on CPU in 26 s -\u003e /kaggle/working/dumpling_out/clips/e2_C23.mp4\r\n"}
+,{"stream_name":"stdout","time":2348.821831297,"data":"09:49:52 finished: 45/45 clips ok. ZIP: /kaggle/working/dumpling_out/dumpling_clips.zip (51.5 MB)\r\n"}
+,{"stream_name":"stdout","time":2349.026221739,"data":"e1_C01                           ok       167.2\n"}
+,{"stream_name":"stdout","time":2349.026268577,"data":"e1_C21                           ok       164.5\n"}
+,{"stream_name":"stdout","time":2349.026275819,"data":"e1_C22                           ok       39.4\n"}
+,{"stream_name":"stdout","time":2349.026280969,"data":"e1_C23                           ok       47.6\n"}
+,{"stream_name":"stdout","time":2349.026285676,"data":"e1_C02                           ok       67.3\n"}
+,{"stream_name":"stdout","time":2349.02629028,"data":"e1_C03                           ok       64.9\n"}
+,{"stream_name":"stdout","time":2349.026294919,"data":"e1_C04                           ok       40.2\n"}
+,{"stream_name":"stdout","time":2349.026299777,"data":"e1_C05                           ok       66.5\n"}
+,{"stream_name":"stdout","time":2349.026304419,"data":"e1_C06                           ok       78.8\n"}
+,{"stream_name":"stdout","time":2349.026308632,"data":"e1_C07                           ok       70.4\n"}
+,{"stream_name":"stdout","time":2349.026312663,"data":"e1_C08                           ok       59.0\n"}
+,{"stream_name":"stdout","time":2349.026316935,"data":"e1_C09                           ok       64.2\n"}
+,{"stream_name":"stdout","time":2349.026320924,"data":"e1_C10                           ok       50.2\n"}
+,{"stream_name":"stdout","time":2349.026325411,"data":"e1_C11                           ok       77.2\n"}
+,{"stream_name":"stdout","time":2349.026329421,"data":"e1_C12                           ok       42.1\n"}
+,{"stream_name":"stdout","time":2349.026343822,"data":"e1_C13                           ok       65.5\n"}
+,{"stream_name":"stdout","time":2349.026347577,"data":"e1_C14                           ok       70.1\n"}
+,{"stream_name":"stdout","time":2349.026351097,"data":"e1_C15                           ok       65.9\n"}
+,{"stream_name":"stdout","time":2349.026354431,"data":"e1_C16                           ok       60.0\n"}
+,{"stream_name":"stdout","time":2349.026357704,"data":"e1_C17                           ok       77.2\n"}
+,{"stream_name":"stdout","time":2349.026361009,"data":"e1_C19                           ok       60.5\n"}
+,{"stream_name":"stdout","time":2349.026364292,"data":"e1_C20                           ok       40.2\n"}
+,{"stream_name":"stdout","time":2349.026367579,"data":"e2_C01                           ok       42.0\n"}
+,{"stream_name":"stdout","time":2349.02637077,"data":"e2_C02                           ok       92.0\n"}
+,{"stream_name":"stdout","time":2349.026374067,"data":"e2_C03                           ok       57.5\n"}
+,{"stream_name":"stdout","time":2349.02637735,"data":"e2_C04                           ok       81.9\n"}
+,{"stream_name":"stdout","time":2349.026380581,"data":"e2_C05                           ok       59.6\n"}
+,{"stream_name":"stdout","time":2349.026383822,"data":"e2_C06                           ok       67.3\n"}
+,{"stream_name":"stdout","time":2349.026387027,"data":"e2_C07                           ok       90.4\n"}
+,{"stream_name":"stdout","time":2349.026390433,"data":"e2_C08                           ok       56.4\n"}
+,{"stream_name":"stdout","time":2349.026393696,"data":"e2_C09                           ok       76.3\n"}
+,{"stream_name":"stdout","time":2349.026396982,"data":"e2_C10                           ok       57.5\n"}
+,{"stream_name":"stdout","time":2349.026401652,"data":"e2_C11                           ok       88.0\n"}
+,{"stream_name":"stdout","time":2349.026405405,"data":"e2_C12                           ok       57.3\n"}
+,{"stream_name":"stdout","time":2349.026408753,"data":"e2_C13                           ok       50.0\n"}
+,{"stream_name":"stdout","time":2349.026425999,"data":"e2_C14                           ok       65.1\n"}
+,{"stream_name":"stdout","time":2349.026432448,"data":"e2_C15                           ok       56.8\n"}
+,{"stream_name":"stdout","time":2349.02643591,"data":"e2_C16                           ok       68.2\n"}
+,{"stream_name":"stdout","time":2349.02643912,"data":"e2_C17                           ok       68.9\n"}
+,{"stream_name":"stdout","time":2349.026442437,"data":"e2_C18                           ok       69.9\n"}
+,{"stream_name":"stdout","time":2349.026445679,"data":"e2_C19                           ok       79.9\n"}
+,{"stream_name":"stdout","time":2349.026448919,"data":"e2_C20                           ok       58.8\n"}
+,{"stream_name":"stdout","time":2349.026452194,"data":"e2_C21                           ok       68.7\n"}
+,{"stream_name":"stdout","time":2349.026457888,"data":"e2_C22                           ok       60.6\n"}
+,{"stream_name":"stdout","time":2349.026461194,"data":"e2_C23                           ok       43.4\n"}
+,{"stream_name":"stdout","time":2349.027050997,"data":"\n"}
+,{"stream_name":"stdout","time":2349.027061068,"data":"ZIP: /kaggle/working/dumpling_out/dumpling_clips.zip 51.5 MB\n"}
+,{"stream_name":"stdout","time":2349.198665,"data":"Kaggle: open the Output tab / file panel on the right and download dumpling_clips.zip\n"}
+,{"stream_name":"stderr","time":2354.060092572,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2354.060124175,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2354.338520624,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2354.338563857,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2356.375954224,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2356.573172832,"data":"[NbConvertApp] Writing 1351927 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2359.115364557,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2360.162181427,"data":"[NbConvertApp] Writing 1833955 bytes to __results__.html\n"}
+]

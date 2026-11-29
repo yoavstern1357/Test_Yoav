@@ -1,0 +1,31 @@
+{
+ "id": "e2_C18",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9200,
+ "frames": 33,
+ "size": [
+  576,
+  1024
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e2_C18.jpg",
+   0
+  ],
+  [
+   "images/e2_C18_end.jpg",
+   32
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 69.9,
+ "gpu_seconds": 69.9,
+ "prompt": "Static camera, fixed framing. Exactly one person: the Boy. No other people. He turns his eyes to the lens, lids dropping, deadpan. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e2_C18.jpg",
+ "end": "images/e2_C18_end.jpg",
+ "cropped_from_other_orientation": false
+}

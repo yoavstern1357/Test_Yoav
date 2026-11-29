@@ -1,0 +1,31 @@
+{
+ "id": "e2_C09",
+ "orientation": "portrait",
+ "backend": "ltx98d",
+ "seed": 9155,
+ "frames": 49,
+ "size": [
+  576,
+  1024
+ ],
+ "steps": 8,
+ "keyframes": [
+  [
+   "images/e2_C09.jpg",
+   0
+  ],
+  [
+   "images/e2_C09_end.jpg",
+   48
+  ]
+ ],
+ "gen_fps": 12.0,
+ "status": "ok",
+ "seconds": 76.3,
+ "gpu_seconds": 76.3,
+ "prompt": "Static camera, fixed framing. Exactly one person: Grandma. No other people. She stops; her stern face slowly softens. Mouth gently closed, not talking. soft watercolor anime, delicate gentle line art, warm muted palette, consistent character design, smooth fluid animation. Vertical 9:16 composition.",
+ "negative": "realistic, photorealistic, 3D render, photo, style change, deformed hands, extra limbs, extra fingers, extra people, duplicate person, text, watermark, subtitles, logo, blurry, low quality, distorted face, changing clothes, morphing, flickering, scene cut, camera shake, camera movement, zoom, static image, frozen",
+ "start": "images/e2_C09.jpg",
+ "end": "images/e2_C09_end.jpg",
+ "cropped_from_other_orientation": false
+}
