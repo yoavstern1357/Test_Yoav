@@ -1,1 +1,1 @@
-thedumplingboy/dumpling-images-ep0102-stills-fix2-001 has status "kernelworkerstatus.queued"
+thedumplingboy/dumpling-images-ep0102-stills-fix2-001 has status "kernelworkerstatus.complete"

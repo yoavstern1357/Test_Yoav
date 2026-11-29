@@ -1,0 +1,16 @@
+{
+ "id": "e1_C20",
+ "orientation": "portrait",
+ "backend": "klein",
+ "seed": 8335,
+ "size": [
+  768,
+  1344
+ ],
+ "steps": 4,
+ "status": "ok",
+ "seconds": 16.3,
+ "prompt": "No people in the picture. Scene: Macro of the worn edge of an old wooden stool in warm side light: a small carved doodle of a conical hat above a dumpling is scratched into the wood; no people. Composition: key action in the lower two thirds, the top third calm (wall, sky, background). Soft watercolor anime, refined TV anime frame in the same painted style as the references: gentle clean thin warm-brown line art, soft painterly shading, warm muted palette (leaf yellow, cream, orange, peach, brown), natural cinematic light, rich painted background. No text, no letters, no signs with writing, no logos. Only the stool and its small carved line doodle: no person, no figure, no child, no character, no hat anywhere in the picture. Soft picture-book 2D animation still in the same painted style, line quality and warm golden light as the style reference: round friendly shapes, soft brown outlines, bright pastel colors, clean simple shapes, warm light. Natural, restrained facial expressions unless the scene asks for a big one. No text, no letters, no captions, no logos. Vertical 9:16 composition, tall framing with the subjects stacked top to bottom. Avoid: duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands.",
+ "negative": "duplicate characters, extra people, third person, twin, text, letters, watermark, cropped face, deformed hands",
+ "refs": []
+}
