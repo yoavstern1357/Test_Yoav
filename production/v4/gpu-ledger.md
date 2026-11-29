@@ -43,3 +43,5 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | ep0102-stills-001 | RESULT: complete, 90 images | about 20 (wall; fill in) | 2026-11-29 |
 | ep0102-stills-fix1-001 | images (klein, 16 clips START+END re-roll: khaki Uncle jacket, Grandma drawn bald in C04, background extras, Dad silhouette; 32 images) | planned about 12 (cap 40) | 2026-11-29 |
 | voices-v6-final-001 | RESULT: complete, 81 wavs; about 14 min | about 14 | 2026-11-29 |
+| ep0102-stills-fix1-001 | RESULT: complete, 32 images | about 12 | 2026-11-29 |
+| ep0102-stills-fix2-001 | images (klein, 7 clips START+END re-roll: olive jacket C01/C12, Grandma mustache C04, girl on stool C20, extras C21, Ep2 C05, C13; 14 images) | planned about 6 (cap 30) | 2026-11-29 |

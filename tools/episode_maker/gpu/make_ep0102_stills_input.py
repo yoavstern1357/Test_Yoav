@@ -46,9 +46,13 @@ def who_line(c):
 
 
 XTRA = {   # re-roll hints per clip (second pass, targeted fixes)
-    "e1_C04": " Grandma is a short elderly WOMAN with white-grey hair in a bun with two crossed wooden pins, a deep jade-green jacket and cream apron, NO mustache, NOT bald; the Uncle is the big bald man with the mustache; two clearly different people.",
-    "e1_C05": " Nobody else is in the picture, no person in the background.", "e1_C21": " Nobody else is in the picture, no third person anywhere, the background has no people.",
-    "e2_C05": " Nobody else is in the picture, no second person, no one at the edge of the frame.",
+    "e1_C04": " Grandma is a short elderly WOMAN with smooth soft cheeks and NO mustache and NO beard at all, white-grey hair in a bun with two crossed wooden pins, a deep jade-green jacket and cream apron, NO mustache, NOT bald; the Uncle is the big bald man with the mustache; two clearly different people.",
+    "e1_C05": " Nobody else is in the picture, no person in the background.", "e1_C21": " Nobody else is in the picture, no third person anywhere: the background behind them is an empty street with only blurred lanterns, steam and stall shelves, no people at all.",
+    "e2_C05": " Nobody else is in the picture, no second person and no shoulder or head at any edge of the frame; the Boy looks off to the side toward empty space.",
+    "e1_C20": " Only the stool and its small carved line doodle: no person, no figure, no child, no character, no hat anywhere in the picture.",
+    "e1_C12": " The Uncle's jacket is dark chocolate-brown, clearly darker than a khaki shirt.",
+    "e1_C01": " The Uncle's jacket is dark chocolate-brown, clearly darker than a khaki shirt.",
+    "e2_C13": " Soft watercolor painting of the book page, flat illustration style, not a photograph.",
     "e2_C12": " A flat sepia monochrome silhouette of a man seen from behind, wearing a conical leaf hat, warm golden dusk light, no face visible at all.",
 }
 UNCLE_DARK = "a DARK chocolate-brown (#5A3A22, coffee-brown, never green, never khaki, never olive, never tan) linen"
