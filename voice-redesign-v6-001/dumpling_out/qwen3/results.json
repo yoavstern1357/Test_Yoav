@@ -1,0 +1,1396 @@
+{
+ "backend": "qwen3",
+ "license": "Apache-2.0",
+ "model": "Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",
+ "model_revision": "5ecdb67327fd37bb2e042aab12ff7391903235d3",
+ "results": [
+  {
+   "id": "uncle1__l1",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 12.0,
+   "audio_seconds": 4.48,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle1__l2",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 4.3,
+   "audio_seconds": 1.6,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle1__l3",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 14.2,
+   "audio_seconds": 5.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle1__l4",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 13.4,
+   "audio_seconds": 5.04,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle1__r1",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 15.5,
+   "audio_seconds": 5.76,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle1__r2",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 7.4,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle1__r3",
+   "who": "uncle1",
+   "status": "ok",
+   "seconds": 10.7,
+   "audio_seconds": 4.0,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__l1",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 5.6,
+   "audio_seconds": 2.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__l2",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 3.8,
+   "audio_seconds": 1.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__l3",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 12.5,
+   "audio_seconds": 4.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__l4",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 11.6,
+   "audio_seconds": 4.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__r1",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 7.6,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__r2",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 6.7,
+   "audio_seconds": 2.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle2__r3",
+   "who": "uncle2",
+   "status": "ok",
+   "seconds": 8.0,
+   "audio_seconds": 2.8,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A large, cheerful, goofy man, mid-pitched and bouncy, like a friendly cartoon dad, boisterous and silly, breathless with delight, easily flustered, warm and charming, not deep. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__l1",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 5.0,
+   "audio_seconds": 1.84,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__l2",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 4.0,
+   "audio_seconds": 1.44,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__l3",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 12.6,
+   "audio_seconds": 4.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__l4",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 12.6,
+   "audio_seconds": 4.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__r1",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 7.6,
+   "audio_seconds": 2.8,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__r2",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 7.8,
+   "audio_seconds": 2.88,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle3__r3",
+   "who": "uncle3",
+   "status": "ok",
+   "seconds": 10.7,
+   "audio_seconds": 3.84,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A big-hearted, hungry man with a lively, slightly nasal comic voice, dramatic and theatrical in a funny way, swoons over food, melts into pleading, a bit higher than a typical baritone. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__l1",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 4.9,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__l2",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 5.0,
+   "audio_seconds": 1.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__l3",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 21.9,
+   "audio_seconds": 8.24,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Dreamy and wondering, slow, savouring each word. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__l4",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 14.1,
+   "audio_seconds": 5.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__r1",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 9.0,
+   "audio_seconds": 3.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__r2",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 10.9,
+   "audio_seconds": 4.08,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "uncle4__r3",
+   "who": "uncle4",
+   "status": "ok",
+   "seconds": 11.4,
+   "audio_seconds": 4.24,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A plump, merry middle-aged man, light and rounded tenor voice, bursts into hearty laughter, clowns around, expressive and playful, very warm, kind and a little vain. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__l1",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 17.8,
+   "audio_seconds": 6.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__l2",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 16.9,
+   "audio_seconds": 6.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__l3",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 14.9,
+   "audio_seconds": 5.52,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__l4",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 16.5,
+   "audio_seconds": 6.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__r1",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 10.2,
+   "audio_seconds": 3.84,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__r2",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 11.6,
+   "audio_seconds": 4.32,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma1__r3",
+   "who": "grandma1",
+   "status": "ok",
+   "seconds": 5.2,
+   "audio_seconds": 1.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A very old, frail grandmother in her eighties, a thin, soft, slightly trembling voice, warm and gentle, clear diction, quietly teasing with a smile in her voice, never comic. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__l1",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 17.4,
+   "audio_seconds": 6.56,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__l2",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 12.8,
+   "audio_seconds": 4.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__l3",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 20.4,
+   "audio_seconds": 7.52,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__l4",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 17.3,
+   "audio_seconds": 6.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__r1",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 14.3,
+   "audio_seconds": 5.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__r2",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 9.0,
+   "audio_seconds": 3.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma2__r3",
+   "who": "grandma2",
+   "status": "ok",
+   "seconds": 5.3,
+   "audio_seconds": 1.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An elderly woman, fragile and delicate, a light airy voice with a gentle quiver, kind and wise, dry little humour, speaks slowly and clearly. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__l1",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 19.3,
+   "audio_seconds": 7.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__l2",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 14.1,
+   "audio_seconds": 5.36,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__l3",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 11.4,
+   "audio_seconds": 4.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__l4",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 16.0,
+   "audio_seconds": 5.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__r1",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 14.6,
+   "audio_seconds": 5.52,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__r2",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 8.6,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma3__r3",
+   "who": "grandma3",
+   "status": "ok",
+   "seconds": 5.6,
+   "audio_seconds": 2.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__l1",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 17.7,
+   "audio_seconds": 6.56,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__l2",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 16.1,
+   "audio_seconds": 6.08,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Laughing, joyful, playful and over the top. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__l3",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 11.9,
+   "audio_seconds": 4.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__l4",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 15.6,
+   "audio_seconds": 5.68,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__r1",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 7.9,
+   "audio_seconds": 2.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__r2",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 10.0,
+   "audio_seconds": 3.76,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "grandma4__r3",
+   "who": "grandma4",
+   "status": "ok",
+   "seconds": 7.9,
+   "audio_seconds": 2.96,
+   "flags": [
+    "slow_or_rambling"
+   ],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "An aged woman, light, reedy and slightly cracked voice, warm and patient, teasing kindly, a small wobble in the tone, very clear. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__l1",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 15.7,
+   "audio_seconds": 5.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__l2",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 9.9,
+   "audio_seconds": 3.6,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__l3",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 11.1,
+   "audio_seconds": 4.08,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__l4",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 9.5,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__r1",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 6.1,
+   "audio_seconds": 2.24,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__r2",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 7.3,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__r3",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 13.3,
+   "audio_seconds": 4.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__l1",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 11.0,
+   "audio_seconds": 4.0,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__l2",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 13.6,
+   "audio_seconds": 4.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__l3",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 10.9,
+   "audio_seconds": 3.92,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__l4",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 8.9,
+   "audio_seconds": 3.28,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__r1",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 7.1,
+   "audio_seconds": 2.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__r2",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 8.2,
+   "audio_seconds": 2.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__r3",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 13.6,
+   "audio_seconds": 5.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__l1",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 14.0,
+   "audio_seconds": 5.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__l2",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 12.3,
+   "audio_seconds": 4.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__l3",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 11.0,
+   "audio_seconds": 4.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__l4",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 7.7,
+   "audio_seconds": 2.88,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__r1",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 8.9,
+   "audio_seconds": 3.2,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__r2",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 6.3,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__r3",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 14.2,
+   "audio_seconds": 5.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__l1",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 11.9,
+   "audio_seconds": 4.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__l2",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 10.2,
+   "audio_seconds": 3.84,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__l3",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 9.2,
+   "audio_seconds": 3.44,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Soft, gentle and sincere, slightly slower. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__l4",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 8.3,
+   "audio_seconds": 2.88,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__r1",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 7.1,
+   "audio_seconds": 2.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__r2",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 5.9,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__r3",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 15.4,
+   "audio_seconds": 5.68,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Slow, solemn and mysterious, a storyteller telling an ancient legend. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__s1",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 5.7,
+   "audio_seconds": 2.08,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator1__s2",
+   "who": "narrator1",
+   "status": "ok",
+   "seconds": 5.9,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__s1",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 5.8,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator2__s2",
+   "who": "narrator2",
+   "status": "ok",
+   "seconds": 7.0,
+   "audio_seconds": 2.56,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A warm, friendly American voice-over man, natural and engaging, clear enunciation, light humour, a gentle smile in the voice, rising to a bold trailer voice when told. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__s1",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 7.1,
+   "audio_seconds": 2.64,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator3__s2",
+   "who": "narrator3",
+   "status": "ok",
+   "seconds": 8.1,
+   "audio_seconds": 2.72,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A smooth, rich, kind-sounding male narrator, relaxed and charming, storytelling warmth, American radio host quality, can go epic and playful on cue. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__s1",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 5.8,
+   "audio_seconds": 2.16,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "narrator4__s2",
+   "who": "narrator4",
+   "status": "ok",
+   "seconds": 7.7,
+   "audio_seconds": 2.88,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A bright, pleasant, mid-low American male narrator with a twinkle, charming and trustworthy, a family-film storyteller, big when the legend begins. American English accent."
+   }
+  },
+  {
+   "id": "boy__ep01C02a",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 8.2,
+   "audio_seconds": 3.04,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "boy__ep02C02a",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 8.0,
+   "audio_seconds": 2.96,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "boy__ep01C02b",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.8,
+   "audio_seconds": 2.56,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "boy__ep02C02b",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 9.0,
+   "audio_seconds": 3.12,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "boy__ep01C02c",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 6.8,
+   "audio_seconds": 2.4,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  },
+  {
+   "id": "boy__ep02C02c",
+   "who": "boy",
+   "status": "ok",
+   "seconds": 7.2,
+   "audio_seconds": 2.48,
+   "flags": [],
+   "settings": {
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises.",
+    "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure."
+   }
+  }
+ ]
+}
