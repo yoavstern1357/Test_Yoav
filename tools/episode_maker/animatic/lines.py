@@ -6,7 +6,7 @@ Each line: clip id, speaker, kind (on / off / vo), text spoken, caption text, op
 LINES = {
     "ep01": [
         ("C01", "narrator", "vo", "Defeated... by ONE dumpling.", dict(speed=0.95, gain=1.5)),
-        ("C02", "boy", "on", "Welcome to Nanxiang, soup dumpling town!", dict(tts="Welcome to Nan-shyang, soup dumpling town!")),
+        ("C02", "boy", "on", "Welcome to Nanxiang, soup dumpling town!", dict(tts="Welcome to Nahn-shee-ahng, soup dumpling town!")),
         ("C03", "boy", "on", "How does soup get INSIDE a dumpling?", dict(tts="How does soup get inside a dumpling?")),
         ("C04", "narrator", "vo", "The stall... of DESTINY.", dict(speed=0.95, gain=1.0, tts="The stall... of destiny!")),
         ("C05", "boy", "on", "It's just a stall.", dict(speed=0.95)),
@@ -30,7 +30,7 @@ LINES = {
     ],
     "ep02": [
         ("C01", "grandma", "off", "Nobody sits on that stool.", dict(speed=0.95)),
-        ("C02", "boy", "on", "Welcome to Nanxiang. He's... stuck.", dict(tts="Welcome to Nan-shyang. He's... stuck.")),
+        ("C02", "boy", "on", "Welcome to Nanxiang. He's... stuck.", dict(tts="Welcome to Nahn-shee-ahng. He's... stuck.")),
         ("C03", "boy", "on", "I follow my dad's dumpling book.", dict()),
         ("C04", "uncle", "on", "I'm not sitting. It's research.", dict(speed=0.95, gain=-4.0)),
         ("C05", "boy", "on", "Grandma, why can't anyone sit there?", dict()),

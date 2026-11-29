@@ -38,3 +38,5 @@ Prepared, not yet run: `music-cues-v5-001` (music, ACE-Step, 12 instrumental cue
 | voice-redesign-v6-001 | tts (qwen3: 4 designs each Uncle/Grandma/Narrator x 7 lines, narrator "stall" respellings, boy name respellings; 98 lines) | planned about 18 (cap 25) | 2026-11-29 |
 | charsheets-v5-s2-001 | RESULT: complete, 74/74 images; kernel about 15 min wall (916 s) | about 15 | 2026-11-29 |
 | ep0102-stills-001 | images (klein, Ep1+Ep2: START+END for 45 AI clips, portrait only, 90 images, refs = approved sheets) | planned about 35 (cap 70) | 2026-11-29 |
+| voice-redesign-v6-001 | RESULT: complete, 98 wavs; kernel about 14 min | about 14 | 2026-11-29 |
+| voices-v6-final-001 | tts (qwen3 v6 cast: 27 lines x 3 variants for Uncle/Grandma/Narrator + 2 Boy name lines) | planned about 14 (cap 25) | 2026-11-29 |

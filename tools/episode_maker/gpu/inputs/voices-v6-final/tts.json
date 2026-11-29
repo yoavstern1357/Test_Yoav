@@ -1,0 +1,243 @@
+{
+ "defaults": {
+  "backend": "qwen3",
+  "seed": 41,
+  "variants": 3
+ },
+ "voices": {
+  "boy": {
+   "qwen_voice": "A small, sweet-voiced young boy around six or seven, bright and clear, earnest and full of wonder, speaks quickly when excited and trails off when unsure.",
+   "exaggeration_scale": 1.0
+  },
+  "uncle": {
+   "qwen_voice": "A big, warm, jolly man in his forties with a light, bright, playful baritone-tenor, a lovable buffoon, very expressive and clownish, lots of comic range, a chuckle never far away, not deep, no growl, never a squeak. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "grandma": {
+   "qwen_voice": "A genuinely old village grandmother, a bit breathy and thin, a soft tremble on long words, tender but sharp-witted, unhurried, precise pronunciation. American English accent.",
+   "exaggeration_scale": 1.0
+  },
+  "narrator": {
+   "qwen_voice": "A pleasant, warm male storyteller in his thirties or forties, a smooth friendly mid-range voice, clear and charming, like a favourite audiobook narrator, can swell into a grand announcement. American English accent.",
+   "exaggeration_scale": 1.0
+  }
+ },
+ "lines": [
+  {
+   "id": "ep01__C01",
+   "who": "narrator",
+   "text": "Defeated... by ONE dumpling.",
+   "clip": "C01",
+   "style": "neutral",
+   "qwen": "Confident, pleasant movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C02",
+   "who": "boy",
+   "text": "Welcome to Nahn-shee-ahng, soup dumpling town!",
+   "clip": "C02",
+   "style": "neutral",
+   "qwen": "Warm, friendly and curious, with a smile in the voice. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C04",
+   "who": "narrator",
+   "text": "The stall... of destiny!",
+   "clip": "C04",
+   "style": "neutral",
+   "qwen": "Confident, pleasant movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C06",
+   "who": "grandma",
+   "text": "Everyone asks. We make it solid.",
+   "clip": "C06",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C07",
+   "who": "grandma",
+   "text": "Pork skin, boiled, chilled to jelly.",
+   "clip": "C07",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C09",
+   "who": "uncle",
+   "text": "Steam melts it back into soup.",
+   "clip": "C09",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C10",
+   "who": "uncle",
+   "text": "For dumpling research!",
+   "clip": "C10",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C12",
+   "who": "narrator",
+   "text": "Three... two...",
+   "clip": "C12",
+   "style": "neutral",
+   "qwen": "Confident, pleasant movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C14",
+   "who": "uncle",
+   "text": "... There was soup inside. Hot!",
+   "clip": "C14",
+   "style": "neutral",
+   "qwen": "Small, quiet and stunned, a short pause at the start. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C15",
+   "who": "grandma",
+   "text": "By the top knot, onto a spoon.",
+   "clip": "C15",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C16",
+   "who": "grandma",
+   "text": "Tiny hole. Let it cool. Sip.",
+   "clip": "C16",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__K03",
+   "who": "narrator",
+   "text": "Legend says!",
+   "clip": "K03",
+   "style": "neutral",
+   "qwen": "Excited and delighted, fast and lively, with big expressive ups and downs in pitch. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__K04",
+   "who": "narrator",
+   "text": "In eighteen seventy-one, a shop made its bun tiny. Jelly inside!",
+   "clip": "K04",
+   "style": "neutral",
+   "qwen": "Confident, pleasant movie-trailer announcer, clear and dramatic but moving along, with a hint of mock-solemn humor. Warm, pleasant and clear. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep01__C17",
+   "who": "uncle",
+   "text": "I forgive you, little dumpling.",
+   "clip": "C17",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C01",
+   "who": "grandma",
+   "text": "Nobody sits on that stool.",
+   "clip": "C01",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C02",
+   "who": "boy",
+   "text": "Welcome to Nahn-shee-ahng. He's... stuck.",
+   "clip": "C02",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C04",
+   "who": "uncle",
+   "text": "I'm not sitting. It's research.",
+   "clip": "C04",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C06",
+   "who": "grandma",
+   "text": "The waiting seat. Eighteen folds.",
+   "clip": "C06",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C07",
+   "who": "uncle",
+   "text": "Eighteen folds? I'll... perish.",
+   "clip": "C07",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C08",
+   "who": "grandma",
+   "text": "Then perish quietly.",
+   "clip": "C08",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C09",
+   "who": "grandma",
+   "text": "That... that hat.",
+   "clip": "C09",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C11",
+   "who": "grandma",
+   "text": "A man sat there once. Same hat.",
+   "clip": "C11",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C14",
+   "who": "grandma",
+   "text": "He waited all afternoon.",
+   "clip": "C14",
+   "style": "neutral",
+   "qwen": "Soft, gentle and sincere, slightly slower. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C16",
+   "who": "grandma",
+   "text": "Tiny hole. Let it cool. Sip.",
+   "clip": "C16",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C17",
+   "who": "uncle",
+   "text": "I've been patient for nine seconds.",
+   "clip": "C17",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C19",
+   "who": "grandma",
+   "text": "Then he went south. To Gwahng-joh.",
+   "clip": "C19",
+   "style": "neutral",
+   "qwen": "Natural, relaxed and conversational. Fragile and elderly, thin and tender. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  },
+  {
+   "id": "ep02__C20",
+   "who": "uncle",
+   "text": "For dumpling research!",
+   "clip": "C20",
+   "style": "neutral",
+   "qwen": "Laughing, joyful, playful and over the top. Funny and light, a clown with a big heart. Brisk natural pace, tight comic timing, no long pauses, no laughing sounds, no breathing noises."
+  }
+ ]
+}
